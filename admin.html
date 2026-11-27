@@ -12,6 +12,8 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="supabase.js"></script>
   <script src="scoring.js"></script>
+  <script src="notes-data.js"></script>
+  <script src="notes-data.js"></script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: 'IBM Plex Sans', sans-serif; background: #0d0d14; color: #fff; min-height: 100vh; }
@@ -107,6 +109,252 @@
     .review-stat { background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 14px; text-align: center; }
     .review-stat .r-num { font-family: 'Syne', sans-serif; font-size: 1.4rem; font-weight: 800; }
     .review-stat .r-lbl { font-size: 0.7rem; color: rgba(255, 255, 255, 0.5); text-transform: uppercase; margin-top: 2px; }
+
+    /* ── STATS ROW ── */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .stat-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .stat-box .num {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #fff;
+    }
+    .stat-box .lbl {
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.5);
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      margin-top: 2px;
+    }
+
+    /* ── UPLOAD PDF CARD ── */
+    .admin-upload-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      border-top: 4px solid #3b82f6;
+      border-radius: 16px;
+      padding: 22px 26px;
+      margin-bottom: 24px;
+    }
+    .upload-form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .upload-field label {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.7);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+    .upload-field input, .upload-field select {
+      width: 100%;
+      border: 1.5px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      outline: none;
+      background: #141422;
+      color: #fff;
+    }
+    .upload-field input:focus, .upload-field select:focus {
+      border-color: #3b82f6;
+    }
+    .admin-notes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 18px;
+    }
+    .admin-note-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: all 0.2s;
+    }
+    .admin-note-card:hover {
+      border-color: rgba(59, 130, 246, 0.5);
+      background: rgba(255, 255, 255, 0.05);
+      transform: translateY(-2px);
+    }
+
+    /* ── STUDENT ACCORDION STYLES ── */
+    .student-report-card {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      transition: border-color 0.2s;
+    }
+    .student-report-card:hover {
+      border-color: rgba(59, 130, 246, 0.4);
+    }
+    .src-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      cursor: pointer;
+      gap: 14px;
+    }
+    .src-header:hover {
+      background: rgba(255, 255, 255, 0.02);
+    }
+    .src-info .src-email {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: #fff;
+    }
+    .src-info .src-meta {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.5);
+      margin-top: 3px;
+    }
+    .src-stats {
+      display: flex;
+      gap: 18px;
+    }
+    .src-stat {
+      text-align: center;
+      min-width: 65px;
+    }
+    .src-stat .ss-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #38bdf8;
+    }
+    .src-stat .ss-lbl {
+      font-size: 0.68rem;
+      color: rgba(255, 255, 255, 0.5);
+      text-transform: uppercase;
+    }
+    .src-body {
+      display: none;
+      padding: 16px 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(0, 0, 0, 0.2);
+    }
+    .src-body.open {
+      display: block;
+    }
+
+    /* Stats Overview Cards */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .stat-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .stat-box .num {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #fff;
+    }
+    .stat-box .lbl {
+      font-size: 0.74rem;
+      color: rgba(255, 255, 255, 0.5);
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      margin-top: 2px;
+    }
+
+    /* Admin Notes & PDF Upload Card */
+    .admin-upload-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      border-top: 4px solid #3b82f6;
+      border-radius: 16px;
+      padding: 22px 26px;
+      margin-bottom: 24px;
+    }
+    .upload-form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .upload-field label {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.7);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+    .upload-field input, .upload-field select {
+      width: 100%;
+      border: 1.5px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      outline: none;
+      background: #141422;
+      color: #fff;
+    }
+    .upload-field input:focus, .upload-field select:focus {
+      border-color: #3b82f6;
+    }
+    .admin-notes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 18px;
+    }
+    .admin-note-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: all 0.2s;
+    }
+    .admin-note-card:hover {
+      border-color: rgba(59, 130, 246, 0.5);
+      background: rgba(255, 255, 255, 0.05);
+      transform: translateY(-2px);
+    }
+    .note-unit-badge {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.15);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      color: #93c5fd;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
 
     /* MOBILE RESPONSIVE STYLES */
     @media (max-width: 768px) {
@@ -218,12 +466,38 @@
     </header>
 
     <div class="wrap">
-      <h2 style="font-family:'Syne',sans-serif; font-size:1.8rem; margin-bottom:20px;">ESAT Administrator Control Center</h2>
+      <h2 style="font-family:'Syne',sans-serif; font-size:1.8rem; margin-bottom:4px;">ESAT Administrator Control Center</h2>
+      <p style="color:rgba(255,255,255,0.6); font-size:0.88rem; margin-bottom:20px;">Manage registered students, grant &amp; revoke module access, inspect test reports &amp; upload PDF mocks / chapter notes.</p>
+
+      <!-- STATS OVERVIEW ROW -->
+      <div class="stats-row">
+        <div class="stat-box">
+          <div class="num" id="stTotalStudents">0</div>
+          <div class="lbl">Registered Students</div>
+        </div>
+        <div class="stat-box">
+          <div class="num" id="stApprovedStudents" style="color:#10b981;">0</div>
+          <div class="lbl">Approved Access</div>
+        </div>
+        <div class="stat-box">
+          <div class="num" id="stPendingStudents" style="color:#f59e0b;">0</div>
+          <div class="lbl">Pending Approval</div>
+        </div>
+        <div class="stat-box">
+          <div class="num" id="stTotalSubmissions" style="color:#38bdf8;">0</div>
+          <div class="lbl">Reports Submitted</div>
+        </div>
+        <div class="stat-box">
+          <div class="num" id="stTotalNotes" style="color:#c084fc;">0</div>
+          <div class="lbl">Published Notes &amp; Mocks</div>
+        </div>
+      </div>
 
       <!-- MAIN NAVIGATION TABS -->
       <div class="main-tabs">
-        <button class="main-tab-btn active" onclick="switchMainTab('access')">🔒 Student Access Permissions</button>
-        <button class="main-tab-btn" onclick="switchMainTab('reports')">📊 Student Submissions &amp; Reports</button>
+        <button class="main-tab-btn active" id="mainTabAccess" onclick="switchMainTab('access')">🔒 Student Access Permissions</button>
+        <button class="main-tab-btn" id="mainTabReports" onclick="switchMainTab('reports')">📊 Student Submissions &amp; Reports</button>
+        <button class="main-tab-btn" id="mainTabNotes" onclick="switchMainTab('notes')">📚 Chapter Notes &amp; PDF Mocks</button>
       </div>
 
     <!-- 1. STUDENT ACCESS MANAGEMENT TAB -->
@@ -319,6 +593,73 @@
         </table>
       </div>
     </div>
+
+    <!-- 3. CHAPTER NOTES & PDF MOCKS TAB -->
+    <div id="tab-notes" class="tab-content">
+      <div class="admin-upload-card">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap;">
+          <div>
+            <h3 style="font-family:'Syne',sans-serif; font-size:1.15rem; font-weight:800; color:#fff; margin:0 0 4px;">📤 Upload PDF Chapter Notes / Mock Exams to Any ESAT Module</h3>
+            <p style="font-size:0.84rem; color:rgba(255,255,255,0.6); margin:0;">Upload revision notes, formula cheat-sheets, or official-style PDF Mock Exams. The document is published instantly to the student Notes tab and available for reading or download.</p>
+          </div>
+          <span class="note-unit-badge">Supabase Storage + Database Sync</span>
+        </div>
+
+        <form id="uploadPdfForm" onsubmit="handleUploadPdfNote(event)">
+          <div class="upload-form-grid">
+            <div class="upload-field">
+              <label for="pdfNoteSubject">ESAT Subject Module *</label>
+              <select id="pdfNoteSubject" required>
+                <!-- Populated dynamically -->
+              </select>
+            </div>
+            <div class="upload-field">
+              <label for="pdfNoteTitle">Chapter / Document Title *</label>
+              <input type="text" id="pdfNoteTitle" placeholder="e.g. Unit 4: Differentiation Formulae & Speed Drill" required>
+            </div>
+            <div class="upload-field">
+              <label for="pdfNoteWeightage">Tag / Weightage</label>
+              <input type="text" id="pdfNoteWeightage" value="PDF Notes" placeholder="e.g. PDF Notes or PDF Mock Exam">
+            </div>
+            <div class="upload-field">
+              <label for="pdfNoteFile">PDF Document (.pdf) *</label>
+              <input type="file" id="pdfNoteFile" accept="application/pdf,.pdf" required style="padding:7px 10px;">
+            </div>
+          </div>
+
+          <div class="upload-form-grid" style="grid-template-columns: 1fr auto auto; align-items:end; margin-top:12px;">
+            <div class="upload-field">
+              <label for="pdfNoteTopics">Topics Covered / Summary Description (Optional)</label>
+              <input type="text" id="pdfNoteTopics" placeholder="e.g. Formula reference, high-frequency exam traps, and worked step-by-step solutions">
+            </div>
+            <div class="upload-field" style="display:flex; align-items:center; gap:8px; padding-bottom:10px;">
+              <input type="checkbox" id="pdfIsMock" style="width:18px; height:18px; cursor:pointer;">
+              <label for="pdfIsMock" style="margin-bottom:0; cursor:pointer; font-size:0.8rem; text-transform:none; font-weight:600; color:#fbbf24;">Tag as PDF Mock Exam</label>
+            </div>
+            <div style="display:flex; gap:10px; align-items:center;">
+              <button type="submit" id="pdfUploadBtn" class="btn-sm" style="background:#3b82f6; color:#fff; border:none; padding:10px 22px; font-weight:700; font-size:0.88rem; cursor:pointer; border-radius:8px;">
+                ⬆️ Upload &amp; Publish Document
+              </button>
+            </div>
+          </div>
+          <div id="pdfUploadStatus" style="margin-top:10px; font-size:0.84rem;"></div>
+        </form>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; flex-wrap:wrap; gap:12px;">
+        <div class="sub-tabs" id="adminNotesSubjectTabs" style="margin-bottom:0;">
+          <!-- Populated dynamically -->
+        </div>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <input type="text" class="search-bar" id="adminNotesSearch" placeholder="🔍 Search notes by title or topics..." style="width:260px; margin-bottom:0;" onkeyup="renderAdminNotes()">
+          <a href="index.html?tab=notes" target="_blank" class="btn-sm" style="text-decoration:none; display:inline-flex; align-items:center; gap:6px; color:#60a5fa; padding:8px 14px; white-space:nowrap;">🌐 Open Student Notes Portal ↗</a>
+        </div>
+      </div>
+
+      <div id="adminNotesGrid" class="admin-notes-grid">
+        <div style="grid-column: 1/-1; text-align:center; padding:30px; color:rgba(255,255,255,0.4);">Loading notes &amp; documents...</div>
+      </div>
+    </div>
   </div>
 
   <!-- MODAL FOR DETAILED REPORT LOOK & REVIEW -->
@@ -404,6 +745,9 @@
 
       fetchStudentAccessData();
       fetchAdminReports();
+      populatePdfSubjectDropdown();
+      fetchAdminCustomNotes();
+      updateAdminStats();
     }
 
     async function handleAdminLogin(e) {
@@ -506,8 +850,229 @@
       document.querySelectorAll('.main-tab-btn').forEach(btn => btn.classList.remove('active'));
       document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
 
-      event.target.classList.add('active');
-      document.getElementById(`tab-${tabKey}`).classList.add('active');
+      const targetBtn = document.getElementById(tabKey === 'access' ? 'mainTabAccess' : tabKey === 'reports' ? 'mainTabReports' : 'mainTabNotes');
+      if (targetBtn) targetBtn.classList.add('active');
+
+      const targetContent = document.getElementById(`tab-${tabKey}`);
+      if (targetContent) targetContent.classList.add('active');
+
+      if (tabKey === 'notes') {
+        renderAdminNotes();
+      }
+    }
+
+    // ── CHAPTER NOTES & PDF MOCKS MANAGEMENT ──────
+    let allAdminCustomNotes = [];
+    let currentAdminNotesSubject = 'all';
+
+    function populatePdfSubjectDropdown() {
+      const select = document.getElementById('pdfNoteSubject');
+      if (!select) return;
+      const subjects = window.ESAT_NOTES_SUBJECTS || [
+        { id: 'esat-maths1', name: 'Mathematics 1 (Compulsory)', icon: '📐' },
+        { id: 'esat-maths2', name: 'Mathematics 2', icon: '🔢' },
+        { id: 'esat-physics', name: 'Physics', icon: '⚡' },
+        { id: 'esat-chem', name: 'Chemistry', icon: '🧪' },
+        { id: 'esat-bio', name: 'Biology', icon: '🧬' }
+      ];
+      select.innerHTML = subjects.map(s => `
+        <option value="${s.id}">${s.icon ? s.icon + ' ' : ''}${s.name}</option>
+      `).join('');
+
+      // Populate filter pills
+      const pillsContainer = document.getElementById('adminNotesSubjectTabs');
+      if (pillsContainer) {
+        let pillsHtml = `<button type="button" class="sub-tab-btn ${currentAdminNotesSubject === 'all' ? 'active' : ''}" onclick="filterAdminNotesSubject('all')">All Modules</button>`;
+        subjects.forEach(s => {
+          const short = s.name.replace(/\s*\(Compulsory\)/, '');
+          pillsHtml += `<button type="button" class="sub-tab-btn ${currentAdminNotesSubject === s.id ? 'active' : ''}" onclick="filterAdminNotesSubject('${s.id}')">${s.icon || ''} ${short}</button>`;
+        });
+        pillsContainer.innerHTML = pillsHtml;
+      }
+    }
+
+    function filterAdminNotesSubject(subjId) {
+      currentAdminNotesSubject = subjId;
+      document.querySelectorAll('#adminNotesSubjectTabs .sub-tab-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('onclick')?.includes(`'${subjId}'`));
+      });
+      renderAdminNotes();
+    }
+
+    async function fetchAdminCustomNotes() {
+      if (typeof fetchCustomNotes === 'function') {
+        const res = await fetchCustomNotes();
+        if (res.ok && res.data) {
+          allAdminCustomNotes = res.data;
+        }
+      }
+      renderAdminNotes();
+      updateAdminStats();
+    }
+
+    async function handleUploadPdfNote(e) {
+      e.preventDefault();
+      const subjectSelect = document.getElementById('pdfNoteSubject');
+      const titleInput = document.getElementById('pdfNoteTitle');
+      const weightageInput = document.getElementById('pdfNoteWeightage');
+      const fileInput = document.getElementById('pdfNoteFile');
+      const topicsInput = document.getElementById('pdfNoteTopics');
+      const isMockCheckbox = document.getElementById('pdfIsMock');
+      const statusEl = document.getElementById('pdfUploadStatus');
+      const btn = document.getElementById('pdfUploadBtn');
+
+      const file = fileInput.files[0];
+      if (!file) {
+        statusEl.innerHTML = '<span style="color:#ef4444;">Please select a PDF file.</span>';
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Uploading to Storage...';
+      statusEl.innerHTML = '<span style="color:#38bdf8;">Uploading PDF and synchronising with database...</span>';
+
+      const subjectId = subjectSelect.value;
+      const selectedSubject = (window.ESAT_NOTES_SUBJECTS || []).find(s => s.id === subjectId);
+      const subjectName = selectedSubject ? selectedSubject.name : subjectId;
+
+      try {
+        const res = await uploadCustomNotePdf({
+          file,
+          subjectId,
+          subjectName,
+          title: titleInput.value,
+          topics: topicsInput.value,
+          weightage: weightageInput.value,
+          isMock: isMockCheckbox.checked
+        });
+
+        if (res.ok) {
+          statusEl.innerHTML = '<span style="color:#10b981; font-weight:700;">✅ PDF Document published successfully! Available immediately in student Notes tab.</span>';
+          titleInput.value = '';
+          topicsInput.value = '';
+          fileInput.value = '';
+          isMockCheckbox.checked = false;
+          await fetchAdminCustomNotes();
+        } else {
+          statusEl.innerHTML = `<span style="color:#ef4444;">Upload error: ${res.error || 'Failed to upload'}</span>`;
+        }
+      } catch (err) {
+        statusEl.innerHTML = `<span style="color:#ef4444;">Exception: ${err.message}</span>`;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '⬆️ Upload & Publish Document';
+      }
+    }
+
+    function renderAdminNotes() {
+      const grid = document.getElementById('adminNotesGrid');
+      if (!grid) return;
+      const search = (document.getElementById('adminNotesSearch')?.value || '').toLowerCase().trim();
+      const subjects = window.ESAT_NOTES_SUBJECTS || [];
+      const cardsObj = window.SUBJECT_NOTES_CARDS || {};
+
+      let list = [];
+
+      // Add built-in cards
+      subjects.forEach(sub => {
+        if (currentAdminNotesSubject === 'all' || currentAdminNotesSubject === sub.id) {
+          (cardsObj[sub.id] || []).forEach(c => {
+            list.push({ ...c, isCustom: false, icon: sub.icon });
+          });
+        }
+      });
+
+      // Add custom uploaded PDF notes
+      allAdminCustomNotes.forEach(cn => {
+        if (currentAdminNotesSubject === 'all' || currentAdminNotesSubject === cn.subject_id) {
+          list.push({
+            id: cn.id,
+            isCustom: true,
+            subjectId: cn.subject_id,
+            subjectName: cn.subject_name || cn.subject_id,
+            icon: cn.is_mock ? '🏆' : '📄',
+            unit: 'PDF',
+            title: cn.title,
+            weightage: cn.weightage || (cn.is_mock ? 'PDF Mock Exam' : 'PDF Notes'),
+            topics: cn.topics || cn.file_name || 'Uploaded PDF document',
+            storage_path: cn.storage_path,
+            pdf_url: cn.pdf_url,
+            is_mock: cn.is_mock
+          });
+        }
+      });
+
+      if (search) {
+        list = list.filter(item => 
+          item.title.toLowerCase().includes(search) ||
+          (item.topics && item.topics.toLowerCase().includes(search)) ||
+          item.subjectName.toLowerCase().includes(search)
+        );
+      }
+
+      if (list.length === 0) {
+        grid.innerHTML = '<div style="grid-column: 1/-1; text-align:center; padding:30px; color:rgba(255,255,255,0.4);">No chapter notes or PDF documents found.</div>';
+        return;
+      }
+
+      grid.innerHTML = list.map(item => {
+        const link = item.isCustom ? `notes.html?customId=${item.id}` : `notes.html?id=${item.id}`;
+        return `
+          <div class="admin-note-card">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                <span class="note-unit-badge">${item.isCustom ? (item.is_mock ? '🏆 PDF MOCK' : '📄 CUSTOM PDF') : 'UNIT ' + item.unit}</span>
+                <span style="font-size:0.75rem; color:#93c5fd; font-weight:600;">${item.subjectName}</span>
+              </div>
+              <h4 style="font-family:'Syne',sans-serif; font-size:1.05rem; color:#fff; margin-bottom:6px; line-height:1.35;">${escapeHtml(item.title)}</h4>
+              <p style="font-size:0.82rem; color:rgba(255,255,255,0.6); line-height:1.45; margin-bottom:0;">${escapeHtml(item.topics)}</p>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid rgba(255,255,255,0.08); padding-top:12px; margin-top:8px;">
+              <span style="font-size:0.72rem; color:#f59e0b; font-weight:700;">${escapeHtml(item.weightage)}</span>
+              <div style="display:flex; gap:8px; align-items:center;">
+                <a href="${link}" target="_blank" class="btn-sm" style="text-decoration:none; display:inline-block; padding:4px 10px;">👁️ Preview</a>
+                ${item.isCustom ? `
+                  <button type="button" onclick="deleteAdminCustomNote('${item.id}', '${item.storage_path || ''}')" class="btn-revoke" style="padding:4px 8px; font-size:0.75rem;">🗑️ Delete</button>
+                ` : ''}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function deleteAdminCustomNote(id, storagePath) {
+      if (!confirm('Are you sure you want to permanently delete this PDF document?')) return;
+      if (typeof deleteCustomNotePdf === 'function') {
+        await deleteCustomNotePdf(id, storagePath);
+      }
+      await fetchAdminCustomNotes();
+      alert('Document removed.');
+    }
+
+    function updateAdminStats() {
+      const totalStudents = allUsers.length;
+      const approvedStudents = allUsers.filter(u => {
+        const p = userProfilesMap[u.email.toLowerCase()];
+        return p && p.has_esat_access === true;
+      }).length;
+      const pendingStudents = totalStudents - approvedStudents;
+      const totalSubmissions = allSubmissions.length;
+
+      const builtInCount = Object.values(window.SUBJECT_NOTES_CARDS || {}).reduce((sum, arr) => sum + arr.length, 0);
+      const totalNotes = builtInCount + allAdminCustomNotes.length;
+
+      const elTot = document.getElementById('stTotalStudents');
+      const elApp = document.getElementById('stApprovedStudents');
+      const elPen = document.getElementById('stPendingStudents');
+      const elSub = document.getElementById('stTotalSubmissions');
+      const elNot = document.getElementById('stTotalNotes');
+
+      if (elTot) elTot.textContent = totalStudents;
+      if (elApp) elApp.textContent = approvedStudents;
+      if (elPen) elPen.textContent = pendingStudents;
+      if (elSub) elSub.textContent = totalSubmissions;
+      if (elNot) elNot.textContent = totalNotes;
     }
 
     async function fetchStudentAccessData() {
@@ -548,6 +1113,7 @@
 
         allUsers = Object.values(userMap);
         renderAccessTable();
+        updateAdminStats();
       } catch (e) {
         console.error('Error fetching users:', e);
       }
@@ -585,6 +1151,8 @@
       if (elCountAll) elCountAll.textContent = totalCount;
       if (elCountApp) elCountApp.textContent = approvedCount;
       if (elCountPen) elCountPen.textContent = pendingCount;
+      updateAdminStats();
+      updateAdminStats();
 
       if (list.length === 0) {
         tbody.innerHTML = '<tr><td colspan="9" style="text-align:center; padding:24px; color:rgba(255,255,255,0.4);">No registered students found matching the selected filter.</td></tr>';
@@ -791,6 +1359,7 @@
         if (res.ok) {
           allSubmissions = await res.json();
           renderSubmissionsTable();
+          updateAdminStats();
         }
       } catch (e) {
         console.error('Error fetching admin reports:', e);
@@ -805,6 +1374,7 @@
     }
 
     function renderSubmissionsTable() {
+      updateAdminStats();
       const tbody = document.getElementById('adminReportsBody');
       tbody.innerHTML = '';
 

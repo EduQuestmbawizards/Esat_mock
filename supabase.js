@@ -755,3 +755,220 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
   }
 });
+
+// ============================================================
+// ── Custom PDF Chapter Notes & PDF Mocks (Supabase Storage + DB) ──
+// ============================================================
+const ESAT_NOTES_STORAGE_BUCKET = 'esat-notes-pdfs';
+
+// ── Helper: Read cached custom notes from localStorage fallback
+function getLocalCustomNotes() {
+  try {
+    const raw = localStorage.getItem('esat_custom_notes_cache');
+    return raw ? JSON.parse(raw) : [];
+  } catch (e) {
+    return [];
+  }
+}
+
+function saveLocalCustomNotes(notes) {
+  try {
+    localStorage.setItem('esat_custom_notes_cache', JSON.stringify(notes));
+  } catch (e) {}
+}
+
+// ── Fetch all custom uploaded notes & PDF mocks
+async function fetchCustomNotes(subjectId = null) {
+  const localList = getLocalCustomNotes();
+  if (!SUPABASE_CONFIG.url || SUPABASE_CONFIG.url.includes('YOUR_SUPABASE')) {
+    const data = subjectId ? localList.filter(n => n.subject_id === subjectId) : localList;
+    return { ok: true, data };
+  }
+
+  try {
+    const client = getSupabaseClient();
+    if (!client) {
+      const data = subjectId ? localList.filter(n => n.subject_id === subjectId) : localList;
+      return { ok: true, data };
+    }
+
+    let query = client
+      .from('esat_custom_notes')
+      .select('*')
+      .order('created_at', { ascending: false });
+
+    if (subjectId) {
+      query = query.eq('subject_id', subjectId);
+    }
+
+    const { data, error } = await query;
+    if (error) {
+      console.warn('⚠️ fetchCustomNotes DB notice:', error.message);
+      // Fallback to local cache
+      const filtered = subjectId ? localList.filter(n => n.subject_id === subjectId) : localList;
+      return { ok: true, data: filtered };
+    }
+
+    // Merge Supabase data with any local items
+    const map = new Map();
+    (data || []).forEach(item => map.set(String(item.id), item));
+    localList.forEach(item => {
+      if (!map.has(String(item.id))) map.set(String(item.id), item);
+    });
+
+    const merged = Array.from(map.values());
+    saveLocalCustomNotes(merged);
+    return { ok: true, data: merged };
+  } catch (err) {
+    console.warn('⚠️ fetchCustomNotes error:', err.message);
+    const data = subjectId ? localList.filter(n => n.subject_id === subjectId) : localList;
+    return { ok: true, data };
+  }
+}
+
+// ── Fetch custom note by ID
+async function fetchCustomNoteById(noteId) {
+  if (!noteId) return { ok: false, data: null };
+  const localList = getLocalCustomNotes();
+  const localMatch = localList.find(n => String(n.id) === String(noteId));
+
+  try {
+    const client = getSupabaseClient();
+    if (client) {
+      const { data, error } = await client
+        .from('esat_custom_notes')
+        .select('*')
+        .eq('id', noteId)
+        .maybeSingle();
+
+      if (!error && data) {
+        return { ok: true, data };
+      }
+    }
+  } catch (e) {}
+
+  if (localMatch) return { ok: true, data: localMatch };
+  return { ok: false, data: null, error: 'Note not found' };
+}
+
+// ── Upload Custom Note PDF or PDF Mock Exam
+async function uploadCustomNotePdf({ file, subjectId, subjectName, title, topics = '', weightage = 'PDF Notes', isMock = false }) {
+  if (!file) return { ok: false, error: 'Please select a PDF file to upload.' };
+  const isPdf = file.type === 'application/pdf' || /\.pdf$/i.test(file.name || '');
+  if (!isPdf) return { ok: false, error: 'Only PDF (.pdf) files are supported.' };
+
+  const safeFileName = (file.name || 'document.pdf')
+    .replace(/[^a-zA-Z0-9._-]+/g, '_')
+    .replace(/^_+|_+$/g, '');
+  const timestamp = Date.now();
+  const storagePath = `${subjectId || 'general'}/${timestamp}_${safeFileName}`;
+  let pdfUrl = '';
+
+  const client = getSupabaseClient();
+  let uploadedToStorage = false;
+
+  if (client) {
+    try {
+      const { data: uploadData, error: uploadErr } = await client.storage
+        .from(ESAT_NOTES_STORAGE_BUCKET)
+        .upload(storagePath, file, {
+          contentType: 'application/pdf',
+          cacheControl: '3600',
+          upsert: true
+        });
+
+      if (!uploadErr) {
+        uploadedToStorage = true;
+        const { data: urlData } = client.storage
+          .from(ESAT_NOTES_STORAGE_BUCKET)
+          .getPublicUrl(storagePath);
+        pdfUrl = urlData?.publicUrl || `${SUPABASE_CONFIG.url}/storage/v1/object/public/${ESAT_NOTES_STORAGE_BUCKET}/${storagePath}`;
+      } else {
+        console.warn('Supabase storage upload notice:', uploadErr.message);
+      }
+    } catch (e) {
+      console.warn('Storage upload exception:', e);
+    }
+  }
+
+  // Fallback: If Supabase bucket isn't set up yet, create a persistent Data URL or Blob URL
+  if (!pdfUrl) {
+    pdfUrl = await new Promise((resolve) => {
+      const reader = new FileReader();
+      reader.onload = (e) => resolve(e.target.result);
+      reader.onerror = () => resolve(URL.createObjectURL(file));
+      reader.readAsDataURL(file);
+    });
+  }
+
+  const newRecord = {
+    id: timestamp,
+    subject_id: subjectId,
+    subject_name: subjectName || subjectId,
+    title: (title || file.name.replace(/\.pdf$/i, '')).trim(),
+    topics: (topics || '').trim() || (isMock ? 'Full-length PDF Mock Exam' : `Uploaded PDF document (${file.name})`),
+    weightage: (weightage || '').trim() || (isMock ? 'PDF Mock Exam' : 'PDF Notes'),
+    pdf_url: pdfUrl,
+    storage_path: uploadedToStorage ? storagePath : null,
+    file_name: file.name,
+    file_size_bytes: file.size,
+    is_mock: !!isMock,
+    created_at: new Date().toISOString()
+  };
+
+  // Insert to DB if table exists
+  if (client) {
+    try {
+      const { data, error: dbErr } = await client
+        .from('esat_custom_notes')
+        .insert([newRecord])
+        .select()
+        .maybeSingle();
+
+      if (!dbErr && data) {
+        newRecord.id = data.id;
+      }
+    } catch (dbEx) {
+      console.warn('Database insert exception:', dbEx);
+    }
+  }
+
+  // Always save to local cache
+  const localList = getLocalCustomNotes();
+  localList.unshift(newRecord);
+  saveLocalCustomNotes(localList);
+
+  return { ok: true, data: newRecord };
+}
+
+// ── Delete Custom Note PDF
+async function deleteCustomNotePdf(noteId, storagePath) {
+  const client = getSupabaseClient();
+  if (client) {
+    if (storagePath) {
+      await client.storage.from(ESAT_NOTES_STORAGE_BUCKET).remove([storagePath]).catch(() => {});
+    }
+    try {
+      await client.from('esat_custom_notes').delete().eq('id', noteId);
+    } catch (e) {}
+  }
+
+  // Remove from local cache
+  const localList = getLocalCustomNotes().filter(n => String(n.id) !== String(noteId));
+  saveLocalCustomNotes(localList);
+
+  return { ok: true };
+}
+
+// ── Get Supabase Client Helper
+function getSupabaseClient() {
+  if (typeof window !== 'undefined' && window.supabase && typeof window.supabase.createClient === 'function') {
+    if (!window._appSupabaseClient) {
+      window._appSupabaseClient = window.supabase.createClient(SUPABASE_CONFIG.url, SUPABASE_CONFIG.anonKey);
+    }
+    return window._appSupabaseClient;
+  }
+  return null;
+}
+
+

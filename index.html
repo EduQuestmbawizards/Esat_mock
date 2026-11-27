@@ -7,9 +7,10 @@
   <title>EduQuest ESAT – Engineering &amp; Science Admissions Test Portal</title>
   <meta name="description" content="Master the Cambridge & Imperial ESAT exam with official-format Diagnostic, Topic Tests, Module Mocks, and 3-Module Full-Length Mocks. Module-wise 1.0–9.0 Rasch score reporting.">
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="index.css?v=3">
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="supabase.js"></script>
+  <script src="notes-data.js?v=3"></script>
 </head>
 
 <body>
@@ -21,6 +22,7 @@
       <span class="brand-pill">ESAT Platform</span>
     </a>
     <div class="hdr-right" id="authSection">
+      <a href="notes.html" class="hdr-link">📚 Chapter Notes</a>
       <a href="dashboard.html" class="hdr-link">📊 Student Dashboard</a>
       <a href="admin.html" class="hdr-link">🛠️ Admin Portal</a>
       <a href="login.html" class="hdr-btn-primary" id="loginBtn">Sign In / Sign Up</a>
@@ -35,14 +37,15 @@
 
     <!-- TABS (Diagnostic Default Active) -->
     <div class="tabs">
-      <button class="tab-btn active" onclick="showTab('diagnostic')">🎯 Diagnostic Tests (3)</button>
-      <button class="tab-btn" onclick="showTab('full-mock')">🎓 Full Mocks (3)</button>
-      <button class="tab-btn" onclick="showTab('module-mocks')">⏱️ Module Mocks (15)</button>
-      <button class="tab-btn" onclick="showTab('maths1-topics')">📐 Maths 1 Topics (3)</button>
-      <button class="tab-btn" onclick="showTab('maths2-topics')">🔢 Maths 2 Topics (3)</button>
-      <button class="tab-btn" onclick="showTab('physics-topics')">⚡ Physics Topics (3)</button>
-      <button class="tab-btn" onclick="showTab('chem-topics')">🧪 Chemistry Topics (3)</button>
-      <button class="tab-btn" onclick="showTab('bio-topics')">🧬 Biology Topics (3)</button>
+      <button class="tab-btn active" onclick="showTab('diagnostic', event)">🎯 Diagnostic Tests (3)</button>
+      <button class="tab-btn" onclick="showTab('full-mock', event)">🎓 Full Mocks (3)</button>
+      <button class="tab-btn" onclick="showTab('module-mocks', event)">⏱️ Module Mocks (15)</button>
+      <button class="tab-btn" id="btnTabNotes" onclick="showTab('notes', event)" style="background:rgba(59,130,246,0.12); border-color:rgba(59,130,246,0.35); color:#93c5fd;">📚 Chapter Notes</button>
+      <button class="tab-btn" onclick="showTab('maths1-topics', event)">📐 Maths 1 Topics (3)</button>
+      <button class="tab-btn" onclick="showTab('maths2-topics', event)">🔢 Maths 2 Topics (3)</button>
+      <button class="tab-btn" onclick="showTab('physics-topics', event)">⚡ Physics Topics (3)</button>
+      <button class="tab-btn" onclick="showTab('chem-topics', event)">🧪 Chemistry Topics (3)</button>
+      <button class="tab-btn" onclick="showTab('bio-topics', event)">🧬 Biology Topics (3)</button>
     </div>
 
     <!-- 1. FULL MOCK TAB (3 TESTS) -->
@@ -376,6 +379,33 @@
       </div>
     </div>
 
+    <!-- 9. CHAPTER NOTES TAB (ALL SUBJECTS & TOPIC UNITS) -->
+    <div id="tab-notes" class="tab-content">
+      <div class="notes-controls">
+        <div class="subject-filter-bar" id="notesSubjectPills">
+          <!-- Rendered dynamically -->
+        </div>
+        <div style="display:flex; gap:12px; align-items:center;">
+          <input type="text" class="notes-search-input" id="notesHomeSearch" placeholder="🔍 Search chapter notes by title, unit, or topic..." onkeyup="filterHomeNotes()">
+        </div>
+      </div>
+
+      <div class="notes-info-banner">
+        <div class="notes-info-text">
+          <h3 id="notesSubjectHeading">📚 ESAT Study Guides &amp; Chapter Notes</h3>
+          <p id="notesSubjectDesc">Comprehensive topic notes aligned with the official Cambridge &amp; Imperial ESAT specification. Master core formulas, traps, and speed techniques.</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+          <button type="button" id="notesRelatedTestBtn" class="card-btn" style="background:rgba(16,185,129,0.18); border:1px solid rgba(16,185,129,0.4); color:#34d399; padding:8px 16px; border-radius:8px; font-weight:700; cursor:pointer;">🎯 Practice Tests →</button>
+          <a href="notes.html" class="card-btn" style="background:#3b82f6; color:#fff; border:none; text-decoration:none; padding:8px 18px; border-radius:8px; font-weight:700;">Open Notes Reader →</a>
+        </div>
+      </div>
+
+      <div class="cards" id="notesCardsGrid">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+
   </main>
 
   <!-- FOOTER -->
@@ -384,9 +414,24 @@
   </footer>
 
   <script>
+    let currentNotesSubject = 'all';
+    let currentNotesSearch = '';
+    let customNotesList = [];
+
     document.addEventListener('DOMContentLoaded', async () => {
       await renderAuthHeader();
       await updateCardLockStatus();
+
+      const urlParams = new URLSearchParams(window.location.search);
+      if (urlParams.get('tab') === 'notes') {
+        showTab('notes');
+        if (urlParams.get('subject')) {
+          setNotesSubjectFilter(urlParams.get('subject'));
+        }
+      } else {
+        // Preload notes cards in background so they are ready when user clicks tab
+        initNotesTab();
+      }
     });
 
     async function getUserSession() {
@@ -422,12 +467,14 @@
           <span style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); padding:4px 12px; border-radius:20px; color:#fff; font-size:0.82rem; font-weight:600; display:inline-flex; align-items:center; gap:6px;">
             ${isAdmin ? '🔑 Admin' : '👨‍🎓'} <span>${email}</span>
           </span>
+          <a href="notes.html" class="hdr-link" style="color:#93c5fd; font-weight:600;">📚 Chapter Notes</a>
           <a href="dashboard.html" class="hdr-link" style="color:#60a5fa; font-weight:600;">📊 Student Dashboard</a>
           ${isAdmin ? '<a href="admin.html" class="hdr-link" style="color:#f59e0b; font-weight:600;">🛠️ Admin Control</a>' : ''}
           <button onclick="window.supabaseLogout()" class="hdr-link" style="background:rgba(220,38,38,0.15); border:1px solid rgba(220,38,38,0.4); color:#f87171; cursor:pointer; padding:5px 12px; border-radius:6px; font-weight:600;">🚪 Logout</button>
         `;
       } else {
         authSection.innerHTML = `
+          <a href="notes.html" class="hdr-link" style="color:#93c5fd; font-weight:600;">📚 Chapter Notes</a>
           <a href="dashboard.html" class="hdr-link">📊 Student Dashboard</a>
           <a href="admin.html" class="hdr-link">🛠️ Admin Portal</a>
           <a href="login.html" class="hdr-btn-primary" id="loginBtn">Sign In / Sign Up</a>
@@ -462,8 +509,8 @@
         const hasMock = isAdmin || (hasOverall && profile && profile.has_esat_mock_access === true);
         const hasTopic = isAdmin || (hasOverall && profile && profile.has_esat_topic_access === true);
 
-        // Apply lock states to cards
-        document.querySelectorAll('.card-btn').forEach(btn => {
+        // Apply lock states to test cards (exclude notes cards which have their own lock management)
+        document.querySelectorAll('.assessment-card .card-btn, .test-card .card-btn').forEach(btn => {
           const href = btn.getAttribute('href') || '';
           
           // 1st Diagnostic Test is ALWAYS UNLOCKED for everyone!
@@ -519,14 +566,247 @@
       }
     }
 
-    function showTab(tabName) {
+    function showTab(tabName, evt) {
       document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
       document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
 
-      event.target.classList.add('active');
+      if (evt && evt.target) {
+        evt.target.classList.add('active');
+      } else {
+        const btn = document.getElementById(tabName === 'notes' ? 'btnTabNotes' : '') || 
+                    Array.from(document.querySelectorAll('.tab-btn')).find(b => b.getAttribute('onclick')?.includes(`'${tabName}'`));
+        if (btn) btn.classList.add('active');
+      }
+
       const target = document.getElementById(`tab-${tabName}`);
       if (target) target.classList.add('active');
+
+      if (tabName === 'notes') {
+        initNotesTab();
+      }
     }
+
+    // ── CHAPTER NOTES LOGIC ──
+    let currentNotesFilter = 'all';
+    let allCustomNotes = [];
+    let cachedUserAuth = { checked: false, isLoggedIn: false, isAdmin: false, email: '', hasNotesAccess: false };
+
+    async function checkUserNotesAccess() {
+      if (cachedUserAuth.checked) return cachedUserAuth;
+      try {
+        const session = await getUserSession();
+        const isLoggedIn = !!(session && session.user && session.user.email);
+        const email = isLoggedIn ? session.user.email.toLowerCase().trim() : '';
+        const isAdmin = email === 'rupali.eduquest@gmail.com';
+        let hasNotesAccess = isAdmin;
+
+        if (isLoggedIn && !isAdmin) {
+          try {
+            const headers = { 'apikey': SUPABASE_CONFIG.anonKey, 'Authorization': `Bearer ${SUPABASE_CONFIG.anonKey}` };
+            const res = await fetch(`${SUPABASE_CONFIG.url}/rest/v1/profiles?email=eq.${encodeURIComponent(email)}`, { headers });
+            if (res.ok) {
+              const list = await res.json();
+              if (list && list.length > 0) {
+                const p = list[0];
+                hasNotesAccess = p.has_esat_access === true || p.has_esat_mock_access === true || p.has_esat_fullmock_access === true;
+              }
+            }
+          } catch (e) {
+            console.warn('Profile notes check error:', e);
+          }
+        }
+
+        cachedUserAuth = { checked: true, isLoggedIn, isAdmin, email, hasNotesAccess };
+      } catch (err) {
+        cachedUserAuth = { checked: true, isLoggedIn: false, isAdmin: false, email: '', hasNotesAccess: false };
+      }
+      return cachedUserAuth;
+    }
+
+    async function initNotesTab() {
+      // 1. Immediately render pills and cards synchronously so the UI never displays an empty state or lag
+      renderNotesSubjectPills();
+      renderHomeNotesCards();
+
+      // 2. Asynchronously verify auth & custom notes and update cards
+      await checkUserNotesAccess();
+      renderHomeNotesCards();
+      loadCustomNotesForHome();
+    }
+
+    function renderNotesSubjectPills() {
+      const container = document.getElementById('notesSubjectPills');
+      if (!container) return;
+      const subjects = window.ESAT_NOTES_SUBJECTS || [];
+      let html = `<button type="button" class="subject-pill-btn ${currentNotesFilter === 'all' ? 'active' : ''}" onclick="setNotesSubjectFilter('all')">🌟 All Subjects</button>`;
+      subjects.forEach(sub => {
+        const shortName = sub.name.replace(/\s*\(Compulsory\)/, '');
+        html += `<button type="button" class="subject-pill-btn ${currentNotesFilter === sub.id ? 'active' : ''}" onclick="setNotesSubjectFilter('${sub.id}')">${sub.icon} ${shortName}</button>`;
+      });
+      container.innerHTML = html;
+    }
+
+    function setNotesSubjectFilter(subjId) {
+      currentNotesFilter = subjId;
+      renderNotesSubjectPills();
+      renderHomeNotesCards();
+    }
+
+    function filterHomeNotes() {
+      renderHomeNotesCards();
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    function renderHomeNotesCards() {
+      const grid = document.getElementById('notesCardsGrid');
+      if (!grid) return;
+      const search = (document.getElementById('notesHomeSearch')?.value || '').toLowerCase().trim();
+      const subjects = window.ESAT_NOTES_SUBJECTS || [];
+      const cardsObj = window.SUBJECT_NOTES_CARDS || {};
+
+      const headingEl = document.getElementById('notesSubjectHeading');
+      const descEl = document.getElementById('notesSubjectDesc');
+      const testBtnEl = document.getElementById('notesRelatedTestBtn');
+
+      const subjectTabMap = {
+        'all': { tab: 'module-mocks', label: '⚡ Practice ESAT Mocks →' },
+        'esat-maths1': { tab: 'maths1-topics', label: '🎯 Practice Maths 1 Topic Tests →' },
+        'esat-maths2': { tab: 'maths2-topics', label: '🎯 Practice Maths 2 Topic Tests →' },
+        'esat-physics': { tab: 'physics-topics', label: '🎯 Practice Physics Topic Tests →' },
+        'esat-chem': { tab: 'chem-topics', label: '🎯 Practice Chemistry Topic Tests →' },
+        'esat-bio': { tab: 'bio-topics', label: '🎯 Practice Biology Topic Tests →' }
+      };
+
+      const currentMap = subjectTabMap[currentNotesFilter] || subjectTabMap['all'];
+      if (testBtnEl) {
+        testBtnEl.textContent = currentMap.label;
+        testBtnEl.onclick = () => showTab(currentMap.tab);
+      }
+
+      if (currentNotesFilter === 'all') {
+        if (headingEl) headingEl.textContent = '📚 ESAT Complete Syllabus Chapter Notes';
+        if (descEl) descEl.textContent = 'Complete notes for compulsory Mathematics 1, plus Maths 2, Physics, Chemistry, and Biology modules.';
+      } else {
+        const s = subjects.find(x => x.id === currentNotesFilter);
+        if (s) {
+          if (headingEl) headingEl.textContent = `${s.icon} ${s.name} Notes & Formulae`;
+          if (descEl) descEl.textContent = s.desc;
+        }
+      }
+
+      let list = [];
+      if (currentNotesFilter === 'all') {
+        subjects.forEach(sub => {
+          (cardsObj[sub.id] || []).forEach(c => list.push({ ...c, subjectIcon: sub.icon }));
+        });
+        if (list.length === 0 && Object.keys(cardsObj).length > 0) {
+          Object.keys(cardsObj).forEach(k => {
+            (cardsObj[k] || []).forEach(c => list.push({ ...c, subjectIcon: '📐' }));
+          });
+        }
+      } else {
+        const s = subjects.find(x => x.id === currentNotesFilter);
+        (cardsObj[currentNotesFilter] || []).forEach(c => list.push({ ...c, subjectIcon: s ? s.icon : '📐' }));
+      }
+
+      // Add custom uploaded notes
+      const filteredCustom = allCustomNotes.filter(cn => {
+        if (currentNotesFilter !== 'all' && cn.subject_id !== currentNotesFilter) return false;
+        return true;
+      });
+
+      filteredCustom.forEach(cn => {
+        list.push({
+          id: cn.id,
+          isCustom: true,
+          subjectId: cn.subject_id,
+          subjectName: cn.subject_name || cn.subject_id,
+          subjectIcon: '📄',
+          unit: 'PDF',
+          title: cn.title,
+          weightage: cn.weightage || (cn.is_mock ? 'PDF Mock Exam' : 'PDF Notes'),
+          topics: cn.topics || cn.file_name || 'Uploaded PDF notes',
+          readMins: 15,
+          isMock: cn.is_mock,
+          pdfUrl: cn.pdf_url
+        });
+      });
+
+      if (search) {
+        list = list.filter(item => 
+          item.title.toLowerCase().includes(search) ||
+          (item.topics && item.topics.toLowerCase().includes(search)) ||
+          item.subjectName.toLowerCase().includes(search)
+        );
+      }
+
+      if (list.length === 0) {
+        grid.innerHTML = '<div style="grid-column: 1/-1; text-align:center; padding:40px; color:rgba(255,255,255,0.4);">No chapter notes matching your search.</div>';
+        return;
+      }
+
+      const hasAccess = cachedUserAuth.hasNotesAccess;
+      const isLoggedIn = cachedUserAuth.isLoggedIn;
+      const email = cachedUserAuth.email;
+
+      grid.innerHTML = list.map(item => {
+        const isComp = item.subjectId === 'esat-maths1';
+        const link = item.isCustom ? `notes.html?customId=${item.id}` : `notes.html?id=${item.id}`;
+
+        let btnHtml = '';
+        let statusBadge = '';
+
+        if (hasAccess) {
+          statusBadge = '<span class="note-time-pill" style="background:rgba(16,185,129,0.15); color:#34d399; border:1px solid rgba(16,185,129,0.3);">🟢 Unlocked</span>';
+          btnHtml = `<a href="${link}" class="card-btn" style="background:#3b82f6; color:#fff; border:none; text-decoration:none;">Read Notes →</a>`;
+        } else {
+          statusBadge = '<span class="note-time-pill" style="background:rgba(239,68,68,0.15); color:#f87171; border:1px solid rgba(239,68,68,0.3);">🔒 Locked</span>';
+          if (!isLoggedIn) {
+            btnHtml = `<a href="login.html?redirect=${encodeURIComponent(link)}" class="card-btn" style="background:rgba(239,68,68,0.12); color:#f87171; border:1px solid rgba(239,68,68,0.35); text-decoration:none;">🔒 Locked · Sign In to Unlock →</a>`;
+          } else {
+            btnHtml = `<button type="button" class="card-btn" onclick="promptNotesAccess('${escapeHtml(email)}')" style="background:rgba(239,68,68,0.12); color:#f87171; border:1px solid rgba(239,68,68,0.35); cursor:pointer;">🔒 Locked (Admin Approval Req)</button>`;
+          }
+        }
+
+        return `
+          <div class="note-chapter-card" style="${!hasAccess ? 'border-color:rgba(239,68,68,0.22);' : ''}">
+            <div class="note-card-badge-row">
+              <span class="note-unit-pill">${item.isCustom ? (item.isMock ? '🏆 MOCK' : '📄 PDF') : 'UNIT ' + item.unit}</span>
+              ${statusBadge}
+              <span class="note-time-pill">⏱ ~${item.readMins} min</span>
+            </div>
+            <div class="note-card-title">${escapeHtml(item.title)}</div>
+            <div class="note-card-topics">${escapeHtml(item.topics)}</div>
+            <div class="note-card-footer">
+              <span class="tag ${isComp ? 'tag-compulsory' : 'tag-elective'}">${escapeHtml(item.weightage)}</span>
+              ${btnHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function promptNotesAccess(email) {
+      alert(`🔒 Chapter Notes Access Locked\\n\\nYour student account (${email || 'Student'}) requires ESAT notes clearance.\\n\\nPlease contact the Administrator to unlock:\\nrupali.eduquest@gmail.com`);
+    }
+
+    async function loadCustomNotesForHome() {
+      if (typeof fetchCustomNotes === 'function') {
+        const res = await fetchCustomNotes();
+        if (res.ok && res.data) {
+          allCustomNotes = res.data;
+          renderHomeNotesCards();
+        }
+      }
+    }
+
+
   </script>
 </body>
 

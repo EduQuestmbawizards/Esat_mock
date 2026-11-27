@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESAT Chapter Notes – EduQuest ESAT Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css?v=3">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script>
+    if (window.pdfjsLib) {
+      pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="access-check.js"></script>
+  <script src="notes-data.js?v=3"></script>
+  <style>
+    /* ── ESAT Chapter Notes Reading Interface ── */
+    :root {
+      --notes-bg: #0d0d14;
+      --notes-card: #141422;
+      --notes-border: rgba(255, 255, 255, 0.1);
+      --notes-border-accent: rgba(59, 130, 246, 0.35);
+      --notes-text: #f3f4f6;
+      --notes-muted: #9ca3af;
+      --notes-blue: #3b82f6;
+      --notes-purple: #8b5cf6;
+      --notes-amber: #f59e0b;
+      --notes-green: #10b981;
+    }
+
+    body {
+      background: var(--notes-bg);
+      color: var(--notes-text);
+      font-family: 'IBM Plex Sans', sans-serif;
+      min-height: 100vh;
+      line-height: 1.65;
+    }
+
+    .notes-shell {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 320px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    /* ── Sticky Sidebar ── */
+    .notes-sidebar {
+      position: sticky;
+      top: 84px;
+      max-height: calc(100vh - 100px);
+      overflow-y: auto;
+      background: var(--notes-card);
+      border: 1px solid var(--notes-border);
+      border-radius: 16px;
+      padding: 20px;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(59, 130, 246, 0.4) transparent;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .sidebar-section {
+      margin-bottom: 22px;
+    }
+
+    .sidebar-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .sidebar-heading {
+      font-family: 'Syne', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #fff;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--notes-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .unit-nav-group {
+      margin-bottom: 14px;
+    }
+
+    .unit-nav-subject {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #93c5fd;
+      padding: 6px 10px;
+      background: rgba(59, 130, 246, 0.1);
+      border-radius: 8px;
+      margin-bottom: 6px;
+      border: 1px solid rgba(59, 130, 246, 0.2);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .unit-nav-link {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: #d1d5db;
+      font-size: 0.82rem;
+      font-weight: 500;
+      transition: all 0.15s;
+      margin-bottom: 3px;
+      border: 1px solid transparent;
+    }
+
+    .unit-nav-link:hover {
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      border-color: rgba(59, 130, 246, 0.3);
+    }
+
+    .unit-nav-link.active {
+      background: rgba(59, 130, 246, 0.2);
+      color: #fff;
+      font-weight: 700;
+      border: 1px solid #3b82f6;
+    }
+
+    .unit-nav-num {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 0.72rem;
+      font-family: 'IBM Plex Mono', monospace;
+    }
+
+    .toc-list {
+      list-style: none;
+    }
+
+    .toc-link {
+      display: block;
+      padding: 6px 10px;
+      border-left: 2px solid rgba(255, 255, 255, 0.1);
+      color: #9ca3af;
+      text-decoration: none;
+      font-size: 0.8rem;
+      line-height: 1.4;
+      transition: all 0.15s;
+    }
+
+    .toc-link:hover,
+    .toc-link.active {
+      color: #60a5fa;
+      border-left: 3px solid #3b82f6;
+      background: rgba(59, 130, 246, 0.08);
+      font-weight: 600;
+    }
+
+    /* ── Main Notes Article ── */
+    .notes-main {
+      min-width: 0;
+    }
+
+    .notes-hero-card {
+      background: var(--notes-card);
+      border: 1px solid var(--notes-border);
+      border-top: 4px solid #3b82f6;
+      border-radius: 18px;
+      padding: 28px 32px;
+      margin-bottom: 22px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .notes-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .notes-pill {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      color: #e5e7eb;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .notes-pill.unlocked {
+      background: rgba(16, 185, 129, 0.15);
+      color: #34d399;
+      border-color: rgba(16, 185, 129, 0.4);
+    }
+
+    .notes-pill.compulsory {
+      background: rgba(59, 130, 246, 0.15);
+      color: #93c5fd;
+      border-color: rgba(59, 130, 246, 0.4);
+    }
+
+    .notes-hero-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+
+    .notes-hero-topics {
+      font-size: 0.9rem;
+      color: #9ca3af;
+      line-height: 1.6;
+    }
+
+    .notes-article-card {
+      background: var(--notes-card);
+      border: 1px solid var(--notes-border);
+      border-radius: 18px;
+      padding: 34px 38px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .notes-prose {
+      color: #e5e7eb;
+      font-size: 0.98rem;
+      line-height: 1.75;
+      max-width: 900px;
+    }
+
+    .notes-prose h1 { display: none; }
+
+    .notes-prose h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #fff;
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #3b82f6;
+      scroll-margin-top: 100px;
+    }
+
+    .notes-prose h2:first-of-type {
+      margin-top: 4px;
+    }
+
+    .notes-prose h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #93c5fd;
+      margin: 24px 0 10px;
+      scroll-margin-top: 100px;
+    }
+
+    .notes-prose h4 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #e0e7ff;
+      margin: 18px 0 8px;
+    }
+
+    .notes-prose p {
+      margin-bottom: 14px;
+      color: #d1d5db;
+    }
+
+    .notes-prose strong {
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .notes-prose em {
+      color: #cbd5e1;
+    }
+
+    .notes-prose ul, .notes-prose ol {
+      margin: 0 0 16px 24px;
+      color: #d1d5db;
+    }
+
+    .notes-prose li {
+      margin-bottom: 6px;
+    }
+
+    .notes-prose ul li::marker {
+      color: #3b82f6;
+    }
+
+    .notes-prose hr {
+      border: none;
+      border-top: 1px dashed rgba(255, 255, 255, 0.15);
+      margin: 28px 0;
+    }
+
+    .notes-prose blockquote {
+      background: rgba(59, 130, 246, 0.08);
+      border: 1px solid rgba(59, 130, 246, 0.25);
+      border-left: 4px solid #3b82f6;
+      border-radius: 0 10px 10px 0;
+      padding: 14px 18px;
+      margin: 18px 0;
+      color: #e2e8f0;
+      font-size: 0.94rem;
+    }
+
+    .notes-prose code {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.88em;
+      color: #67e8f9;
+    }
+
+    /* Tables */
+    .notes-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 18px 0 24px;
+      border-radius: 12px;
+      border: 1px solid var(--notes-border);
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .notes-prose table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    .notes-prose th {
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      font-weight: 700;
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 2px solid #3b82f6;
+      font-family: 'Syne', sans-serif;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+    }
+
+    .notes-prose td {
+      padding: 10px 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      color: #d1d5db;
+      vertical-align: top;
+    }
+
+    .notes-prose tbody tr:nth-child(even) {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .notes-prose tbody tr:hover {
+      background: rgba(59, 130, 246, 0.05);
+    }
+
+    /* Pager Card */
+    .notes-pager {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .pager-card {
+      background: var(--notes-card);
+      border: 1px solid var(--notes-border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      text-decoration: none;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      transition: all 0.2s;
+    }
+
+    .pager-card:hover {
+      border-color: #3b82f6;
+      background: rgba(59, 130, 246, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .pager-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #93c5fd;
+      font-weight: 700;
+    }
+
+    .pager-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #fff;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .mobile-sidebar-btn {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      .notes-shell {
+        grid-template-columns: 1fr;
+        padding: 16px 14px 40px;
+      }
+
+      .notes-sidebar {
+        display: none;
+        position: fixed;
+        inset: 70px 14px 14px 14px;
+        z-index: 200;
+        max-height: none;
+        background: #141422;
+      }
+
+      .notes-sidebar.open {
+        display: block;
+      }
+
+      .mobile-sidebar-btn {
+        display: inline-block;
+      }
+
+      .notes-article-card {
+        padding: 22px 18px;
+      }
+
+      .notes-hero-card {
+        padding: 20px 18px;
+      }
+
+      .notes-pager {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="hdr">
+    <a href="index.html" class="brand">
+      <span class="brand-icon">📐</span>
+      <span>EduQuest</span>
+      <span class="brand-pill">ESAT Notes</span>
+    </a>
+    <div class="hdr-right">
+      <button type="button" class="btn-sm mobile-sidebar-btn" onclick="toggleNotesSidebar()">📑 Syllabus &amp; Chapters</button>
+      <a href="index.html" class="hdr-link">🏠 Home Portal</a>
+      <a href="dashboard.html" class="hdr-link">📊 Dashboard</a>
+      <a href="admin.html" class="hdr-link">🛠️ Admin</a>
+    </div>
+  </header>
+
+  <div class="notes-shell">
+    <!-- LEFT SIDEBAR -->
+    <aside class="notes-sidebar" id="notesSidebar">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">
+          <span>📚 ESAT Modules</span>
+        </div>
+        <div id="sidebarUnitNav">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-heading">
+          <span>🧭 On This Page</span>
+        </div>
+        <ul class="toc-list" id="tocList">
+          <!-- Rendered dynamically -->
+        </ul>
+      </div>
+    </aside>
+
+    <!-- MAIN ARTICLE -->
+    <main class="notes-main">
+      <div class="notes-hero-card" id="notesHero">
+        <!-- Rendered dynamically -->
+      </div>
+      <article class="notes-article-card">
+        <div class="notes-prose" id="notesContent">
+          <!-- Rendered dynamically -->
+        </div>
+      </article>
+      <div class="notes-pager" id="notesPager">
+        <!-- Rendered dynamically -->
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function toggleNotesSidebar() {
+      document.getElementById('notesSidebar').classList.toggle('open');
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    function formatInlineMarkdown(text) {
+      let s = escapeHtml(text);
+      // Protect backslash escaped items
+      s = s.replace(/\\([*_`])/g, (_, ch) => '&#' + ch.charCodeAt(0) + ';');
+      // Inline code
+      s = s.replace(/`([^`]+)`/g, '<code>$1</code>');
+      // Bold + italic
+      s = s.replace(/\*\*\*([^*]+)\*\*\*/g, '<strong><em>$1</em></strong>');
+      // Bold
+      s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+      // Italic
+      s = s.replace(/(^|[\s(—–\[:])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+      return s;
+    }
+
+    function slugify(text) {
+      return text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    }
+
+    function renderMarkdownToHtml(md) {
+      const lines = md.replace(/\r\n/g, '\n').split('\n');
+      const out = [];
+      const toc = [];
+      let i = 0;
+
+      const isTableRow = (line) => /^\s*\|.*\|\s*$/.test(line);
+      const isTableSep = (line) => /^\s*\|[\s:|\-]+\|\s*$/.test(line) && line.includes('---');
+      const isBullet = (line) => /^(\s*)[-*]\s+(.*)$/.exec(line);
+      const isOrdered = (line) => /^(\s*)\d+\.\s+(.*)$/.exec(line);
+
+      function parseTableCells(rowLine) {
+        let trimmed = rowLine.trim();
+        if (trimmed.startsWith('|')) trimmed = trimmed.slice(1);
+        if (trimmed.endsWith('|')) trimmed = trimmed.slice(0, -1);
+        return trimmed.split('|').map(c => formatInlineMarkdown(c.trim()));
+      }
+
+      while (i < lines.length) {
+        const line = lines[i];
+        const trimmed = line.trim();
+
+        if (!trimmed) {
+          i++;
+          continue;
+        }
+
+        // Horizontal rule
+        if (/^---+$/.test(trimmed)) {
+          out.push('<hr>');
+          i++;
+          continue;
+        }
+
+        // Headings
+        const hMatch = /^(#{1,4})\s+(.*)$/.exec(trimmed);
+        if (hMatch) {
+          const level = hMatch[1].length;
+          const rawTitle = hMatch[2].trim();
+          const id = slugify(rawTitle);
+          if (level === 2 || level === 3) {
+            toc.push({ id, title: rawTitle, level });
+          }
+          out.push(`<h${level} id="${id}">${formatInlineMarkdown(rawTitle)}</h${level}>`);
+          i++;
+          continue;
+        }
+
+        // Blockquotes
+        if (trimmed.startsWith('>')) {
+          const quoteLines = [];
+          while (i < lines.length && lines[i].trim().startsWith('>')) {
+            quoteLines.push(lines[i].trim().replace(/^>\s?/, ''));
+            i++;
+          }
+          out.push(`<blockquote><p>${quoteLines.map(formatInlineMarkdown).join('<br>')}</p></blockquote>`);
+          continue;
+        }
+
+        // Tables
+        if (isTableRow(line) && i + 1 < lines.length && isTableSep(lines[i + 1])) {
+          const headers = parseTableCells(line);
+          i += 2;
+          const rows = [];
+          while (i < lines.length && isTableRow(lines[i])) {
+            rows.push(parseTableCells(lines[i]));
+            i++;
+          }
+          let tbl = '<div class="notes-table-wrap"><table><thead><tr>';
+          tbl += headers.map(h => `<th>${h}</th>`).join('');
+          tbl += '</tr></thead><tbody>';
+          rows.forEach(r => {
+            tbl += '<tr>' + r.map(c => `<td>${c}</td>`).join('') + '</tr>';
+          });
+          tbl += '</tbody></table></div>';
+          out.push(tbl);
+          continue;
+        }
+
+        // Lists
+        if (isBullet(line) || isOrdered(line)) {
+          const ordered = !!isOrdered(line);
+          const tag = ordered ? 'ol' : 'ul';
+          let htmlList = `<${tag}>`;
+          while (i < lines.length) {
+            const cur = lines[i];
+            const b = isBullet(cur);
+            const o = isOrdered(cur);
+            if (!b && !o) break;
+            const match = b || o;
+            const indent = match[1].length;
+            if (indent >= 2) {
+              const subOrdered = !!o;
+              const subTag = subOrdered ? 'ol' : 'ul';
+              let subHtml = `<${subTag}>`;
+              while (i < lines.length) {
+                const subCur = lines[i];
+                const sb = isBullet(subCur);
+                const so = isOrdered(subCur);
+                const subM = sb || so;
+                if (!subM || subM[1].length < 2) break;
+                subHtml += `<li>${formatInlineMarkdown(subM[2])}</li>`;
+                i++;
+              }
+              subHtml += `</${subTag}>`;
+              if (htmlList.endsWith('</li>')) {
+                htmlList = htmlList.slice(0, -5) + subHtml + '</li>';
+              } else {
+                htmlList += `<li>${subHtml}</li>`;
+              }
+              continue;
+            }
+            if ((ordered && !o) || (!ordered && !b)) break;
+            htmlList += `<li>${formatInlineMarkdown(match[2])}</li>`;
+            i++;
+          }
+          htmlList += `</${tag}>`;
+          out.push(htmlList);
+          continue;
+        }
+
+        // Paragraph
+        const paraLines = [];
+        while (
+          i < lines.length &&
+          lines[i].trim() !== '' &&
+          !/^#{1,4}\s+/.test(lines[i].trim()) &&
+          !/^---+$/.test(lines[i].trim()) &&
+          !lines[i].trim().startsWith('>') &&
+          !isBullet(lines[i]) &&
+          !isOrdered(lines[i]) &&
+          !(isTableRow(lines[i]) && i + 1 < lines.length && isTableSep(lines[i + 1]))
+        ) {
+          paraLines.push(lines[i].trim());
+          i++;
+        }
+        if (paraLines.length > 0) {
+          out.push(`<p>${paraLines.map(formatInlineMarkdown).join(' ')}</p>`);
+        }
+      }
+
+      return { html: out.join('\n'), toc };
+    }
+
+    async function checkNotesAccessGuard() {
+      let session = null;
+      if (window.supabase && typeof window.supabase.createClient === 'function') {
+        try {
+          const client = window.supabase.createClient(SUPABASE_CONFIG.url, SUPABASE_CONFIG.anonKey);
+          const res = await client.auth.getSession();
+          if (res && res.data && res.data.session) session = res.data.session;
+        } catch (e) {}
+      }
+      if (!session) {
+        const custom = localStorage.getItem('eduquest_custom_session');
+        if (custom) {
+          try { session = JSON.parse(custom); } catch (e) {}
+        }
+      }
+
+      const email = session && session.user && session.user.email ? session.user.email.toLowerCase().trim() : '';
+      const isAdmin = email === 'rupali.eduquest@gmail.com';
+      if (isAdmin) return { granted: true, email };
+
+      if (!session || !email) {
+        return { granted: false, reason: 'guest', email: '' };
+      }
+
+      // Check profile permissions in Supabase
+      try {
+        const headers = { 'apikey': SUPABASE_CONFIG.anonKey, 'Authorization': `Bearer ${SUPABASE_CONFIG.anonKey}` };
+        const res = await fetch(`${SUPABASE_CONFIG.url}/rest/v1/profiles?email=eq.${encodeURIComponent(email)}`, { headers });
+        if (res.ok) {
+          const list = await res.json();
+          if (list && list.length > 0) {
+            const p = list[0];
+            if (p.has_esat_access === true || p.has_esat_mock_access === true || p.has_esat_fullmock_access === true) {
+              return { granted: true, email };
+            }
+          }
+        }
+      } catch (err) {
+        console.warn('Access guard profile check failed:', err);
+      }
+
+      return { granted: false, reason: 'unauthorized', email };
+    }
+
+    function showLockedScreen(reason, email) {
+      const currentUrl = window.location.href;
+      document.body.innerHTML = `
+        <div style="min-height:100vh; background:#0d0d14; color:#f3f4f6; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:24px; font-family:'IBM Plex Sans',sans-serif; text-align:center;">
+          <div style="font-size:3.5rem; margin-bottom:12px;">🔒</div>
+          <h1 style="font-family:'Syne',sans-serif; font-size:1.8rem; color:#f87171; margin-bottom:12px;">Chapter Notes Locked</h1>
+          <p style="color:rgba(255,255,255,0.7); max-width:540px; font-size:0.95rem; line-height:1.6; margin-bottom:24px;">
+            ${reason === 'guest' 
+              ? 'Complete chapter notes and full revision modules require an authorized EduQuest student account. Please sign in to access your unlocked notes.' 
+              : `Your account (<strong>${escapeHtml(email)}</strong>) is currently locked for full chapter notes. To request clearance, please contact the administrator:`}
+          </p>
+          <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.1); border-radius:12px; padding:16px 24px; margin-bottom:24px; display:inline-block;">
+            <div style="font-size:0.8rem; text-transform:uppercase; color:#93c5fd; font-weight:700; letter-spacing:0.05em; margin-bottom:4px;">Administrator Contact</div>
+            <a href="mailto:rupali.eduquest@gmail.com" style="color:#60a5fa; font-weight:700; text-decoration:none; font-size:1.05rem;">rupali.eduquest@gmail.com</a>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center;">
+            ${reason === 'guest' 
+              ? `<a href="login.html?redirect=${encodeURIComponent(currentUrl)}" style="background:#3b82f6; color:#fff; padding:10px 24px; border-radius:8px; text-decoration:none; font-weight:700;">Sign In / Sign Up →</a>` 
+              : `<button onclick="window.supabaseLogout()" style="background:rgba(220,38,38,0.2); border:1px solid rgba(220,38,38,0.4); color:#f87171; padding:10px 20px; border-radius:8px; cursor:pointer; font-weight:600;">🚪 Switch Account</button>`}
+            <a href="index.html?tab=notes" style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); color:#d1d5db; padding:10px 20px; border-radius:8px; text-decoration:none; font-weight:600;">← Back to Notes Portal</a>
+          </div>
+        </div>
+      `;
+    }
+
+    document.addEventListener('DOMContentLoaded', async () => {
+      const access = await checkNotesAccessGuard();
+      if (!access.granted) {
+        showLockedScreen(access.reason, access.email);
+        return;
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const customId = params.get('customId');
+
+      if (customId) {
+        await renderCustomPdfNote(customId);
+        return;
+      }
+
+      const noteId = params.get('id') || 'esat-note-maths1-guide';
+      const note = (window.ESAT_NOTES_DATA && window.ESAT_NOTES_DATA[noteId]) ||
+                   (window.ESAT_NOTES_DATA && window.ESAT_NOTES_DATA['esat-note-maths1-guide']);
+
+      if (!note) {
+        document.getElementById('notesHero').innerHTML = `<h2>Chapter Note Not Found</h2>`;
+        return;
+      }
+
+      document.title = `${note.title} – ESAT Notes | EduQuest`;
+
+      // Hero Card
+      const isCompulsory = note.subjectId === 'esat-maths1';
+      document.getElementById('notesHero').innerHTML = `
+        <div class="notes-badges">
+          <span class="notes-pill unlocked">🔓 Full Study Guide</span>
+          <span class="notes-pill ${isCompulsory ? 'compulsory' : ''}">${escapeHtml(note.subjectName)}</span>
+          <span class="notes-pill">${escapeHtml(note.weightage)}</span>
+          <span class="notes-pill">⏱ ~${note.readMins} min read</span>
+        </div>
+        <h1 class="notes-hero-title">${escapeHtml(note.title)}</h1>
+        <p class="notes-hero-topics"><strong>Topics Covered:</strong> ${escapeHtml(note.topics)}</p>
+      `;
+
+      // Render Markdown body
+      const { html, toc } = renderMarkdownToHtml(note.content);
+      const contentEl = document.getElementById('notesContent');
+      contentEl.innerHTML = html;
+
+      // Render KaTeX Math formulas
+      if (window.renderMathInElement) {
+        renderMathInElement(contentEl, {
+          delimiters: [
+            { left: '$$', right: '$$', display: true },
+            { left: '$', right: '$', display: false },
+            { left: '\\(', right: '\\)', display: false },
+            { left: '\\[', right: '\\]', display: true }
+          ],
+          throwOnError: false
+        });
+      }
+
+      // Populate Table of Contents
+      const tocEl = document.getElementById('tocList');
+      if (toc.length > 0) {
+        tocEl.innerHTML = toc.map((item, idx) => `
+          <li>
+            <a href="#${item.id}" class="toc-link ${idx === 0 ? 'active' : ''}" style="${item.level === 3 ? 'padding-left:18px; font-size:0.76rem;' : ''}">
+              ${escapeHtml(item.title)}
+            </a>
+          </li>
+        `).join('');
+      } else {
+        tocEl.innerHTML = `<li style="padding:6px 10px; color:#6b7280; font-size:0.8rem;">No sub-sections available</li>`;
+      }
+
+      // Sidebar Unit Navigation
+      const navEl = document.getElementById('sidebarUnitNav');
+      const subjects = window.ESAT_NOTES_SUBJECTS || [];
+      const cardsObj = window.SUBJECT_NOTES_CARDS || {};
+
+      navEl.innerHTML = subjects.map(sub => {
+        const units = cardsObj[sub.id] || [];
+        return `
+          <div class="unit-nav-group">
+            <div class="unit-nav-subject">
+              <span>${sub.icon}</span> <span>${escapeHtml(sub.name)}</span>
+            </div>
+            ${units.map(u => `
+              <a href="notes.html?id=${u.id}" class="unit-nav-link ${u.id === note.id ? 'active' : ''}">
+                <span class="unit-nav-num">U${u.unit}</span>
+                <span style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${escapeHtml(u.title.replace(/^Chapter M\d+:\s*|^Part \d+:\s*|^Unit \d+:\s*/, ''))}</span>
+              </a>
+            `).join('')}
+          </div>
+        `;
+      }).join('');
+
+      // Pager Card (Prev / Next)
+      const currentSubjectCards = cardsObj[note.subjectId] || [];
+      const curIdx = currentSubjectCards.findIndex(c => c.id === note.id);
+      const prevNote = curIdx > 0 ? currentSubjectCards[curIdx - 1] : null;
+      const nextNote = curIdx >= 0 && curIdx < currentSubjectCards.length - 1 ? currentSubjectCards[curIdx + 1] : null;
+
+      const pagerEl = document.getElementById('notesPager');
+      pagerEl.innerHTML = `
+        ${prevNote
+          ? `<a href="notes.html?id=${prevNote.id}" class="pager-card">
+               <span class="pager-label">← Previous Chapter</span>
+               <span class="pager-title">${escapeHtml(prevNote.title)}</span>
+             </a>`
+          : '<div></div>'}
+        ${nextNote
+          ? `<a href="notes.html?id=${nextNote.id}" class="pager-card" style="text-align:right;">
+               <span class="pager-label">Next Chapter →</span>
+               <span class="pager-title">${escapeHtml(nextNote.title)}</span>
+             </a>`
+          : '<div></div>'}
+      `;
+
+      // Smooth scroll & TOC Highlight
+      const tocLinks = Array.from(document.querySelectorAll('.toc-link'));
+      const headings = toc.map(t => document.getElementById(t.id)).filter(Boolean);
+      window.addEventListener('scroll', () => {
+        const y = window.scrollY + 140;
+        let activeIdx = 0;
+        headings.forEach((h, idx) => {
+          if (h.offsetTop <= y) activeIdx = idx;
+        });
+        tocLinks.forEach((l, idx) => l.classList.toggle('active', idx === activeIdx));
+      }, { passive: true });
+    });
+
+    // ── CUSTOM PDF VIEWER (PDF.js) ──
+    let pdfDocInstance = null;
+    let currentPdfScale = 1.35;
+
+    async function renderCustomPdfNote(customId) {
+      document.getElementById('notesHero').innerHTML = `
+        <div class="notes-badges">
+          <span class="notes-pill">📄 PDF Document</span>
+          <span class="notes-pill">Loading Document…</span>
+        </div>
+        <h1 class="notes-hero-title">Loading PDF Notes…</h1>
+      `;
+      document.getElementById('notesContent').innerHTML = '<div style="text-align:center; padding:40px; color:#9ca3af;">Fetching document from storage…</div>';
+
+      let note = null;
+      if (typeof fetchCustomNoteById === 'function') {
+        const res = await fetchCustomNoteById(customId);
+        if (res.ok) note = res.data;
+      }
+
+      if (!note) {
+        document.getElementById('notesHero').innerHTML = `
+          <div class="notes-badges"><span class="notes-pill" style="border-color:#ef4444; color:#f87171;">❌ Not Found</span></div>
+          <h1 class="notes-hero-title">PDF Notes Not Found</h1>
+          <p class="notes-hero-topics">This uploaded document could not be loaded or has been deleted.</p>
+        `;
+        document.getElementById('notesContent').innerHTML = `<div style="text-align:center; padding:30px;"><a href="index.html?tab=notes" style="color:#60a5fa; text-decoration:none;">← Return to Notes Portal</a></div>`;
+        return;
+      }
+
+      document.title = `${note.title} – PDF Notes | EduQuest ESAT`;
+
+      document.getElementById('notesHero').innerHTML = `
+        <div class="notes-badges">
+          <span class="notes-pill unlocked">🔓 Published Document</span>
+          <span class="notes-pill">${escapeHtml(note.subject_name || note.subject_id)}</span>
+          <span class="notes-pill">${escapeHtml(note.weightage || 'PDF Notes')}</span>
+          ${note.is_mock ? '<span class="notes-pill" style="background:rgba(245,158,11,0.2); color:#fbbf24; border-color:#f59e0b;">🏆 PDF Mock Exam</span>' : ''}
+        </div>
+        <h1 class="notes-hero-title">${escapeHtml(note.title)}</h1>
+        <p class="notes-hero-topics"><strong>Topics / Summary:</strong> ${escapeHtml(note.topics || note.file_name || 'Uploaded PDF notes')}</p>
+      `;
+
+      document.getElementById('notesContent').innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; background:#141422; border:1px solid rgba(255,255,255,0.12); border-radius:12px; padding:12px 18px; margin-bottom:20px; flex-wrap:wrap; gap:10px;">
+          <div style="font-weight:700; font-size:0.9rem; color:#fff;">
+            📄 Total Pages: <span id="pdfPageCount">Loading…</span>
+          </div>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <button onclick="changePdfZoom(-0.2)" class="btn-sm" style="padding:4px 10px; cursor:pointer;">🔍 -</button>
+            <span id="pdfZoomLevel" style="font-size:0.85rem; font-weight:700; min-width:48px; text-align:center; color:#93c5fd;">135%</span>
+            <button onclick="changePdfZoom(0.2)" class="btn-sm" style="padding:4px 10px; cursor:pointer;">🔍 +</button>
+            <a href="${escapeHtml(note.pdf_url)}" target="_blank" download class="btn-sm" style="text-decoration:none; display:inline-flex; align-items:center; gap:4px; padding:5px 12px; background:rgba(59,130,246,0.2); color:#93c5fd; border:1px solid #3b82f6;">⬇️ Download PDF</a>
+          </div>
+        </div>
+        <div id="pdfPagesContainer" style="display:flex; flex-direction:column; align-items:center; gap:24px; width:100%; min-height:400px;">
+          <div style="color:#9ca3af; padding:40px; text-align:center;">Rendering PDF pages…</div>
+        </div>
+      `;
+
+      loadPdfJsDoc(note.pdf_url);
+
+      const tocEl = document.getElementById('tocList');
+      if (tocEl) tocEl.innerHTML = '<li style="padding:8px 10px; color:#6b7280; font-size:0.82rem;">PDF document mode — table of contents is in the PDF.</li>';
+
+      const pagerEl = document.getElementById('notesPager');
+      if (pagerEl) pagerEl.innerHTML = `<a href="index.html?tab=notes" class="pager-card"><span class="pager-label">← Back to Notes</span><span class="pager-title">View All Chapter Notes</span></a><div></div>`;
+
+      // Sidebar
+      const navEl = document.getElementById('sidebarUnitNav');
+      if (navEl) {
+        const subjects = window.ESAT_NOTES_SUBJECTS || [];
+        const cardsObj = window.SUBJECT_NOTES_CARDS || {};
+        navEl.innerHTML = subjects.map(sub => {
+          const units = cardsObj[sub.id] || [];
+          return `
+            <div class="unit-nav-group">
+              <div class="unit-nav-subject"><span>${sub.icon}</span> <span>${escapeHtml(sub.name)}</span></div>
+              ${units.map(u => `
+                <a href="notes.html?id=${u.id}" class="unit-nav-link">
+                  <span class="unit-nav-num">U${u.unit}</span>
+                  <span style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${escapeHtml(u.title.replace(/^Chapter M\d+:\s*|^Part \d+:\s*|^Unit \d+:\s*/, ''))}</span>
+                </a>
+              `).join('')}
+            </div>
+          `;
+        }).join('');
+      }
+    }
+
+    async function loadPdfJsDoc(url) {
+      if (!window.pdfjsLib) {
+        document.getElementById('pdfPagesContainer').innerHTML = `<div style="color:#ef4444; padding:30px;">PDF.js library could not be loaded. Please download the PDF directly.</div>`;
+        return;
+      }
+      try {
+        const loadingTask = pdfjsLib.getDocument({ url, cMapUrl: 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/cmaps/', cMapPacked: true });
+        pdfDocInstance = await loadingTask.promise;
+        const pageCountEl = document.getElementById('pdfPageCount');
+        if (pageCountEl) pageCountEl.textContent = pdfDocInstance.numPages;
+        renderAllPdfPages();
+      } catch (err) {
+        console.error('PDF load error:', err);
+        const container = document.getElementById('pdfPagesContainer');
+        if (container) {
+          container.innerHTML = `
+            <div style="background:rgba(239,68,68,0.1); border:1px solid #ef4444; border-radius:12px; padding:20px; text-align:center; max-width:540px; margin:20px auto;">
+              <h3 style="color:#f87171; font-family:'Syne',sans-serif; margin-bottom:8px;">Unable to render PDF inline</h3>
+              <p style="font-size:0.85rem; color:#d1d5db; margin-bottom:14px;">The PDF file may be blocked by CORS or storage permissions. You can open or download it directly:</p>
+              <a href="${escapeHtml(url)}" target="_blank" class="btn-sm" style="display:inline-block; padding:8px 16px; background:#3b82f6; color:#fff; text-decoration:none; border-radius:6px; font-weight:700;">Open PDF Directly ↗</a>
+            </div>`;
+        }
+      }
+    }
+
+    async function renderAllPdfPages() {
+      if (!pdfDocInstance) return;
+      const container = document.getElementById('pdfPagesContainer');
+      container.innerHTML = '';
+
+      for (let pageNum = 1; pageNum <= pdfDocInstance.numPages; pageNum++) {
+        try {
+          const page = await pdfDocInstance.getPage(pageNum);
+          const viewport = page.getViewport({ scale: currentPdfScale });
+          const wrapper = document.createElement('div');
+          wrapper.style.cssText = 'position:relative; margin-bottom:16px; border:1px solid rgba(255,255,255,0.12); border-radius:8px; overflow:hidden; background:#ffffff; box-shadow:0 8px 24px rgba(0,0,0,0.6);';
+
+          const canvas = document.createElement('canvas');
+          const ctx = canvas.getContext('2d');
+          canvas.height = viewport.height;
+          canvas.width = viewport.width;
+          canvas.style.display = 'block';
+
+          wrapper.appendChild(canvas);
+          container.appendChild(wrapper);
+
+          await page.render({ canvasContext: ctx, viewport }).promise;
+        } catch (e) {
+          console.warn(`Error rendering page ${pageNum}:`, e);
+        }
+      }
+    }
+
+    function changePdfZoom(delta) {
+      currentPdfScale = Math.max(0.6, Math.min(2.5, currentPdfScale + delta));
+      const zoomEl = document.getElementById('pdfZoomLevel');
+      if (zoomEl) zoomEl.textContent = Math.round(currentPdfScale * 100) + '%';
+      renderAllPdfPages();
+    }
+  </script>
+</body>
+
+</html>
