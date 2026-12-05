@@ -70,6 +70,9 @@ function getTestId() {
   const path = (window.location.pathname || '').replace(/\\/g, '/').toLowerCase();
   if (path.includes('full_mock_02') || path.includes('mock2')) return 'full_mock_2';
   if (path.includes('full_mock_03') || path.includes('mock3')) return 'full_mock_3';
+  if (path.includes('full_mock_04') || path.includes('mock4')) return 'full_mock_4';
+  if (path.includes('full_mock_05') || path.includes('mock5')) return 'full_mock_5';
+  if (path.includes('full_mock_06') || path.includes('mock6')) return 'full_mock_6';
   if (path.includes('full_mock')) return 'full_mock_1';
   if (path.includes('diag_02') || path.includes('diag2')) return 'diagnostic_2';
   if (path.includes('diag_03') || path.includes('diag3')) return 'diagnostic_3';
@@ -144,6 +147,10 @@ function initModuleSelector() {
     }
   }
 
+  if (getTestId() === 'full_mock_4' && selectedOptionalModules.length === 0) {
+    selectedOptionalModules = ['Mathematics 2', 'Physics'];
+  }
+
   renderOptionalModuleCards();
   updateModuleSelectorUI();
 
@@ -158,11 +165,13 @@ function renderOptionalModuleCards() {
   if (!container) return;
   container.innerHTML = '';
 
+  const isMock4 = getTestId() === 'full_mock_4';
   const isFull = selectedOptionalModules.length >= 2;
 
   OPTIONAL_MODULES_LIST.forEach(opt => {
+    const unavailableInMock4 = isMock4 && opt.name !== 'Mathematics 2' && opt.name !== 'Physics';
     const isSelected = selectedOptionalModules.includes(opt.name);
-    const isDisabled = isFull && !isSelected;
+    const isDisabled = unavailableInMock4 || (isFull && !isSelected);
 
     const card = document.createElement('div');
     card.className = `mod-card-opt ${isSelected ? 'selected' : ''} ${isDisabled ? 'disabled' : ''}`;
@@ -174,7 +183,7 @@ function renderOptionalModuleCards() {
     card.innerHTML = `
       <div class="mod-card-top">
         <span class="mod-card-icon">${opt.icon}</span>
-        <span class="mod-btn-select">${isSelected ? '✓ Selected' : '[ Select ]'}</span>
+        <span class="mod-btn-select">${unavailableInMock4 ? 'Not in Mock 4' : (isSelected ? '✓ Selected' : '[ Select ]')}</span>
       </div>
       <div>
         <div class="mod-card-title">${opt.name}</div>
@@ -195,6 +204,10 @@ function toggleOptionalModule(modName) {
       selectedOptionalModules.push(modName);
     }
   }
+  if (getTestId() === 'full_mock_4' && selectedOptionalModules.length === 0) {
+    selectedOptionalModules = ['Mathematics 2', 'Physics'];
+  }
+
   renderOptionalModuleCards();
   updateModuleSelectorUI();
 }
