@@ -73,6 +73,10 @@ function getTestId() {
   if (path.includes('full_mock_04') || path.includes('mock4')) return 'full_mock_4';
   if (path.includes('full_mock_05') || path.includes('mock5')) return 'full_mock_5';
   if (path.includes('full_mock_06') || path.includes('mock6')) return 'full_mock_6';
+  if (path.includes('full_mock_07') || path.includes('mock7')) return 'full_mock_7';
+  if (path.includes('full_mock_08') || path.includes('mock8')) return 'full_mock_8';
+  if (path.includes('full_mock_09') || path.includes('mock9')) return 'full_mock_9';
+  if (path.includes('full_mock_10') || path.includes('mock10')) return 'full_mock_10';
   if (path.includes('full_mock')) return 'full_mock_1';
   if (path.includes('diag_02') || path.includes('diag2')) return 'diagnostic_2';
   if (path.includes('diag_03') || path.includes('diag3')) return 'diagnostic_3';

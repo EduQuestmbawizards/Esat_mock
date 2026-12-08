@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESAT Full-Length Practice Mock 8 (Hardest Level) – EduQuest</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="../supabase.js"></script>
+  <script src="../access-check.js"></script>
+  <script src="../country-codes.js"></script>
+  <script src="../scoring.js"></script>
+  <script src="questions_mock8.js"></script>
+  <script src="../esat_module_pools.js"></script>
+  <link rel="stylesheet" href="../test.css">
+  <script> const TEST_DURATION_MINUTES = 120; </script>
+</head>
+
+<body>
+  <!-- PAGE 1: REGISTRATION & MODULE SELECTION -->
+  <div class="page active" id="pageReg">
+    <header class="hdr">
+      <a href="../index.html" class="hdr-brand" style="text-decoration:none; color:#fff;"><span>📐</span><span>EduQuest</span><span class="hdr-pill">ESAT Portal</span></a>
+      <a href="../index.html" class="btn btn-outline" style="width:auto; padding:6px 14px; font-size:0.82rem; text-decoration:none;">🏠 Home Portal</a>
+    </header>
+    <div class="reg-wrap">
+      <div class="mod-select-container" id="modSelectContainer">
+        <!-- STEP 1: CHOOSE MODULES -->
+        <div id="stepChooseModules">
+          <div class="mod-select-header">
+            <span style="font-size: 2.2rem; display: inline-block; margin-bottom: 8px;">📐</span>
+            <h2>Choose Your ESAT Modules</h2>
+            <p>Mathematics 1 is compulsory. Select exactly 2 additional modules to create your 3-module ESAT test.</p>
+          </div>
+
+          <!-- M1 COMPULSORY CARD -->
+          <div class="compulsory-banner">
+            <div class="compulsory-left">
+              <span class="compulsory-icon">📐</span>
+              <div>
+                <div class="compulsory-title">✓ Mathematics 1</div>
+                <div class="compulsory-sub">27 Questions · 40 Minutes · Pure Maths, Algebra, Geometry, Trig &amp; Probability</div>
+              </div>
+            </div>
+            <span class="compulsory-badge">COMPULSORY · LOCKED</span>
+          </div>
+
+          <!-- 4 OPTIONAL MODULE CARDS -->
+          <div class="optional-heading">
+            <span>Select Exactly 2 Additional Modules</span>
+            <span id="modSelectionCountBadge" style="color: #60a5fa; font-weight:700;">0 of 2 Selected</span>
+          </div>
+
+          <div class="optional-grid" id="optionalModulesGrid">
+            <!-- Rendered by script.js: M2, Physics, Chemistry, Biology -->
+          </div>
+
+          <!-- LIVE VALIDATION STATUS -->
+          <div class="mod-validation-box pending" id="modValidationBox">
+            <span>⚠️ Please select 2 additional modules.</span>
+          </div>
+
+          <div style="display: flex; gap: 12px; justify-content: flex-end;">
+            <a href="../index.html" class="btn btn-outline" style="width: auto; padding: 10px 18px; text-decoration: none;">← Portal Home</a>
+            <button class="btn btn-primary" id="btnProceedToConfirm" onclick="proceedToConfirmScreen()" disabled style="width: auto; padding: 10px 24px; opacity: 0.4; cursor: not-allowed;">
+              Proceed to Confirmation &amp; Details →
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2: CONFIRMATION & CANDIDATE REGISTRATION -->
+        <div id="stepConfirmRegistration" style="display: none;">
+          <div class="mod-select-header">
+            <span style="font-size: 2.2rem; display: inline-block; margin-bottom: 8px;">📋</span>
+            <h2>Confirm Your ESAT Test</h2>
+            <p>Please review your module configuration and candidate details before starting.</p>
+          </div>
+
+          <!-- CONFIRMATION SUMMARY CARD -->
+          <div class="mod-confirm-card">
+            <div class="mod-confirm-title">ESAT Assessment Structure</div>
+            <div class="mod-confirm-row">
+              <span><strong>Compulsory Module:</strong></span>
+              <span style="color: #38bdf8; font-weight:600;">✓ Mathematics 1 &nbsp;(27 Q · 40 Min)</span>
+            </div>
+            <div class="mod-confirm-row">
+              <span><strong>Selected Optional 1:</strong></span>
+              <span id="confirmMod1" style="color: #60a5fa; font-weight:600;">✓ Module 2 &nbsp;(27 Q · 40 Min)</span>
+            </div>
+            <div class="mod-confirm-row">
+              <span><strong>Selected Optional 2:</strong></span>
+              <span id="confirmMod2" style="color: #60a5fa; font-weight:600;">✓ Module 3 &nbsp;(27 Q · 40 Min)</span>
+            </div>
+            <div class="mod-confirm-row total-row">
+              <span>Total Assessment:</span>
+              <span>3 Modules · 81 Questions · 120 Minutes (Sequential)</span>
+            </div>
+          </div>
+
+          <!-- CANDIDATE DETAILS FORM -->
+          <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 24px;">
+            <h3 style="font-family: var(--font-heading); font-size: 1.1rem; margin-bottom: 16px;">Candidate Information</h3>
+            <div class="field">
+              <label>Full Name *</label>
+              <input type="text" id="regName" placeholder="Enter your full name" autocomplete="name">
+            </div>
+            <div class="field">
+              <label>Email Address *</label>
+              <input type="email" id="regEmail" placeholder="Enter your email" autocomplete="email">
+            </div>
+            <div class="field">
+              <label>Phone Number *</label>
+              <div class="phone-row">
+                <select id="regCC"></select>
+                <input type="tel" id="regPhone" placeholder="Mobile number">
+              </div>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 12px; justify-content: space-between;">
+            <button class="btn btn-outline" onclick="backToModuleSelector()" style="width: auto; padding: 10px 20px;">
+              ← Back to Module Selection
+            </button>
+            <button class="btn btn-primary" onclick="startTest()" style="width: auto; padding: 10px 28px; font-weight: 700;">
+              ▶ Start Assessment
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 2: TEST PLAYER -->
+  <div class="page" id="pageTest">
+    <header class="hdr">
+      <div class="hdr-brand">
+        <span>📐</span><span>EduQuest</span>
+        <span class="hdr-pill">ESAT Live Exam</span>
+        <span class="hdr-module" id="currentModuleName">Mathematics 1</span>
+      </div>
+      <div class="timer" id="timerBox">
+        <span>⏱️</span>
+        <span id="timerDisplay">--:--</span>
+      </div>
+      <button class="btn btn-primary" onclick="confirmSubmit()" style="width:auto; padding:8px 18px; font-size:0.88rem;">Submit Test →</button>
+    </header>
+
+    <div class="test-wrap">
+      <main class="test-main">
+        <div class="mod-banner">
+          <div>
+            <div class="mod-name" id="qTopicTag">Mathematics 1 · Topic</div>
+            <div class="mod-info" id="modProgress">Question 1 of 81</div>
+          </div>
+          <span class="q-badge" id="qBadge">Q 1</span>
+        </div>
+
+        <div class="q-card">
+          <div class="q-text" id="qText">Loading question content...</div>
+          <div class="opts" id="qOpts"></div>
+          <div class="q-nav">
+            <button class="btn btn-outline" id="btnPrev" onclick="prevQ()">← Previous</button>
+            <button class="btn btn-primary" id="btnNext" onclick="nextQ()">Next →</button>
+          </div>
+        </div>
+      </main>
+
+      <aside class="sidebar">
+        <div class="palette-card">
+          <h3>Question Palette</h3>
+          <div class="pal-grid" id="palette"></div>
+        </div>
+        <div>
+          <div class="prog-bg"><div class="prog-fill" id="progFill" style="width:0%;"></div></div>
+          <div class="prog-lbl" id="progLbl">0 / 81 answered</div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- PAGE 3: RESULT REPORT -->
+  <div class="page" id="pageResult">
+    <header class="hdr">
+      <a href="../index.html" class="hdr-brand" style="text-decoration:none; color:#fff;"><span>📐</span><span>EduQuest</span><span class="hdr-pill">Report</span></a>
+      <div style="display:flex; gap:10px;">
+        <a href="../index.html" class="btn btn-outline" style="width:auto; padding:6px 14px; font-size:0.85rem; text-decoration:none;">🏠 Home Portal</a>
+        <button class="btn btn-outline" onclick="exportPDF()" style="width:auto; padding:6px 14px; font-size:0.85rem;">📄 Save as PDF</button>
+        <a href="../dashboard.html" class="btn btn-primary" style="width:auto; padding:6px 14px; font-size:0.85rem; text-decoration:none;">Go to Dashboard →</a>
+      </div>
+    </header>
+    <div class="res-wrap" id="resWrap">
+      <div id="resultContent"></div>
+    </div>
+  </div>
+
+  <!-- MODALS -->
+  <div class="modal-bg" id="modalBg">
+    <div class="modal">
+      <h3>Submit Assessment?</h3>
+      <p id="modalMsg">Are you sure you want to finish and submit your test?</p>
+      <div style="display:flex; gap:12px;">
+        <button class="btn btn-outline" onclick="closeModal()">Review More</button>
+        <button class="btn btn-primary" onclick="doSubmit()">Yes, Submit Test</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-bg" id="alertBg">
+    <div class="modal">
+      <h3>Notice</h3>
+      <p id="alertMsg">Alert message</p>
+      <button class="btn btn-primary" onclick="document.getElementById('alertBg').classList.remove('open')">OK</button>
+    </div>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -17868,6 +17868,8694 @@ const ESAT_MODULE_POOLS = {
         "explanation": "Helper T cells coordinate the adaptive response by releasing cytokines that activate $B$ cells (antibody production) and cytotoxic T cells."
       }
     ]
+  },
+  "full_mock_7": {
+    "Mathematics 1": [
+      {
+        "type_tag": "M1_ALGEBRA_M7_Q1",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Easy",
+        "question": "Simplify $(3x^2y)(4xy^3) \\div (6xy^2)$.",
+        "options": [
+          "$12x^2y^2$",
+          "$2x^2y^2$",
+          "$2x^2y^4$",
+          "$2xy^2$",
+          "$x^2y^2$"
+        ],
+        "answer": 1,
+        "explanation": "Numerator: $12x^3y^4$. Dividing by $6xy^2$ gives $2x^2y^2$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M7_Q2",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Medium",
+        "question": "Solve $(x +$ 1)/(x $-$ $2) = 3$.",
+        "options": [
+          "$x = \\frac{5}{2}$",
+          "$x = 4$",
+          "$x = 7$",
+          "$x = 3$",
+          "$x = \\frac{7}{2}$"
+        ],
+        "answer": 4,
+        "explanation": "$x + 1 =$ $3(x -$ $2) = 3x - 6$, so $2x = 7$ and $x = \\frac{7}{2}$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M7_Q3",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Medium",
+        "question": "The sum of the first $n$ terms of an arithmetic series is Sₙ $= 3n^2 + 2n$. Find the 10th term.",
+        "options": [
+          "$54$",
+          "$65$",
+          "$62$",
+          "$320$",
+          "$59$"
+        ],
+        "answer": 4,
+        "explanation": "$u_{10} = S_{10} - S_9 = (300 +$ $20) - (243 +$ $18) = 320 - 261 = 59$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M7_Q4",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Medium",
+        "question": "Find the coefficient of $x^2$ in the expansion of $(2 - x)^5$.",
+        "options": [
+          "$-80$",
+          "$40$",
+          "$80$",
+          "$160$",
+          "$10$"
+        ],
+        "answer": 2,
+        "explanation": "The $x^2$ term is $C(5,2)(2)^3(-x)^2 = 10 \\times 8 \\times x^2 = 80x^2$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M7_Q5",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Medium",
+        "question": "The line $y = 2x - 1$ meets the curve $y = x^2 - 4x + 4$ at two points. The sum of their y-coordinates is",
+        "options": [
+          "$6$",
+          "$14$",
+          "$10$",
+          "$12$",
+          "$8$"
+        ],
+        "answer": 2,
+        "explanation": "$x^2 - 4x + 4 = 2x - 1$ gives $x^2 - 6x + 5 = 0$, so $x = 1$ or 5. The points are (1, 1) and (5, 9), and $1 + 9 = 10$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M7_Q6",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Medium",
+        "question": "How many integers $x$ satisfy $x^2 < 20$?",
+        "options": [
+          "$8$",
+          "$10$",
+          "$9$",
+          "$11$",
+          "$7$"
+        ],
+        "answer": 2,
+        "explanation": "$-\\sqrt{20} < x < \\sqrt{20}$, i.e. about $-4.47 < x < 4.47$. The integers are $-4$, $-3$, …, 4: nine values."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M7_Q7",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "Evaluate the sum of $(3r +$ 2) for $r = 1$ to 10.",
+        "options": [
+          "$185$",
+          "$165$",
+          "$175$",
+          "$200$",
+          "$335$"
+        ],
+        "answer": 0,
+        "explanation": "$\\Sigma 3r = 3 \\times 55 = 165$ and $\\Sigma 2 = 20$, so the total is 185."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M7_Q8",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "A polynomial p(x) leaves remainder 5 when divided by $(x -$ 1) and remainder $-3$ when divided by $(x +$ 2). The remainder when p(x) is divided by $(x -$ $1)(x +$ 2) is",
+        "options": [
+          "$\\frac{7x + 8}{3}$",
+          "$\\frac{8x - 7}{3}$",
+          "$3x + 2$",
+          "$\\frac{8x + 7}{3}$",
+          "$\\frac{5x + 7}{3}$"
+        ],
+        "answer": 3,
+        "explanation": "The remainder is $ax + b$. $p(1) = 5$ gives $a + b = 5$; $p(-2) = -3$ gives $-2a + b = -3$. Subtract: $3a = 8$, so $a = \\frac{8}{3}$ and $b = \\frac{7}{3}$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M7_Q9",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "Solve $\\log_2(3x +$ $1) - \\log_2(x -$ $1) = 2$.",
+        "options": [
+          "$x = 3$",
+          "$x = 1$",
+          "$x = 4$",
+          "$x = 5$",
+          "$x = 7$"
+        ],
+        "answer": 3,
+        "explanation": "$(3x +$ 1)/(x $-$ $1) = 4$, so $3x + 1 = 4x - 4$ and $x = 5$. Check: $\\log_216 - \\log_24 = 2$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M7_Q10",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Easy",
+        "question": "The exact value of $\\sin 45^\\circ \\cos 45^\\circ$ is",
+        "options": [
+          "$\\frac{1}{2}$",
+          "$\\sqrt{2}/2$",
+          "$1$",
+          "$\\frac{1}{4}$",
+          "$\\sqrt{2}/4$"
+        ],
+        "answer": 0,
+        "explanation": "$(\\sqrt{2}/2)(\\sqrt{2}/2) = \\frac{2}{4} = \\frac{1}{2}$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M7_Q11",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Medium",
+        "question": "A sector has radius 6 cm and angle 2 radians. Its area is",
+        "options": [
+          "$12 \\text{cm}^2$",
+          "$72 \\text{cm}^2$",
+          "$36 \\text{cm}^2$",
+          "$18 \\text{cm}^2$",
+          "$6 \\text{cm}^2$"
+        ],
+        "answer": 2,
+        "explanation": "$Area = ½r^2\\theta =$ ½ $\\times 36 \\times 2 = 36 cm^2$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M7_Q12",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Medium",
+        "question": "Find the sum of all solutions of $\\cos x = \\sqrt{3}/2$ in the range $0 \\le x < 2\\pi$.",
+        "options": [
+          "$\\pi$",
+          "$3\\pi$",
+          "$\\frac{4\\pi}{3}$",
+          "$\\frac{7\\pi}{6}$",
+          "$2\\pi$"
+        ],
+        "answer": 4,
+        "explanation": "The solutions are $x = \\pi /6$ and $x = \\frac{11\\pi}{6}$. Their sum is $\\frac{12\\pi}{6} = 2\\pi$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M7_Q13",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Medium",
+        "question": "The perpendicular distance from the point (4, 1) to the line $3x - 4y + 5 = 0$ is",
+        "options": [
+          "$13$",
+          "$\\frac{13}{5}$",
+          "$\\frac{3}{5}$",
+          "$\\frac{1}{5}$",
+          "$\\frac{5}{13}$"
+        ],
+        "answer": 1,
+        "explanation": "$d = |3(4) -$ $4(1) + 5|/√(9 +$ $16) = \\frac{13}{5}$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M7_Q14",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Medium",
+        "question": "The radius of the circle $x^2 + y^2 + 4x - 6y - 3 = 0$ is",
+        "options": [
+          "$16$",
+          "$5$",
+          "$2$",
+          "$4$",
+          "$8$"
+        ],
+        "answer": 3,
+        "explanation": "Complete the square: $(x + 2)^2 + (y - 3)^2 = 3 + 4 + 9 = 16$, so the radius is 4."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M7_Q15",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Hard",
+        "question": "The tangent to the circle $x^2 + y^2 = 25$ at the point $(-3$, 4) has equation",
+        "options": [
+          "$-3x + 4y = 25$",
+          "$3x - 4y = 25$",
+          "$3x + 4y = 25$",
+          "$4x + 3y = 25$",
+          "$-3x + 4y = 5$"
+        ],
+        "answer": 0,
+        "explanation": "The tangent at $(x_1$, $y_1)$ is $xx_1 + yy_1 = 25$, giving $-3x + 4y = 25$. (Check: gradient of radius $= -\\frac{4}{3}$, so tangent gradient $= \\frac{3}{4}.)$"
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M7_Q16",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Hard",
+        "question": "A triangle has two sides of length 8 and 10 and an area of 20. The possible values of the included angle are",
+        "options": [
+          "$30^\\circ \\text{only}$",
+          "$30^\\circ or 150^\\circ$",
+          "$60^\\circ or 120^\\circ$",
+          "$45^\\circ or 135^\\circ$",
+          "$150^\\circ \\text{only}$"
+        ],
+        "answer": 1,
+        "explanation": "$Area =$ ½(8)(10) $\\sin \\theta = 20$ gives $\\sin \\theta = \\frac{1}{2}$, so $\\theta = 30^\\circ$ or $150^\\circ$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M7_Q17",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Hard",
+        "question": "$\\frac{1 - \\cos 2x}{\\sin} 2x$ simplifies to",
+        "options": [
+          "cot $x$",
+          "2 $\\tan x$",
+          "$\\sin x$",
+          "$\\tan 2x$",
+          "$\\tan x$"
+        ],
+        "answer": 4,
+        "explanation": "Numerator $= 2\\sin^2x$ and denominator $= 2 \\sin x \\cos x$. The ratio is $\\sin \\frac{x}{\\cos} x = \\tan x$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M7_Q18",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Hard",
+        "question": "A triangle has sides 5, 6 and 7. The cosine of its largest angle is",
+        "options": [
+          "$\\frac{5}{7}$",
+          "$\\frac{1}{5}$",
+          "$\\frac{19}{35}$",
+          "$\\frac{1}{7}$",
+          "$\\frac{3}{5}$"
+        ],
+        "answer": 1,
+        "explanation": "The largest angle is opposite the side of length 7: $\\cos = (25 + 36 -$ 49)/(2 $\\times 5 \\times$ $6) = \\frac{12}{60} = \\frac{1}{5}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M7_Q19",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Easy",
+        "question": "Evaluate $\\int_{1}^{2} x^{-2} \\, dx$.",
+        "options": [
+          "$1$",
+          "$\\frac{3}{2}$",
+          "$-\\frac{1}{2}$",
+          "$\\frac{1}{2}$",
+          "$2$"
+        ],
+        "answer": 3,
+        "explanation": "$[-\\frac{1}{x}]$ from 1 to $2 = -\\frac{1}{2} + 1 = \\frac{1}{2}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M7_Q20",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Easy",
+        "question": "Find $\\, \\frac{dy}{\\}, dx$ at $x = 0$ when $y = (2x + 1)^4$.",
+        "options": [
+          "$8$",
+          "$4$",
+          "$2$",
+          "$16$",
+          "$1$"
+        ],
+        "answer": 0,
+        "explanation": "$\\, \\frac{dy}{\\}, dx =$ $4(2x + 1)^3 \\times 2 =$ $8(2x + 1)^3$. At $x = 0$: 8."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M7_Q21",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Medium",
+        "question": "For $x > 0$, the minimum value of $y = x + \\frac{4}{x}$ is",
+        "options": [
+          "$2$",
+          "$5$",
+          "$8$",
+          "$4$",
+          "$0$"
+        ],
+        "answer": 3,
+        "explanation": "$\\, \\frac{dy}{\\}, dx = 1 - \\frac{4}{x^2} = 0$ gives $x = 2$. $\\frac{d^2y}{\\}, dx^2 = \\frac{8}{x^3} > 0$ so it is a minimum: $y = 2 + 2 = 4$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M7_Q22",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Medium",
+        "question": "Find the area under $y = \\sqrt{x}$ between $x = 1$ and $x = 4$.",
+        "options": [
+          "$\\frac{16}{3}$",
+          "$\\frac{7}{3}$",
+          "$\\frac{2}{3}$",
+          "$3$",
+          "$\\frac{14}{3}$"
+        ],
+        "answer": 4,
+        "explanation": "$\\int x^{1/2} \\, dx$ $= (\\frac{2}{3})x^{3/2}$. From 1 to 4: $(\\frac{2}{3})(8 -$ $1) = \\frac{14}{3}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M7_Q23",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Medium",
+        "question": "The tangent to $y = \\frac{1}{x}$ at the point where $x = 2$ has equation",
+        "options": [
+          "$x - 4y = 0$",
+          "$x + 4y = 4$",
+          "$4x + y = 5$",
+          "$x + 2y = 3$",
+          "$4y - x = 0$"
+        ],
+        "answer": 1,
+        "explanation": "$y' = -\\frac{1}{x^2} = -\\frac{1}{4}$ at $x = 2$, and $y = \\frac{1}{2}$. $y - \\frac{1}{2} = -\\frac{x - 2}{4}$ gives $4y - 2 = -x + 2$, i.e. $x + 4y = 4$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M7_Q24",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Medium",
+        "question": "A and $B$ are independent events with $P(A) = 0.3$ and $P(B) = 0.5$. Find $P(A \\cup$ B).",
+        "options": [
+          "$0.65$",
+          "$0.8$",
+          "$0.15$",
+          "$0.35$",
+          "$0.5$"
+        ],
+        "answer": 0,
+        "explanation": "$P(A \\cap$ $B) = 0.3 \\times 0.5 = 0.15$. $P(A \\cup$ $B) = 0.3 + 0.5 - 0.15 = 0.65$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M7_Q25",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Hard",
+        "question": "A committee of 3 people is chosen at random from 5 boys and 4 girls. The probability that it contains at least one girl is",
+        "options": [
+          "$\\frac{5}{42}$",
+          "$\\frac{2}{3}$",
+          "$\\frac{37}{42}$",
+          "$\\frac{11}{12}$",
+          "$\\frac{1}{2}$"
+        ],
+        "answer": 2,
+        "explanation": "P(no girls) $= C\\frac{5,3}{C}(9,3) = \\frac{10}{84} = \\frac{5}{42}$. So P(at least one girl) $= 1 - \\frac{5}{42} = \\frac{37}{42}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M7_Q26",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Hard",
+        "question": "Evaluate $\\int_{0}^{1} x\\sqrt{1 + x^2} \\, dx$.",
+        "options": [
+          "$\\frac{2\\sqrt{2} - 1}{3}$",
+          "$2\\sqrt{2}/3$",
+          "$\\frac{\\sqrt{2} - 1}{3}$",
+          "$\\frac{2\\sqrt{2} + 1}{3}$",
+          "$\\frac{7}{3}$"
+        ],
+        "answer": 0,
+        "explanation": "With $u = 1 + x^2$: ∫ $= (\\frac{1}{3})[(1 + x^2)^{3/2}]$ from 0 to $1 = (\\frac{1}{3})(2\\sqrt{2} -$ 1)."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M7_Q27",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Hard",
+        "question": "The shortest distance from the point (0, 3) to the curve $y = x^2$ is",
+        "options": [
+          "$\\frac{11}{4}$",
+          "$\\sqrt{11}/2$",
+          "$\\sqrt{11}$",
+          "$\\frac{3}{2}$",
+          "$\\sqrt{5}/2$"
+        ],
+        "answer": 1,
+        "explanation": "$d^2 = x^2 + (x^2 - 3)^2 = x^4 - 5x^2 + 9$. Setting the derivative $4x^3 - 10x = 0$ gives $x^2 = \\frac{5}{2}$. Then $d^2 = \\frac{25}{4} - \\frac{25}{2} + 9 = \\frac{11}{4}$, so $d = \\sqrt{11}/2$."
+      }
+    ],
+    "Mathematics 2": [
+      {
+        "type_tag": "M2_ADVANCED_C_M7_Q28",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Easy",
+        "question": "Find $\\frac{d}{\\}, dx$ (tan x) at $x = \\pi /4$.",
+        "options": [
+          "$1$",
+          "$\\sqrt{2}$",
+          "$\\frac{1}{2}$",
+          "$2$",
+          "$2\\sqrt{2}$"
+        ],
+        "answer": 3,
+        "explanation": "$\\frac{d}{\\}, dx \\tan x = \\sec^2x$. At $\\pi /4$, $\\sec^2(\\pi /4) = \\frac{1}{\\cos^2}(\\pi /4) = 2$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M7_Q29",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Medium",
+        "question": "Evaluate $\\int_{0}^{1} \\frac{1}{2x + 1} \\, dx$.",
+        "options": [
+          "$\\ln$ 3",
+          "½ $\\ln$ 3",
+          "⅓ $\\ln$ 3",
+          "2 $\\ln$ 3",
+          "½ $\\ln$ 2"
+        ],
+        "answer": 1,
+        "explanation": "$\\int \\frac{1}{2x + 1} \\, dx$ $=$ ½ ln(2x $+$ 1). From 0 to 1: ½ $\\ln$ 3."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M7_Q30",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Medium",
+        "question": "Evaluate $\\int_{0}^{2} \\frac{x}{x^2 + 4} \\, dx$.",
+        "options": [
+          "$\\ln$ 2",
+          "¼ $\\ln$ 2",
+          "½ $\\ln$ 8",
+          "$\\ln$ 8",
+          "½ $\\ln$ 2"
+        ],
+        "answer": 4,
+        "explanation": "$\\int \\frac{x}{x^2 + 4} \\, dx$ $=$ ½ $\\ln(x^2 +$ 4). From 0 to 2: ½(ln $8 - \\ln$ $4) =$ ½ $\\ln$ 2."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M7_Q31",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Medium",
+        "question": "Find $\\frac{d}{\\}, dx$ (sin $x$ / x) at $x = \\pi$.",
+        "options": [
+          "$-\\frac{1}{\\pi}$",
+          "$\\frac{1}{\\pi}$",
+          "$-\\frac{1}{\\pi} ^2$",
+          "$0$",
+          "$-\\pi$"
+        ],
+        "answer": 0,
+        "explanation": "Quotient rule: (x $\\cos x - \\sin x)/x^2$. At $x = \\pi$: $\\frac{-\\pi - 0}{\\pi} ^2 = -\\frac{1}{\\pi}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M7_Q32",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Medium",
+        "question": "The maximum value of $y = x e^{-x}$ is",
+        "options": [
+          "$\\frac{1}{e}$",
+          "$e$",
+          "$1$",
+          "$\\frac{1}{e^2}$",
+          "$\\frac{2}{e}$"
+        ],
+        "answer": 0,
+        "explanation": "$\\, \\frac{dy}{\\}, dx = e^{-x}(1 -$ $x) = 0$ gives $x = 1$. The sign changes from $+ to -$, so it is a maximum: $y = \\frac{1}{e}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M7_Q33",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Evaluate $\\int_{0}^{\\pi /2} \\sin^3x \\, dx$.",
+        "options": [
+          "$\\frac{1}{3}$",
+          "$\\frac{2}{3}$",
+          "$\\frac{3}{4}$",
+          "$1$",
+          "$\\pi /4$"
+        ],
+        "answer": 1,
+        "explanation": "$\\sin^3x = \\sin$ $x(1 - \\cos^2x)$. With $u = \\cos x$: ∫ $= [-\\cos x + \\cos^\\frac{3x}{3}]$ from 0 to $\\pi /2 = 0 - (-1 + \\frac{1}{3}) = \\frac{2}{3}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M7_Q34",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "In the Maclaurin expansion of $\\ln(1 +$ 2x), the coefficient of $x^3$ is",
+        "options": [
+          "$\\frac{4}{3}$",
+          "$\\frac{2}{3}$",
+          "$-\\frac{8}{3}$",
+          "$2$",
+          "$\\frac{8}{3}$"
+        ],
+        "answer": 4,
+        "explanation": "$\\ln(1 +$ $u) = u - \\frac{u^2}{2} + \\frac{u^3}{3} -$ …. With $u = 2x$ the $x^3$ term is $(2x)^\\frac{3}{3} = \\frac{8x^3}{3}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M7_Q35",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Evaluate $\\int_{0}^{1} x^2e^x \\, dx$.",
+        "options": [
+          "$e - 1$",
+          "$2 - e$",
+          "$\\frac{e}{3}$",
+          "$e - 2$",
+          "$e + 2$"
+        ],
+        "answer": 3,
+        "explanation": "By parts twice: $\\int x^2e^x \\, dx$ $= e^x(x^2 - 2x +$ 2). From 0 to 1: $e(1) - 2 = e - 2$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M7_Q36",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "The region under $y = \\sin x$ between $x = 0$ and $x = \\pi$ is rotated through $2\\pi$ about the x-axis. The volume generated is",
+        "options": [
+          "$\\pi ^2$",
+          "$\\pi ^\\frac{2}{2}$",
+          "$\\pi /2$",
+          "$2\\pi$",
+          "$\\pi ^\\frac{2}{4}$"
+        ],
+        "answer": 1,
+        "explanation": "$V =$ π$\\int _0^\\pi \\sin^2x \\, dx$ $= \\pi \\times (\\pi /2) = \\pi ^\\frac{2}{2}$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M7_Q37",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Easy",
+        "question": "The magnitude of the vector (1, $-2$, 2) is",
+        "options": [
+          "$1$",
+          "$5$",
+          "$3$",
+          "$9$",
+          "$\\sqrt{5}$"
+        ],
+        "answer": 2,
+        "explanation": "$√(1 + 4 +$ $4) = 3$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M7_Q38",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Easy",
+        "question": "The unit vector in the direction of (3, 0, 4) is",
+        "options": [
+          "(3, 0, 4)",
+          "$(\\frac{1}{3}, 0, \\frac{1}{4})$",
+          "$(\\frac{3}{7}, 0, \\frac{4}{7})$",
+          "$(\\frac{3}{5}, 0, \\frac{4}{5})$",
+          "$(\\frac{4}{5}, 0, \\frac{3}{5})$"
+        ],
+        "answer": 3,
+        "explanation": "$|(3$, 0, $4)| = 5$, so divide each component by 5."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M7_Q39",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Medium",
+        "question": "The angle between the vectors (1, 1, 0) and (0, 1, 0) is",
+        "options": [
+          "$45^\\circ$",
+          "$30^\\circ$",
+          "$60^\\circ$",
+          "$90^\\circ$",
+          "$135^\\circ$"
+        ],
+        "answer": 0,
+        "explanation": "$\\cos \\theta = 1/(\\sqrt{2} \\times$ $1) = \\frac{1}{\\sqrt{2}}$, so $\\theta = 45^\\circ$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M7_Q40",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Medium",
+        "question": "The line $r = (1$, 2, $3) +$ t(2, $-1$, 1) passes through the point (5, 0, k). Find $k$.",
+        "options": [
+          "$4$",
+          "$6$",
+          "$5$",
+          "$3$",
+          "$7$"
+        ],
+        "answer": 2,
+        "explanation": "$x$: $1 + 2t = 5$ gives $t = 2$. Check $y$: $2 - 2 = 0$. $z$: $3 + 2 = 5$, so $k = 5$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M7_Q41",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Medium",
+        "question": "The plane through (1, 1, 1), (2, 1, 0) and (1, 3, 2) has equation",
+        "options": [
+          "$2x + y + 2z = 5$",
+          "$x - y + z = 1$",
+          "$2x - y + 2z = 3$",
+          "$2x - y - 2z = -1$",
+          "$x + 2y + z = 4$"
+        ],
+        "answer": 2,
+        "explanation": "$AB = (1$, 0, $-1)$ and $AC = (0$, 2, 1). $AB \\times AC = (2$, $-1$, 2). The plane is $2x - y + 2z = 2 - 1 + 2 = 3$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M7_Q42",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Medium",
+        "question": "The triangle with vertices (0, 0, 0), (2, 0, 0) and (0, 3, 4) has area",
+        "options": [
+          "$10$",
+          "$5$",
+          "$\\frac{5}{2}$",
+          "$7$",
+          "$5\\sqrt{2}$"
+        ],
+        "answer": 1,
+        "explanation": "(2, 0, $0) \\times (0$, 3, $4) = (0$, $-8$, 6), with magnitude 10. $Area =$ ½ $\\times 10 = 5$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M7_Q43",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The sine of the angle between the line $r =$ t(1, 2, 2) and the plane $z = 0$ is",
+        "options": [
+          "$\\sqrt{5}/3$",
+          "$\\frac{1}{3}$",
+          "$\\frac{2}{\\sqrt{5}}$",
+          "$\\frac{2}{3}$",
+          "$\\frac{1}{2}$"
+        ],
+        "answer": 3,
+        "explanation": "The plane's normal is (0, 0, 1). $\\sin \\theta = |d \\cdot n|/(|d||n|) =$ 2/(3 $\\times$ $1) = \\frac{2}{3}$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M7_Q44",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The shortest distance between the lines $r =$ s(1, 0, 1) and $r = (1$, 1, $0) +$ t(0, 1, 1) is",
+        "options": [
+          "$\\frac{2}{\\sqrt{3}}$",
+          "$\\frac{2}{3}$",
+          "$\\frac{1}{\\sqrt{3}}$",
+          "$2$",
+          "$\\sqrt{3}/2$"
+        ],
+        "answer": 0,
+        "explanation": "(1, 0, $1) \\times (0$, 1, $1) = (-1$, $-1$, 1), with magnitude $\\sqrt{3}$. The vector between points (1, 1, 0) has dot product $-2$ with it. Distance $= \\frac{2}{\\sqrt{3}}$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M7_Q45",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The distance from the origin to the line $r = (2$, 1, $0) +$ t(1, 1, 1) is",
+        "options": [
+          "$\\sqrt{2}$",
+          "$\\sqrt{5}$",
+          "$1$",
+          "$\\sqrt{3}$",
+          "$\\sqrt{2}/2$"
+        ],
+        "answer": 0,
+        "explanation": "A point $F = (2 + t$, $1 + t$, t) has OF $\\cdot (1$, 1, $1) = 3 + 3t = 0$, so $t = -1$ and $F = (1$, 0, $-1)$. $|OF| = \\sqrt{2}$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M7_Q46",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Easy",
+        "question": "Simplify $(1 +$ 2i)(3 $-$ i).",
+        "options": [
+          "$5 - 5i$",
+          "$1 + 5i$",
+          "$5 + 5i$",
+          "$3 + i$",
+          "$5 + i$"
+        ],
+        "answer": 2,
+        "explanation": "$3 - i + 6i - 2i^2 = 3 + 5i + 2 = 5 + 5i$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M7_Q47",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Medium",
+        "question": "The inverse of the matrix $\\begin{pmatrix} 3 & 2 \\\\ 1 & 1 \\end{pmatrix}$ is",
+        "options": [
+          "$\\begin{pmatrix} 3 & -2 \\\\ -1 & 1 \\end{pmatrix}$",
+          "$\\begin{pmatrix} 1 & 2 \\\\ 1 & 3 \\end{pmatrix}$",
+          "$\\begin{pmatrix} -1 & 2 \\\\ 1 & -3 \\end{pmatrix}$",
+          "$\\begin{pmatrix} 1 & -1 \\\\ -2 & 3 \\end{pmatrix}$",
+          "$\\begin{pmatrix} 1 & -2 \\\\ -1 & 3 \\end{pmatrix}$"
+        ],
+        "answer": 4,
+        "explanation": "$det = 3 - 2 = 1$. The inverse is $\\begin{pmatrix} 1 & -2 \\\\ -1 & 3 \\end{pmatrix}$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M7_Q48",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Medium",
+        "question": "$(1 - i\\sqrt{3})^3$ equals",
+        "options": [
+          "$8$",
+          "$-8i$",
+          "$8i$",
+          "$2$",
+          "$-8$"
+        ],
+        "answer": 4,
+        "explanation": "$1 - i\\sqrt{3} = 2cis(-\\pi /3)$. Cubing: $8cis(-\\pi ) = -8$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M7_Q49",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Medium",
+        "question": "The eigenvalues of $\\begin{pmatrix} 1 & 2 \\\\ 2 & 1 \\end{pmatrix}$ are $\\lambda _1 > \\lambda _2$. Find $\\lambda _1 - \\lambda _2$.",
+        "options": [
+          "$4$",
+          "$2$",
+          "$3$",
+          "$1$",
+          "$5$"
+        ],
+        "answer": 0,
+        "explanation": "$(1 - \\lambda )^2 - 4 = 0$ gives $\\lambda = 3$ or $-1$. The difference is $3 - (-1) = 4$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M7_Q50",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Medium",
+        "question": "The roots of $z^2 - 4z + 13 = 0$ each have modulus",
+        "options": [
+          "$13$",
+          "$\\sqrt{13}$",
+          "$\\sqrt{5}$",
+          "$3$",
+          "$2$"
+        ],
+        "answer": 1,
+        "explanation": "$z = 2 \\pm 3i$, so $|z| = √(4 +$ $9) = \\sqrt{13}$. (Also, $\\alpha \\beta = |z|^2 =$ 13.)"
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M7_Q51",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Hard",
+        "question": "Given $A =$ $\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$, find the column vector $X$ such that $AX = (5$, 11)ᵀ.",
+        "options": [
+          "(2, 1)ᵀ",
+          "$(-2$, $-4)ᵀ$",
+          "(1, 1)ᵀ",
+          "(1, 2)ᵀ",
+          "(3, $-1)ᵀ$"
+        ],
+        "answer": 3,
+        "explanation": "$A^{-1} =$ (1/−2)$\\begin{pmatrix} 4 & -2 \\\\ -3 & 1 \\end{pmatrix}$. $A^{-1}(5$, 11)ᵀ $= (1/-2)(20 - 22$, $-15 +$ 11)ᵀ $= (1$, 2)ᵀ. Check: $1 + 4 = 5$ and $3 + 8 = 11$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M7_Q52",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Hard",
+        "question": "$(1 + i\\sqrt{3})^9$ equals",
+        "options": [
+          "$512$",
+          "$-512i$",
+          "$-512$",
+          "$512i$",
+          "$-256$"
+        ],
+        "answer": 2,
+        "explanation": "$1 + i\\sqrt{3} = 2cis(\\pi /3)$. Ninth power: $2^9cis(3\\pi ) = 512 \\times (-1) = -512$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M7_Q53",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Hard",
+        "question": "The matrix $\\begin{pmatrix} k & 2 \\\\ 3 & k + 1 \\end{pmatrix}$ is singular for",
+        "options": [
+          "$k = 2 or k = 3$",
+          "$k = 2 or k = -3$",
+          "$k = -2 or k = 3$",
+          "$k = 6 \\text{only}$",
+          "$k = -2 or k = -3$"
+        ],
+        "answer": 1,
+        "explanation": "$det =$ $k(k +$ $1) - 6 = k^2 + k - 6 = (k -$ $2)(k +$ $3) = 0$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M7_Q54",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Hard",
+        "question": "The locus of points $z$ satisfying arg(z $-$ $1) = \\pi /4$ is",
+        "options": [
+          "the full line $y = x - 1$",
+          "a circle with centre (1, 0)",
+          "the half-line $y = x - 1$ with $x < 1$",
+          "$the line y = x + 1$",
+          "the half-line from (1, 0) at $45^\\circ$ to the positive x-axis"
+        ],
+        "answer": 4,
+        "explanation": "$z - 1$ has argument $\\pi /4$ so $z$ lies on a ray from 1 in the direction $45^\\circ$: $y = x - 1$ with $x > 1$. The endpoint (1, 0) is excluded."
+      }
+    ],
+    "Physics": [
+      {
+        "type_tag": "PHY_MECHANICS_M7_Q55",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Easy",
+        "question": "A 2 kg block is pulled across a rough floor by a 10 N horizontal force. Friction is 4 N. Its acceleration is",
+        "options": [
+          "$3 m/s^2$",
+          "$5 m/s^2$",
+          "$7 m/s^2$",
+          "$2 m/s^2$",
+          "$1.5 m/s^2$"
+        ],
+        "answer": 0,
+        "explanation": "Resultant $= 10 - 4 = 6$ N. $a = F/m = \\frac{6}{2} = 3 m/s^2$."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M7_Q56",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Easy",
+        "question": "A 0.2 kg ball moves at 5 $m/s$. Its kinetic energy is",
+        "options": [
+          "5 J",
+          "1 J",
+          "0.5 J",
+          "2.5 J",
+          "25 J"
+        ],
+        "answer": 3,
+        "explanation": "$KE = ½mv^2 =$ ½ $\\times 0.2 \\times 25 = 2.5$ J."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M7_Q57",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Medium",
+        "question": "A stone is thrown vertically upwards at 20 $m/s$. Ignoring air resistance, its maximum height is",
+        "options": [
+          "40 m",
+          "10 m",
+          "20 m",
+          "2 m",
+          "200 m"
+        ],
+        "answer": 2,
+        "explanation": "$h = \\frac{v^2}{2g} = \\frac{400}{20} = 20$ m."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M7_Q58",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Medium",
+        "question": "A 60 kg skater at rest on frictionless ice throws a 2 kg ball horizontally at 12 $m/s$. The skater's recoil speed is",
+        "options": [
+          "$0.2 m/s$",
+          "$4 m/s$",
+          "$0.4 m/s$",
+          "$6 m/s$",
+          "$0.04 m/s$"
+        ],
+        "answer": 2,
+        "explanation": "Momentum is conserved: $60v = 2 \\times 12$, so $v = 0.4 m/s$."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M7_Q59",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Medium",
+        "question": "A spring extends by 5.0 cm when a 2.0 kg mass hangs from it at rest. The energy stored in the spring is",
+        "options": [
+          "1.0 J",
+          "0.5 J",
+          "0.25 J",
+          "2.0 J",
+          "5.0 J"
+        ],
+        "answer": 1,
+        "explanation": "$F = 20$ N so $k = \\frac{20}{0.050} = 400 N/m$. $E = ½kx^2 =$ ½ $\\times 400 \\times 0.0025 = 0.5$ J."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M7_Q60",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Medium",
+        "question": "A uniform plank is balanced on a central pivot. A 6 kg mass sits 0.40 m from the pivot on one side. A 4 kg mass is placed on the other side. For balance it must be at a distance of",
+        "options": [
+          "0.27 m",
+          "0.80 m",
+          "1.0 m",
+          "0.60 m",
+          "0.40 m"
+        ],
+        "answer": 3,
+        "explanation": "Moments balance: $6 \\times 0.40 = 4 \\times x$, so $x = 0.60$ m."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M7_Q61",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A 2 kg block is released from rest and slides 5.0 m down a $30^\\circ$ incline against a constant friction force of 3 N. Its speed at the bottom is",
+        "options": [
+          "$\\sqrt{70} m/s$",
+          "$\\sqrt{50} m/s$",
+          "$7 m/s$",
+          "$\\sqrt{15} m/s$",
+          "$\\sqrt{35} m/s$"
+        ],
+        "answer": 4,
+        "explanation": "Component of weight down the slope $= 20 \\sin 30^\\circ = 10$ N. Net force $= 7$ N. $Work = 7 \\times 5 = 35$ $J =$ ½ $\\times 2 \\times v^2$, so $v = \\sqrt{35} \\approx 5.9 m/s$."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M7_Q62",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A small mass moves round a vertical $loop-the-loop$ track of radius 0.80 m and only just stays in contact with the track at the top. Its speed at the bottom is",
+        "options": [
+          "$\\sqrt{8} m/s$",
+          "$4 m/s$",
+          "$\\sqrt{24} m/s$",
+          "$8 m/s$",
+          "$2\\sqrt{10} m/s$"
+        ],
+        "answer": 4,
+        "explanation": "At the top $v^2 = gr = 8$. Energy: $v_b^2 = v_t^2 + 4gr = 8 + 32 = 40$, so $v_b = \\sqrt{40} = 2\\sqrt{10} m/s (= \\sqrt{5gr})$."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M7_Q63",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A force on a 0.5 kg ball, initially at rest, rises uniformly from 0 to 100 N and falls back uniformly to 0 over a total of 0.20 s (a triangular pulse). The final speed of the ball is",
+        "options": [
+          "$10 m/s$",
+          "$40 m/s$",
+          "$100 m/s$",
+          "$20 m/s$",
+          "$5 m/s$"
+        ],
+        "answer": 3,
+        "explanation": "Impulse $= area$ under the graph $=$ ½ $\\times 100 \\times 0.20 = 10$ N s. $v = impulse/m = \\frac{10}{0.5} = 20 m/s$."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M7_Q64",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Easy",
+        "question": "A current of 3.0 A flows for 2.0 minutes. The charge that passes is",
+        "options": [
+          "6 C",
+          "60 C",
+          "120 C",
+          "360 C",
+          "720 C"
+        ],
+        "answer": 3,
+        "explanation": "$Q = It = 3.0 \\times 120 = 360$ C."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M7_Q65",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Medium",
+        "question": "An appliance is rated 1.2 kW at 230 V. Fuses of 3 A, 5 A and 13 A are available. The most suitable fuse is",
+        "options": [
+          "13 A",
+          "3 A",
+          "5 A",
+          "1 A",
+          "30 A"
+        ],
+        "answer": 0,
+        "explanation": "$I = \\frac{P}{V} = \\frac{1200}{230} \\approx 5.2$ A. This is above 5 A, so the 13 A fuse is the lowest rated that will not blow in normal use."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M7_Q66",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Medium",
+        "question": "A radio wave has frequency 100 MHz. Taking the speed of electromagnetic waves as $3.0 \\times 10^8$ $m/s$, its wavelength is",
+        "options": [
+          "0.33 m",
+          "30 m",
+          "3 m",
+          "300 m",
+          "$3 \\times 10^6 m$"
+        ],
+        "answer": 2,
+        "explanation": "$\\lambda = \\frac{c}{f} =$ $3.0 \\times 10^8$/$1.0 \\times 10^8$ $= 3$ m."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M7_Q67",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Medium",
+        "question": "Light passes from air into a medium of refractive index $\\frac{4}{3}$. The angle of incidence $i$ has $\\sin i = 0.80$. The sine of the angle of refraction is",
+        "options": [
+          "$0.60$",
+          "$0.80$",
+          "$1.07$",
+          "$0.30$",
+          "$0.45$"
+        ],
+        "answer": 0,
+        "explanation": "$n = \\sin \\frac{i}{\\sin} r$, so $\\sin r = 0.\\frac{80}{4/3} = 0.60$."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M7_Q68",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Medium",
+        "question": "A string of length 1.2 m is fixed at both ends and vibrates in its third harmonic. The wavelength is",
+        "options": [
+          "0.40 m",
+          "0.80 m",
+          "1.2 m",
+          "2.4 m",
+          "3.6 m"
+        ],
+        "answer": 1,
+        "explanation": "In the nth harmonic $L = n\\lambda /2$. For $n = 3$: $\\lambda = \\frac{2L}{3} = 0.80$ m."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M7_Q69",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A flat coil of 100 turns and area 0.020 $m^2$ rotates at 50 revolutions per second in a uniform field of 0.50 T. The peak emf is approximately",
+        "options": [
+          "31.4 V",
+          "314 V",
+          "628 V",
+          "3.14 V",
+          "100 V"
+        ],
+        "answer": 1,
+        "explanation": "$\\omega = 2\\pi \\times 50 = 100\\pi rad/s$. $\\varepsilon _0 = NBA\\omega = 100 \\times 0.50 \\times 0.020 \\times 100\\pi = 100\\pi \\approx 314$ V."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M7_Q70",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A 5.0 μF capacitor discharges through a 2.0 MΩ resistor. (ln $2 =$ 0.69.) The time for the charge to fall to half its initial value is approximately",
+        "options": [
+          "10 s",
+          "14 s",
+          "6.9 s",
+          "3.5 s",
+          "0.69 s"
+        ],
+        "answer": 2,
+        "explanation": "τ $= RC =$ $2.0 \\times 10^6$ $\\times$ $5.0 \\times 10^{-6}$ $= 10$ s. t½ $=$ τ $\\ln$ $2 = 6.9$ s."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M7_Q71",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "Two coherent sources oscillate in phase with wavelength 2.0 cm. A point is 13 cm from one source and 9 cm from the other. At this point the interference is",
+        "options": [
+          "constructive $(second-order$ maximum)",
+          "destructive (second minimum)",
+          "constructive $(first-order$ maximum)",
+          "destructive (first minimum)",
+          "neither, since the sources are in phase"
+        ],
+        "answer": 0,
+        "explanation": "Path difference $= 4$ $cm = 2\\lambda$, a whole number of wavelengths, so the waves arrive in phase: constructive, the second-order maximum."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M7_Q72",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A thin converging lens of focal length 10 cm is placed in contact with a thin diverging lens of focal length 20 cm. The combination has focal length",
+        "options": [
+          "30 cm (converging)",
+          "6.7 cm (converging)",
+          "20 cm (diverging)",
+          "10 cm (converging)",
+          "20 cm (converging)"
+        ],
+        "answer": 4,
+        "explanation": "Powers add: $\\frac{1}{0.10} + \\frac{1}{-0.20} = 10 - 5 =$ +5 D, so $f = \\frac{1}{5} = 0.20$ $m = 20$ cm, converging."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M7_Q73",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Easy",
+        "question": "A 500 W heater warms 2.0 kg of water by 10 K with no heat loss. $(c = 4200$ J $kg^{-1} K^{-1}.)$ The time taken is",
+        "options": [
+          "84 s",
+          "336 s",
+          "42 s",
+          "168 s",
+          "1680 s"
+        ],
+        "answer": 3,
+        "explanation": "Energy $= mc\\Delta T = 2 \\times 4200 \\times 10 = 84$ 000 J. $t = \\frac{E}{P} = 84 \\frac{000}{500} = 168$ s."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M7_Q74",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Medium",
+        "question": "A fixed mass of gas at $1.0 \\times 10^5$ Pa and volume 3.0 $dm^3$ is compressed isothermally to 1.0 $dm^3$. The final pressure is",
+        "options": [
+          "$3.0 \\times 10^5 \\text{Pa}$",
+          "$3.3 \\times 10^4 \\text{Pa}$",
+          "$1.0 \\times 10^5 \\text{Pa}$",
+          "$9.0 \\times 10^5 \\text{Pa}$",
+          "$6.0 \\times 10^5 \\text{Pa}$"
+        ],
+        "answer": 0,
+        "explanation": "Boyle's law: $p_1V_1 = p_2V_2$, so $p_2 =$ $1.0 \\times 10^5$ $\\times \\frac{3.0}{1.0} =$ $3.0 \\times 10^5$ Pa."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M7_Q75",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Medium",
+        "question": "The gravitational field strength at the Earth's surface is g. At a point 3R from the centre of the Earth $(R =$ Earth's radius), the field strength is",
+        "options": [
+          "$\\frac{g}{3}$",
+          "$\\frac{g}{6}$",
+          "$\\frac{g}{4}$",
+          "$\\frac{g}{16}$",
+          "$\\frac{g}{9}$"
+        ],
+        "answer": 4,
+        "explanation": "Field $\\propto \\frac{1}{r^2}$. At 3R it is $\\frac{g}{3^2} = \\frac{g}{9}$."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M7_Q76",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Medium",
+        "question": "A point charge of 4.0 nC is in air. The electric field strength 0.20 m from it is $(k =$ $9 \\times 10^9$ N $m^2 C^{-2})$",
+        "options": [
+          "$90 N/C$",
+          "$900 N/C$",
+          "$9000 N/C$",
+          "$180 N/C$",
+          "$450 N/C$"
+        ],
+        "answer": 1,
+        "explanation": "$E = \\frac{kq}{r^2} =$ $9 \\times 10^9$ $\\times$ $4.0 \\times 10^{-9}$/0.040 $= \\frac{36}{0.040} = 900 N/C$."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M7_Q77",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Medium",
+        "question": "A radioactive sample has $5.0 \\times 10^5$ undecayed nuclei and a decay constant of 0.020 $s^{-1}$. Its activity is",
+        "options": [
+          "$2.5 \\times 10^7 \\text{Bq}$",
+          "$1.0 \\times 10^2 \\text{Bq}$",
+          "$1.0 \\times 10^4 \\text{Bq}$",
+          "$1.0 \\times 10^6 \\text{Bq}$",
+          "$2.0 \\times 10^4 \\text{Bq}$"
+        ],
+        "answer": 2,
+        "explanation": "$A = \\lambda N = 0.020 \\times$ $5.0 \\times 10^5$ $=$ $1.0 \\times 10^4$ Bq."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M7_Q78",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Medium",
+        "question": "The specific latent heat of vaporisation of water is $2.26 \\times 10^6$ $J/kg$. The energy needed to boil away 0.050 kg of water already at 100 $^\\circC$ is",
+        "options": [
+          "$2.26 \\times 10^6 J$",
+          "$1.13 \\times 10^6 J$",
+          "$1.13 \\times 10^4 J$",
+          "$2.1 \\times 10^4 J$",
+          "$1.13 \\times 10^5 J$"
+        ],
+        "answer": 4,
+        "explanation": "$Q = mL = 0.050 \\times$ $2.26 \\times 10^6$ $=$ $1.13 \\times 10^5$ J."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M7_Q79",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Hard",
+        "question": "In the fusion reaction $^2H + ^3H \\to ^4He + n$ the masses are $^2H$ 2.01410 u, $^3H$ 3.01605 u, $^4He$ 4.00260 u and $n$ 1.00866 u. (1 $u = 931.5$ MeV.) The energy released is approximately",
+        "options": [
+          "17.6 MeV",
+          "1.76 MeV",
+          "176 MeV",
+          "8.8 MeV",
+          "0.019 MeV"
+        ],
+        "answer": 0,
+        "explanation": "Mass before $= 5.03015$ u; after $= 5.01126$ u. Mass defect $= 0.01889$ u. Energy $= 0.01889 \\times 931.5 \\approx 17.6$ MeV."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M7_Q80",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Hard",
+        "question": "Use $g = 10$ m $s^{-2}$ at the surface and $R =$ $6.4 \\times 10^6$ m. How much does the gravitational potential energy of a 1000 kg satellite increase when it is raised from the surface to a height $R$ above the surface?",
+        "options": [
+          "$6.4 \\times 10^{10} J$",
+          "$3.2 \\times 10^{10} J$",
+          "$1.6 \\times 10^{10} J$",
+          "$6.4 \\times 10^9 J$",
+          "$3.2 \\times 10^9 J$"
+        ],
+        "answer": 1,
+        "explanation": "$\\Delta U = GMm(\\frac{1}{R} - \\frac{1}{2R}) = \\frac{GMm}{2R} = \\frac{mgR}{2}$ (since $GM = gR^2) = 1000 \\times 10 \\times$ $6.4 \\times 10^6$/2 $=$ $3.2 \\times 10^{10}$ J."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M7_Q81",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Hard",
+        "question": "A gas goes round a rectangular p–V cycle with pressures $2 \\times 10^5$ Pa and $4 \\times 10^5$ Pa and volumes 1 $dm^3$ and 3 $dm^3$. The net work done by the gas in one cycle is",
+        "options": [
+          "800 J",
+          "400 J",
+          "200 J",
+          "600 J",
+          "1200 J"
+        ],
+        "answer": 1,
+        "explanation": "Net $work = area$ of the $loop = \\Delta p \\times \\Delta V =$ ($2 \\times 10^5$)($2 \\times 10^{-3}$) $= 400$ J."
+      }
+    ],
+    "Chemistry": [
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M7_Q82",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Easy",
+        "question": "How many moles are there in 9.0 g of water? $(A_r$: $H = 1$, $O =$ 16)",
+        "options": [
+          "0.25 mol",
+          "1.0 mol",
+          "0.50 mol",
+          "2.0 mol",
+          "162 mol"
+        ],
+        "answer": 2,
+        "explanation": "$M_r = 18$, so $n = \\frac{9.0}{18} = 0.50$ mol."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M7_Q83",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Easy",
+        "question": "The electronic configuration of a $Ca^{2+}$ ion is",
+        "options": [
+          "$1s^2 2s^2 2p^6 3s^2$",
+          "$1s^2 2s^2 2p^6 3s^2 3p^6 4s^2$",
+          "$1s^2 2s^2 2p^6 3s^2 3p^6 3d^2$",
+          "$1s^2 2s^2 2p^6$",
+          "$1s^2 2s^2 2p^6 3s^2 3p^6$"
+        ],
+        "answer": 4,
+        "explanation": "Calcium $(Z =$ 20) is $1s^2 2s^2 2p^6 3s^2 3p^6 4s^2$. Losing the two 4s electrons gives $Ca^{2+}$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M7_Q84",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Medium",
+        "question": "Magnesium consists of 79% $^{24}Mg$, 10% $^{25}Mg$ and 11% $^{26}Mg$. Its relative atomic mass is",
+        "options": [
+          "$24.3$",
+          "$24.0$",
+          "$25.0$",
+          "$24.7$",
+          "$24.5$"
+        ],
+        "answer": 0,
+        "explanation": "$\\frac{24 \\times 79 + 25 \\times 10 + 26 \\times 11}{100} = \\frac{1896 + 250 + 286}{100} = 24.32 \\approx 24.3$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M7_Q85",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Medium",
+        "question": "Graphite conducts electricity because",
+        "options": [
+          "it contains mobile ions",
+          "its covalent bonds are very strong",
+          "each carbon has a delocalised electron free to move between the layers",
+          "its layers are held by weak forces that carry current",
+          "each carbon atom forms four covalent bonds"
+        ],
+        "answer": 2,
+        "explanation": "Each carbon is bonded to three others, leaving one delocalised electron per atom which moves along the layers. Diamond has four bonds per carbon and no free electrons."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M7_Q86",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Medium",
+        "question": "Which species contains a dative (coordinate) covalent bond?",
+        "options": [
+          "$NH_4^+$",
+          "$CH_4$",
+          "$NH_3$",
+          "$CO_2$",
+          "$H_2O$"
+        ],
+        "answer": 0,
+        "explanation": "In $NH_4^+$ the nitrogen lone pair of $NH_3$ is donated to an $H^+$ ion, forming one dative N–H bond."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M7_Q87",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Medium",
+        "question": "4.0 g of sodium hydroxide $(M_r =$ 40) is dissolved in water to make 250 $cm^3$ of solution. The concentration is",
+        "options": [
+          "$0.10 \\text{mol} \\text{dm}^{-3}$",
+          "$0.40 \\text{mol} \\text{dm}^{-3}$",
+          "$1.0 \\text{mol} \\text{dm}^{-3}$",
+          "$0.016 \\text{mol} \\text{dm}^{-3}$",
+          "$4.0 \\text{mol} \\text{dm}^{-3}$"
+        ],
+        "answer": 1,
+        "explanation": "$n = \\frac{4.0}{40} = 0.10$ mol. $c = \\frac{0.10}{0.250} = 0.40$ mol $dm^{-3}$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M7_Q88",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Hard",
+        "question": "Chlorine has two isotopes, $^{35}Cl$ and $^{37}Cl$, in the ratio 3 : 1. In the mass spectrum of $Cl_2$ the relative heights of the molecular ion peaks at $m/z$ 70, 72 and 74 are",
+        "options": [
+          "3 : 1 : 0",
+          "1 : 2 : 1",
+          "3 : 2 : 1",
+          "1 : 1 : 1",
+          "9 : 6 : 1"
+        ],
+        "answer": 4,
+        "explanation": "$P(^{35}Cl) = \\frac{3}{4}$ and $P(^{37}Cl) = \\frac{1}{4}$. $Cl_2$ peaks: 70 $(35+35) = \\frac{9}{16}$, 72 $(35+37) = 2 \\times \\frac{3}{16} = \\frac{6}{16}$, 74 $(37+37) = \\frac{1}{16}$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M7_Q89",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Hard",
+        "question": "5.00 g of hydrated copper(II) sulfate $CuSO_4 \\cdot xH_2O$ is heated until 3.20 g of anhydrous $CuSO_4 (M_r =$ 160) remains. The value of $x$ is",
+        "options": [
+          "$5$",
+          "$3$",
+          "$7$",
+          "$4$",
+          "$10$"
+        ],
+        "answer": 0,
+        "explanation": "$n(CuSO_4) = \\frac{3.20}{160} = 0.0200$ mol. Water $lost = 1.80$ $g = 0.100$ mol. $x = \\frac{0.100}{0.0200} = 5$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M7_Q90",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Hard",
+        "question": "In the reaction $4NH_3 + 5O_2 \\to 4NO + 6H_2O$, each nitrogen atom",
+        "options": [
+          "loses 2 electrons",
+          "loses 5 electrons",
+          "gains 3 electrons",
+          "loses 3 electrons",
+          "gains 5 electrons"
+        ],
+        "answer": 1,
+        "explanation": "N goes from $-3$ in $NH_3$ to +2 in NO, an increase of 5 in oxidation number, so each N loses 5 electrons (oxidation)."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M7_Q91",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Easy",
+        "question": "Which change is exothermic?",
+        "options": [
+          "melting of ice",
+          "boiling of water",
+          "dissolving of ammonium nitrate in water",
+          "condensation of steam",
+          "thermal decomposition of calcium carbonate"
+        ],
+        "answer": 3,
+        "explanation": "Condensation forms intermolecular attractions and releases energy. The others all absorb energy."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M7_Q92",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Medium",
+        "question": "The rate equation for a second-order reaction is $rate = k[A]^2$. The units of $k$ are",
+        "options": [
+          "$\\text{mol}^{-1} \\text{dm}^3 s^{-1}$",
+          "$s^{-1}$",
+          "$\\text{mol} \\text{dm}^{-3} s^{-1}$",
+          "$\\text{mol}^{-2} \\text{dm}^6 s^{-1}$",
+          "$\\text{mol}^2 \\text{dm}^{-6} s^{-1}$"
+        ],
+        "answer": 0,
+        "explanation": "$k = rate/[A]^2 = \\frac{mol dm^{-3} s^{-1}}{mol dm^{-3}}^2 = mol^{-1} dm^3 s^{-1}$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M7_Q93",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Medium",
+        "question": "A reaction has a forward activation energy of 80 kJ $mol^{-1}$ and $\\Delta H = -30$ kJ $mol^{-1}$. The activation energy of the reverse reaction is",
+        "options": [
+          "$50 \\text{kJ} \\text{mol}^{-1}$",
+          "$110 \\text{kJ} \\text{mol}^{-1}$",
+          "$80 \\text{kJ} \\text{mol}^{-1}$",
+          "$30 \\text{kJ} \\text{mol}^{-1}$",
+          "$140 \\text{kJ} \\text{mol}^{-1}$"
+        ],
+        "answer": 1,
+        "explanation": "The products are 30 kJ below the reactants, so the reverse reaction must climb $80 + 30 = 110$ kJ $mol^{-1}$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M7_Q94",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Medium",
+        "question": "For $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$, increasing the pressure at constant temperature",
+        "options": [
+          "shifts the position to the right and $K_c$ is unchanged",
+          "shifts the position to the left and $K_c$ decreases",
+          "shifts the position to the right and $K_c$ increases",
+          "shifts the position to the left and $K_c$ is unchanged",
+          "does not shift the position and $K_c$ is unchanged"
+        ],
+        "answer": 0,
+        "explanation": "There are fewer gas moles on the right (2 vs 4), so higher pressure favours the right. $K_c$ depends only on temperature."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M7_Q95",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Medium",
+        "question": "At equilibrium $CH_3COOH + C_2H_5OH \\rightleftharpoons CH_3COOC_2H_5 + H_2O$ the mixture contains 1.0 mol acid, 1.0 mol alcohol, 2.0 mol ester and 2.0 mol water. $K_c$ is",
+        "options": [
+          "$4$",
+          "$1$",
+          "$0.25$",
+          "$2$",
+          "$8$"
+        ],
+        "answer": 0,
+        "explanation": "The volume cancels because the numbers of moles are equal on both sides: $K_c = (2 \\times$ 2)/(1 $\\times$ $1) = 4$ (no units)."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M7_Q96",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Medium",
+        "question": "The pH of 0.020 mol $dm^{-3}$ nitric acid is (log $2 =$ 0.30)",
+        "options": [
+          "$2.3$",
+          "$1.3$",
+          "$2.0$",
+          "$1.7$",
+          "$0.02$"
+        ],
+        "answer": 3,
+        "explanation": "$[H^+] = 0.020 =$ $2 \\times 10^{-2}$, so $pH = -(\\log$ $2 -$ $2) = 2 - 0.30 = 1.7$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M7_Q97",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Hard",
+        "question": "A weak monobasic acid HA has $K_a =$ $1.0 \\times 10^{-5}$ mol $dm^{-3}$. The pH of a 0.10 mol $dm^{-3}$ solution is",
+        "options": [
+          "$1.0$",
+          "$2.0$",
+          "$5.0$",
+          "$6.0$",
+          "$3.0$"
+        ],
+        "answer": 4,
+        "explanation": "$[H^+] = √(K_a \\times$ $c) =$ √($1.0 \\times 10^{-5}$ $\\times$ 0.10) $=$ $1.0 \\times 10^{-3}$, so $pH = 3.0$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M7_Q98",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Hard",
+        "question": "For NaCl: $\\Delta Hf = -411$, $\\Delta Hat(Na) =$ +107, $\\Delta Hat(Cl) =$ +122, first IE of $Na =$ +496, electron affinity of $Cl = -349$ (all kJ $mol^{-1})$. The lattice enthalpy of formation of NaCl is",
+        "options": [
+          "$+787 \\text{kJ} \\text{mol}^{-1}$",
+          "$-1198 \\text{kJ} \\text{mol}^{-1}$",
+          "$-787 \\text{kJ} \\text{mol}^{-1}$",
+          "$-411 \\text{kJ} \\text{mol}^{-1}$",
+          "$-563 \\text{kJ} \\text{mol}^{-1}$"
+        ],
+        "answer": 2,
+        "explanation": "Born–Haber cycle: $-411 = 107 + 122 + 496 - 349 + LE = 376 + LE$, so $LE = -411 - 376 = -787$ kJ $mol^{-1}$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M7_Q99",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Hard",
+        "question": "The rate constant of a reaction doubles when the temperature rises from 300 K to 310 K. Using $\\ln$ $2 = 0.69$ and $R = 8.3$ J $K^{-1} mol^{-1}$, the activation energy is approximately",
+        "options": [
+          "$5.3 \\text{kJ} \\text{mol}^{-1}$",
+          "$530 \\text{kJ} \\text{mol}^{-1}$",
+          "$53 \\text{kJ} \\text{mol}^{-1}$",
+          "$27 \\text{kJ} \\text{mol}^{-1}$",
+          "$106 \\text{kJ} \\text{mol}^{-1}$"
+        ],
+        "answer": 2,
+        "explanation": "$\\ln(k_\\frac{2}{k}_1) = (E_\\frac{a}{R})(\\frac{1}{T}_1 - \\frac{1}{T}_2)$, so $E_a = R \\ln$ $2 \\times T_1T_\\frac{2}{\\Delta} T = 8.3 \\times 0.69 \\times (300 \\times \\frac{310}{10}) \\approx$ $5.3 \\times 10^4$ J $mol^{-1} = 53$ kJ $mol^{-1}$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M7_Q100",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Easy",
+        "question": "The IUPAC name of $CH_3CH_2CH(CH_3)_2$ is",
+        "options": [
+          "$2-methylpropane$",
+          "$2-methylbutane$",
+          "pentane",
+          "$3-methylbutane$",
+          "$2,2-dimethylpropane$"
+        ],
+        "answer": 1,
+        "explanation": "The longest chain has four carbons (butane) with a methyl on C2. Numbering from the other end would give $3-$, so $2- is$ correct."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M7_Q101",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Medium",
+        "question": "Ethene is converted directly into ethanol by",
+        "options": [
+          "hydrogen and a nickel catalyst",
+          "bromine water",
+          "steam and a phosphoric acid catalyst at high temperature and pressure",
+          "acidified potassium dichromate(VI)",
+          "concentrated sulfuric acid at 170 $^\\circC$"
+        ],
+        "answer": 2,
+        "explanation": "Industrial hydration of ethene: $H_2O(g)$ with $H_3PO_4$ catalyst at about 300 $^\\circC$ and 60–70 atm. $H_\\frac{2}{Ni}$ gives ethane."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M7_Q102",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Medium",
+        "question": "Ethanol is warmed with ethanoic acid and a few drops of concentrated sulfuric acid. The organic product is",
+        "options": [
+          "methyl ethanoate",
+          "ethyl methanoate",
+          "ethyl propanoate",
+          "ethyl ethanoate",
+          "ethanoyl ethanol"
+        ],
+        "answer": 3,
+        "explanation": "Esterification: the alcohol part (ethyl) and the acid part (ethanoate) combine, giving $CH_3COOC_2H_5$ and water."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M7_Q103",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Medium",
+        "question": "$2-Methylpropan-2-ol$ is warmed with acidified potassium dichromate(VI). The observation is that",
+        "options": [
+          "the solution turns green and a ketone forms",
+          "the solution turns green and an aldehyde forms",
+          "the solution turns green and a carboxylic acid forms",
+          "the solution turns blue",
+          "the solution stays orange (no reaction)"
+        ],
+        "answer": 4,
+        "explanation": "It is a tertiary alcohol, which has no hydrogen on the carbon bearing the OH group and so is not oxidised by dichromate."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M7_Q104",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Medium",
+        "question": "Propene, $CH_3CH=CH_2$, contains",
+        "options": [
+          "7 σ bonds and 2 $\\pi$ bonds",
+          "9 σ bonds and 1 $\\pi$ bond",
+          "6 σ bonds and 3 $\\pi$ bonds",
+          "8 σ bonds and 1 $\\pi$ bond",
+          "8 σ bonds and 2 $\\pi$ bonds"
+        ],
+        "answer": 3,
+        "explanation": "$C=C$ is 1σ $+ 1\\pi$, C–C is 1σ and there are six C–H σ bonds: σ $= 1 + 1 + 6 = 8$ and $\\pi = 1$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M7_Q105",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "Bromine adds to $but-2-ene$ to give 2,3-dibromobutane. How many stereoisomers does 2,3-dibromobutane have?",
+        "options": [
+          "$2$",
+          "$4$",
+          "$1$",
+          "$6$",
+          "$3$"
+        ],
+        "answer": 4,
+        "explanation": "There are two chiral centres, but the molecule is symmetrical, so there is a meso form. The isomers are (R,R), (S,S) and the meso compound: 3."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M7_Q106",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "The electrophile in the nitration of benzene with concentrated nitric and sulfuric acids is",
+        "options": [
+          "$NO_2^-$",
+          "$NO_2^\\bullet$",
+          "$NO^+$",
+          "$NO_2^+$",
+          "$HSO_4^-$"
+        ],
+        "answer": 3,
+        "explanation": "$HNO_3 + 2H_2SO_4 \\to NO_2^+ + 2HSO_4^- + H_3O^+$. The nitronium ion attacks the $\\pi$ electrons of benzene."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M7_Q107",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "In the low-resolution $^1H$ NMR spectrum of ethanol, the ratio of the peak areas for the $CH_3$ : $CH_2$ : OH protons is",
+        "options": [
+          "1 : 2 : 3",
+          "3 : 2 : 1",
+          "2 : 3 : 1",
+          "1 : 1 : 1",
+          "3 : 1 : 2"
+        ],
+        "answer": 1,
+        "explanation": "Peak area is proportional to the number of equivalent hydrogens in each environment: $CH_3$ has 3, $CH_2$ has 2 and OH has 1."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M7_Q108",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "0.60 g of a monoprotic carboxylic acid is exactly neutralised by 20.0 $cm^3$ of 0.50 mol $dm^{-3}$ NaOH. The acid is",
+        "options": [
+          "methanoic acid",
+          "ethanoic acid",
+          "propanoic acid",
+          "butanoic acid",
+          "benzoic acid"
+        ],
+        "answer": 1,
+        "explanation": "n(NaOH) $= 0.0200 \\times 0.50 = 0.0100$ $mol =$ n(acid). $M_r = \\frac{0.60}{0.0100} = 60$, which is $CH_3COOH$."
+      }
+    ],
+    "Biology": [
+      {
+        "type_tag": "BIO_CELL_BIOLO_M7_Q109",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Easy",
+        "question": "Which feature is found in bacterial cells but NOT in animal cells?",
+        "options": [
+          "Ribosomes",
+          "A cell wall containing peptidoglycan",
+          "A plasma membrane",
+          "Cytoplasm",
+          "DNA"
+        ],
+        "answer": 1,
+        "explanation": "Bacteria have a murein (peptidoglycan) cell wall. All cells have ribosomes, a plasma membrane, cytoplasm and DNA."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M7_Q110",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Easy",
+        "question": "The products of anaerobic respiration in yeast are",
+        "options": [
+          "ethanol and carbon dioxide",
+          "lactate",
+          "lactate and carbon dioxide",
+          "ethanol and water",
+          "carbon dioxide and water"
+        ],
+        "answer": 0,
+        "explanation": "Yeast ferments pyruvate to ethanal and then ethanol, releasing $CO_2$ and regenerating NAD."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M7_Q111",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Medium",
+        "question": "In which stage of mitosis does the nuclear envelope reform?",
+        "options": [
+          "Prophase",
+          "Telophase",
+          "Metaphase",
+          "Anaphase",
+          "Interphase"
+        ],
+        "answer": 1,
+        "explanation": "In telophase the chromosomes decondense and a nuclear envelope forms around each set."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M7_Q112",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Medium",
+        "question": "Potato cylinders show no change in mass in 0.40 mol $dm^{-3}$ sucrose. This means that",
+        "options": [
+          "the potato cells contain no solutes",
+          "osmosis has stopped because the cell walls prevent water entry",
+          "the cells are plasmolysed",
+          "sucrose enters the cells at the same rate as water leaves",
+          "the water potential of the solution equals that of the potato cells"
+        ],
+        "answer": 4,
+        "explanation": "No net water movement means no water potential gradient: the solution and cells have equal water potentials."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M7_Q113",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Medium",
+        "question": "At high substrate concentration the rate of an enzyme-catalysed reaction stops increasing because",
+        "options": [
+          "all the active sites are occupied (the enzyme is saturated)",
+          "the substrate denatures the enzyme",
+          "product inhibition has increased",
+          "the enzyme concentration has risen",
+          "the activation energy has increased"
+        ],
+        "answer": 0,
+        "explanation": "Once every active site is occupied, adding more substrate cannot increase the rate; the rate has reached $V_max$."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M7_Q114",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Medium",
+        "question": "Tissue is homogenised and centrifuged at low speed. The pellet formed first consists of",
+        "options": [
+          "mitochondria",
+          "ribosomes",
+          "lysosomes",
+          "nuclei, the heaviest organelles",
+          "vesicles"
+        ],
+        "answer": 3,
+        "explanation": "In differential centrifugation the largest, densest organelles (nuclei) sediment first. Mitochondria follow at higher speed."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M7_Q115",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "In aerobic respiration, per molecule of glucose, how many molecules of reduced NAD are produced in the link reaction and the Krebs cycle together?",
+        "options": [
+          "$6$",
+          "$8$",
+          "$10$",
+          "$4$",
+          "$12$"
+        ],
+        "answer": 1,
+        "explanation": "Link reaction: 1 NADH per pyruvate, 2 in total. Krebs cycle: 3 NADH per turn, two turns $= 6$. Total $= 8$."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M7_Q116",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "In a photosynthesising plant, doubling the light intensity does not change the rate of photosynthesis. The most likely explanation is that",
+        "options": [
+          "light was the limiting factor",
+          "the chlorophyll has been destroyed",
+          "the enzymes of the light-independent reaction are denatured",
+          "the stomata have opened too wide",
+          "another factor, such as carbon dioxide concentration or temperature, is now limiting"
+        ],
+        "answer": 4,
+        "explanation": "When more of a factor gives no increase, some other factor is limiting the rate."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M7_Q117",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "Cholera toxin causes severe diarrhoea mainly because it",
+        "options": [
+          "stops the $Na^+/K^+$ pump working",
+          "destroys the villi directly",
+          "blocks sodium–glucose co-transport",
+          "prevents water leaving the large intestine in faeces",
+          "keeps chloride channels in intestinal epithelial cells open, so $Cl^-$ and then water leave the cells"
+        ],
+        "answer": 4,
+        "explanation": "The toxin keeps a $G$ protein permanently active, raising cAMP and holding $Cl^-$ channels open. Ions flood into the lumen and water follows by osmosis."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M7_Q118",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Easy",
+        "question": "Which enzyme joins Okazaki fragments together?",
+        "options": [
+          "DNA ligase",
+          "Helicase",
+          "DNA polymerase",
+          "Primase",
+          "RNA polymerase"
+        ],
+        "answer": 0,
+        "explanation": "DNA ligase forms phosphodiester bonds between the fragments on the lagging strand."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M7_Q119",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Medium",
+        "question": "A tall pea plant is crossed with a short plant and all 20 offspring are tall. The genotype of the tall parent is most likely",
+        "options": [
+          "heterozygous (Tt)",
+          "homozygous recessive (tt)",
+          "homozygous dominant (TT)",
+          "cannot be determined",
+          "TT or Tt with equal likelihood"
+        ],
+        "answer": 2,
+        "explanation": "A heterozygous parent would give about half short offspring. All 20 tall makes TT the most likely genotype."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M7_Q120",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Medium",
+        "question": "The DNA template strand is $3'-TACGGT-5'$. The mRNA transcribed is",
+        "options": [
+          "$5'-UACGGU-3'$",
+          "$5'-ATGCCA-3'$",
+          "$3'-AUGCCA-5'$",
+          "$5'-AUGCCA-3'$",
+          "$5'-AUGGCA-3'$"
+        ],
+        "answer": 3,
+        "explanation": "RNA pairs A–U, T–A, C–G and G–C antiparallel to the template: $3'-TACGGT-5' \\to 5'-AUGCCA-3'$."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M7_Q121",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Medium",
+        "question": "The genetic code is degenerate. A consequence is that",
+        "options": [
+          "every point mutation changes the protein",
+          "each amino acid has only one codon",
+          "stop codons code for amino acids",
+          "some base substitutions do not change the amino acid sequence",
+          "mutations cannot occur in coding regions"
+        ],
+        "answer": 3,
+        "explanation": "Degenerate means several codons can code for one amino acid, so some substitutions are silent."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M7_Q122",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Medium",
+        "question": "In a population in Hardy–Weinberg equilibrium the frequency of allele A is 0.6. The expected frequency of heterozygotes (Aa) is",
+        "options": [
+          "$0.24$",
+          "$0.48$",
+          "$0.36$",
+          "$0.16$",
+          "$0.96$"
+        ],
+        "answer": 1,
+        "explanation": "$q = 0.4$, so $2pq = 2 \\times 0.6 \\times 0.4 = 0.48$."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M7_Q123",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Hard",
+        "question": "To obtain a human insulin gene without introns, starting from insulin mRNA extracted from pancreatic cells, the first enzyme required is",
+        "options": [
+          "DNA ligase",
+          "a restriction endonuclease",
+          "reverse transcriptase",
+          "helicase",
+          "DNA polymerase"
+        ],
+        "answer": 2,
+        "explanation": "Reverse transcriptase makes a complementary DNA (cDNA) copy of the mRNA, which has already had its introns removed."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M7_Q124",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Hard",
+        "question": "Sickle cell anaemia is caused by a change from GAG to GTG in the $\\beta -globin$ gene. The effect on the protein is",
+        "options": [
+          "glutamic acid replaces valine because of a deletion",
+          "valine replaces glutamic acid because of a single base substitution",
+          "valine replaces glutamic acid because of a frameshift",
+          "lysine replaces glutamic acid",
+          "a stop codon is created"
+        ],
+        "answer": 1,
+        "explanation": "GAG codes for glutamic acid and GUG (from GTG) for valine. This is a single point substitution, not a frameshift."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M7_Q125",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Hard",
+        "question": "An autosomal recessive condition affects 1 in 10 000 people. Assuming Hardy–Weinberg equilibrium, approximately what proportion of the population are carriers?",
+        "options": [
+          "1 in 100",
+          "1 in 10 000",
+          "1 in 5000",
+          "1 in 50",
+          "1 in 25"
+        ],
+        "answer": 3,
+        "explanation": "$q^2 = 0.0001$ so $q = 0.01$ and $p \\approx 0.99$. Carriers $= 2pq \\approx 0.02 = 1$ in 50."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M7_Q126",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Hard",
+        "question": "A plant of genotype $\\frac{AB}{ab}$ (genes completely linked, no crossing over) is self-pollinated. The phenotype ratio of the offspring is",
+        "options": [
+          "9 : 3 : 3 : 1",
+          "1 : 1 : 1 : 1",
+          "1 : 1",
+          "$3 : 1 (A_B_ : aabb)$",
+          "1 : 2 : 1"
+        ],
+        "answer": 3,
+        "explanation": "The plant produces only AB and ab gametes. Offspring: $\\frac{AB}{AB}$, $\\frac{AB}{ab} \\times 2$ and $\\frac{ab}{ab}$, so 3 with both dominant traits to 1 with neither."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M7_Q127",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Easy",
+        "question": "Which blood component carries most of the oxygen around the body?",
+        "options": [
+          "Platelets",
+          "Plasma",
+          "White blood cells",
+          "Lymph",
+          "Red blood cells"
+        ],
+        "answer": 4,
+        "explanation": "Haemoglobin in red blood cells binds oxygen in the lungs and releases it in the tissues."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M7_Q128",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Medium",
+        "question": "The short delay at the atrioventricular node during the cardiac cycle allows",
+        "options": [
+          "the ventricles to fill with air",
+          "the SAN to recharge",
+          "the ventricles to contract before the atria",
+          "blood to flow back into the veins",
+          "the atria to empty fully before the ventricles contract"
+        ],
+        "answer": 4,
+        "explanation": "The delay lets atrial systole finish, filling the ventricles, before the wave of excitation passes down the bundle of His."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M7_Q129",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Medium",
+        "question": "ADH increases water reabsorption by",
+        "options": [
+          "increasing the permeability of the proximal tubule to glucose",
+          "increasing the permeability of the collecting duct to water",
+          "increasing the permeability of the ascending limb to sodium",
+          "increasing the permeability of the glomerulus to proteins",
+          "increasing the permeability of the distal tubule to urea only"
+        ],
+        "answer": 1,
+        "explanation": "ADH causes more aquaporins to be inserted into the collecting duct membrane, so more water leaves the filtrate by osmosis."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M7_Q130",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Medium",
+        "question": "A random quadrat survey finds a mean of 4 plants per $m^2$. The total area of the habitat is 500 $m^2$. The estimated population size is",
+        "options": [
+          "$2000$",
+          "$125$",
+          "$500$",
+          "$4000$",
+          "$200$"
+        ],
+        "answer": 0,
+        "explanation": "Population $\\approx mean$ density $\\times area = 4 \\times 500 = 2000$."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M7_Q131",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Medium",
+        "question": "In the nitrogen cycle, nitrification is the conversion of",
+        "options": [
+          "ammonium ions to nitrite and then to nitrate",
+          "nitrate to nitrite and then to ammonium",
+          "nitrogen gas to ammonium",
+          "nitrate to nitrogen gas",
+          "ammonium to nitrogen gas"
+        ],
+        "answer": 0,
+        "explanation": "Nitrifying bacteria (Nitrosomonas then Nitrobacter) oxidise $NH_4^+ \\to NO_2^- \\to NO_3^-$."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M7_Q132",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Medium",
+        "question": "Antibiotics are ineffective against viral infections because viruses",
+        "options": [
+          "have a very thick cell wall",
+          "are too small to be exposed to antibiotics",
+          "have no cell wall or metabolism of their own that antibiotics can target",
+          "are eukaryotic cells",
+          "make enzymes that destroy all antibiotics"
+        ],
+        "answer": 2,
+        "explanation": "Antibiotics target bacterial structures and processes such as cell wall synthesis. Viruses use the host cell's machinery."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M7_Q133",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "During contraction of a skeletal muscle sarcomere",
+        "options": [
+          "the A band shortens",
+          "the A band and I band shorten but the $H$ zone stays the same",
+          "the A band stays the same length while the I band and $H$ zone shorten",
+          "the I band lengthens",
+          "all bands stay the same length"
+        ],
+        "answer": 2,
+        "explanation": "Sliding filaments overlap more: the actin-only I band and the myosin-only $H$ zone shorten, but the myosin filaments (A band) keep their length."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M7_Q134",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "The negative resting potential of a neurone is mainly due to",
+        "options": [
+          "$K^+$ diffusing out through leak channels",
+          "$Na^+$ diffusing in through leak channels",
+          "$Cl^-$ being pumped in",
+          "$Na^+$ being pumped in by the $Na^+/K^+$ ATPase",
+          "$Ca^{2+}$ leaving the axon"
+        ],
+        "answer": 0,
+        "explanation": "The membrane is far more permeable to $K^+$ than $Na^+$ at rest, so $K^+$ leaks out down its gradient, leaving the inside negative."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M7_Q135",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "In eutrophication, the main cause of oxygen depletion in the water is",
+        "options": [
+          "nitrates reacting directly with dissolved oxygen",
+          "respiration of fish alone",
+          "aerobic respiration of decomposers feeding on dead algae and plants",
+          "increased photosynthesis by submerged plants",
+          "dissolved oxygen escaping because the water warms"
+        ],
+        "answer": 2,
+        "explanation": "Excess nitrate causes an algal bloom that blocks light. Dead algae are decomposed by aerobic bacteria whose respiration uses up the oxygen."
+      }
+    ]
+  },
+  "full_mock_8": {
+    "Mathematics 1": [
+      {
+        "type_tag": "M1_ALGEBRA_M8_Q1",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "Find the product of all solutions of $\\log_2x +$ logₓ2 $= \\frac{5}{2}$.",
+        "options": [
+          "$8$",
+          "$4\\sqrt{2}$",
+          "$4$",
+          "$2\\sqrt{2}$",
+          "$6$"
+        ],
+        "answer": 1,
+        "explanation": "Let $t = \\log_2x$: $t + \\frac{1}{t} = \\frac{5}{2} \\to t = 2$ or $\\frac{1}{2} \\to x = 4$ or $\\sqrt{2}$. Product $= 4\\sqrt{2}$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M8_Q2",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "The remainder when $x^{101}$ is divided by $x^2 - 3x + 2$ is",
+        "options": [
+          "$(2^{101} - 1)x + (2 - 2^{101})$",
+          "$(2^{100} - 1)x + (2 - 2^{100})$",
+          "$2^{101}x - 2^{101}$",
+          "$(2^{101} - 2)x + 1$",
+          "$2x - 1$"
+        ],
+        "answer": 0,
+        "explanation": "Remainder $ax + b$. $p(1) = 1 =$ $a + b$; $p(2) = 2^{101} = 2a + b \\to$ $a = 2^{101} - 1$, $b = 2 - 2^{101}$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M8_Q3",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "Evaluate the sum $S = \\Sigma$ $(n = 1$ to ∞) $\\frac{n^2}{2}^n$.",
+        "options": [
+          "$4$",
+          "$3$",
+          "$6$",
+          "$8$",
+          "$12$"
+        ],
+        "answer": 2,
+        "explanation": "$\\Sigma n^2x^n =$ $x(1 +$ x)/(1 $- x)^3$. At $x = \\frac{1}{2}$: 0.5 $\\times \\frac{1.5}{0.125} = 6$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M8_Q4",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "How many integers $x$ satisfy $|x - 3| + |x + 2| \\le 9$?",
+        "options": [
+          "$7$",
+          "$8$",
+          "$9$",
+          "$10$",
+          "$11$"
+        ],
+        "answer": 3,
+        "explanation": "For $-2 \\le x \\le 3$ the sum is 5. For $x > 3$: $2x - 1 \\le 9 \\to x \\le 5$. For $x < -2$: $1 - 2x \\le 9 \\to x \\ge -4$. Integers $-4$ to $5 = 10$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M8_Q5",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "How many ordered pairs (x, y) of positive integers satisfy $\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{12}$?",
+        "options": [
+          "$12$",
+          "$13$",
+          "$14$",
+          "$16$",
+          "$15$"
+        ],
+        "answer": 4,
+        "explanation": "$(x -$ 12)(y $-$ $12) = 144$ with both factors positive (negative pairs are impossible). 144 has 15 divisors $\\to 15$ ordered pairs."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M8_Q6",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "Find the coefficient of $x^4$ in the expansion of $(1 + x + x^2)^6$.",
+        "options": [
+          "$60$",
+          "$90$",
+          "$75$",
+          "$120$",
+          "$105$"
+        ],
+        "answer": 1,
+        "explanation": "Cases: (four $x$, two 1s) 15; (two $x$, one $x^2$, three 1s) 60; (two $x^2$, four 1s) 15. Total 90."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M8_Q7",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "A function satisfies $f(x) + 2f(\\frac{1}{x}) = 3x$ for all $x \\ne 0$. Find f(2).",
+        "options": [
+          "$-1$",
+          "$1$",
+          "$2$",
+          "$-2$",
+          "$\\frac{3}{2}$"
+        ],
+        "answer": 0,
+        "explanation": "$f(2) +$ 2f(½) $= 6$ and f(½) $+$ 2f(2) $= \\frac{3}{2}$. Eliminate f(½): $-3f(2) = 3 \\to$ $f(2) = -1$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M8_Q8",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "The roots of $x^3 - 3x^2 + 5x - 2 = 0$ are $\\alpha$, $\\beta$, $\\gamma$. Find $\\alpha ^3 + \\beta ^3 + \\gamma ^3$.",
+        "options": [
+          "$12$",
+          "$-3$",
+          "$27$",
+          "$-12$",
+          "$-27$"
+        ],
+        "answer": 3,
+        "explanation": "$e_1 = 3$, $e_2 = 5$, $e_3 = 2$. $\\Sigma \\alpha ^3 = e_1^3 - 3e_1e_2 + 3e_3 = 27 - 45 + 6 = -12$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M8_Q9",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "The complete set of real $x$ satisfying $x^2 - 5x + 6 < |x - 2|$ is",
+        "options": [
+          "$x < 4$",
+          "$1 < x < 4$",
+          "$2 < x < 4$",
+          "$2 < x < 3$",
+          "$3 < x < 4$"
+        ],
+        "answer": 2,
+        "explanation": "For $x > 2$: $(x -$ $2)(x -$ $3) < x - 2 \\to x < 4$, so $2 < x < 4$. For $x < 2$: $(x - 2)^2 < 0$, impossible. $x = 2$ gives $0 < 0$, false."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M8_Q10",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "Find the sum of all solutions of $\\cos 3x = \\cos 2x$ in the interval $0 \\le x < 2\\pi$.",
+        "options": [
+          "$2\\pi$",
+          "$3\\pi$",
+          "$\\frac{18\\pi}{5}$",
+          "$5\\pi$",
+          "$4\\pi$"
+        ],
+        "answer": 4,
+        "explanation": "$3x = 2x + 2\\pi k \\to x = 0$. $3x = -2x + 2\\pi k \\to x = 2\\pi \\frac{k}{5}$. Solutions: 0, $\\frac{2\\pi}{5}$, $\\frac{4\\pi}{5}$, $\\frac{6\\pi}{5}$, $\\frac{8\\pi}{5}$. $Sum = \\frac{20\\pi}{5} = 4\\pi$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M8_Q11",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "A triangle has sides 7, 8 and 9. The ratio (circumradius) : (inradius) is",
+        "options": [
+          "7 : 5",
+          "21 : 10",
+          "3 : 2",
+          "9 : 5",
+          "63 : 50"
+        ],
+        "answer": 1,
+        "explanation": "$s = 12$, $area = \\sqrt{12 \\cdot 5 \\cdot 4 \\cdot 3} = 12\\sqrt{5}$. $r = A/s = \\sqrt{5}$, $R = \\frac{abc}{4A} = \\frac{504}{48\\sqrt{5}}$. $\\frac{R}{r} = \\frac{21}{10}$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M8_Q12",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "The length of the tangent from the point (8, 6) to the circle $x^2 + y^2 - 4x + 2y - 20 = 0$ is",
+        "options": [
+          "$2\\sqrt{10}$",
+          "$4\\sqrt{5}$",
+          "$6$",
+          "$2\\sqrt{15}$",
+          "$60$"
+        ],
+        "answer": 3,
+        "explanation": "Centre (2, $-1)$, power of the point $= 64 + 36 - 32 + 12 - 20 = 60$, so tangent length $= \\sqrt{60} = 2\\sqrt{15}$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M8_Q13",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "The line $2x - y + c = 0$ is tangent to the circle $(x - 1)^2 + (y + 2)^2 = 5$. The sum of the two possible values of $c$ is",
+        "options": [
+          "$-8$",
+          "$-10$",
+          "$1$",
+          "$8$",
+          "$10$"
+        ],
+        "answer": 0,
+        "explanation": "Centre (1, $-2)$, $r = \\sqrt{5}$. $|2 + 2 + c|/\\sqrt{5} = \\sqrt{5} \\to |c + 4| = 5 \\to c = 1$ or $-9$. $Sum = -8$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M8_Q14",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "If $\\sin x + \\cos x = \\frac{1}{2}$, then $\\sin^3x + \\cos^3x$ equals",
+        "options": [
+          "$\\frac{9}{16}$",
+          "$\\frac{7}{8}$",
+          "$\\frac{11}{16}$",
+          "$\\frac{5}{8}$",
+          "$\\frac{13}{16}$"
+        ],
+        "answer": 2,
+        "explanation": "$s = \\frac{1}{2}$: $1 + 2sc = \\frac{1}{4} \\to sc = -\\frac{3}{8}$. $s^3 + c^3 = (s + c)^3 -$ 3sc(s $+$ $c) = \\frac{1}{8} + \\frac{9}{16} = \\frac{11}{16}$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M8_Q15",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "The exact value of $\\cos 36^\\circ - \\cos 72^\\circ$ is",
+        "options": [
+          "$\\sqrt{5}/4$",
+          "$\\frac{1}{4}$",
+          "$\\frac{3}{4}$",
+          "$\\sqrt{3}/2$",
+          "$\\frac{1}{2}$"
+        ],
+        "answer": 4,
+        "explanation": "$\\cos 36^\\circ = \\frac{1 + \\sqrt{5}}{4}$ and $\\cos 72^\\circ = \\frac{\\sqrt{5} - 1}{4}$. Difference $= \\frac{1}{2}$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M8_Q16",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "A chord of a circle of radius 6 cm has length 6 cm. The area of the minor segment cut off by the chord is",
+        "options": [
+          "$3\\pi - 9\\sqrt{3}/2$",
+          "$6\\pi - 9\\sqrt{3}$",
+          "$6\\pi - 9\\sqrt{3}/2$",
+          "$12\\pi - 18\\sqrt{3}$",
+          "$9\\pi - 9\\sqrt{3}$"
+        ],
+        "answer": 1,
+        "explanation": "Chord $= radius \\to central$ angle $\\pi /3$. Segment $= ½r^2(\\theta - \\sin \\theta ) = 18(\\pi /3 - \\sqrt{3}/2) = 6\\pi - 9\\sqrt{3}$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M8_Q17",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "In triangle ABC, $a = 7$, $b = 10$ and angle $A = 30^\\circ$. There are two possible triangles. The sum of the two possible values of $c$ is",
+        "options": [
+          "$10$",
+          "$5\\sqrt{3}$",
+          "$4\\sqrt{6}$",
+          "$10\\sqrt{3}$",
+          "$10\\sqrt{6}$"
+        ],
+        "answer": 3,
+        "explanation": "$c = b \\cos$ $A \\pm \\sqrt{a^2 - b^2 \\sin^2A} = 5\\sqrt{3} \\pm \\sqrt{24} = 5\\sqrt{3} \\pm 2\\sqrt{6}$. $Sum = 10\\sqrt{3}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M8_Q18",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "Evaluate $\\int_{0}^{\\pi /2} \\sin \\frac{x}{\\sin x + \\cos x} \\, dx$.",
+        "options": [
+          "$\\pi /2$",
+          "$\\pi /3$",
+          "$\\pi /4$",
+          "$1$",
+          "$\\pi /8$"
+        ],
+        "answer": 2,
+        "explanation": "$I =$ ∫ sin/(sin $+$ cos); by symmetry $(x \\frac{\\to \\pi}{2} -$ x) $I =$ ∫ cos/(sin $+$ cos). $2I = \\pi /2$, so $I = \\pi /4$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M8_Q19",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "A closed cylinder has volume $54\\pi cm^3$. Its minimum possible total surface area is",
+        "options": [
+          "$54\\pi \\text{cm}^2$",
+          "$36\\pi \\text{cm}^2$",
+          "$27\\pi \\text{cm}^2$",
+          "$72\\pi \\text{cm}^2$",
+          "$18\\pi \\text{cm}^2$"
+        ],
+        "answer": 0,
+        "explanation": "$h = \\frac{54}{r^2}$. $S = 2\\pi r^2 + \\frac{108\\pi}{r}$. $S' = 0 \\to r = 3$, $h = 6$. $S = 18\\pi + 36\\pi = 54\\pi$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M8_Q20",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "The curves $y =$ $x(4 -$ x) and $y = x$ enclose a region of area",
+        "options": [
+          "$9$",
+          "$\\frac{9}{2}$",
+          "$\\frac{27}{2}$",
+          "$\\frac{27}{4}$",
+          "$3$"
+        ],
+        "answer": 1,
+        "explanation": "Intersect at $x = 0$ and 3. $\\int _0^3(3x - x^2)\\, dx$ $= \\frac{27}{2} - 9 = \\frac{9}{2}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M8_Q21",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "For how many integer values of $k$ does $x^3 - 12x + k = 0$ have three distinct real roots?",
+        "options": [
+          "$30$",
+          "$32$",
+          "$33$",
+          "$15$",
+          "$31$"
+        ],
+        "answer": 4,
+        "explanation": "Local max at $x = -2$ is $16 + k$; local min at $x = 2$ is $k - 16$. Need $k - 16 < 0 < k + 16 \\to -16 < k < 16$: 31 integers."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M8_Q22",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "A fair six-sided die is rolled four times. The probability that the product of the four scores is divisible by 4 is",
+        "options": [
+          "$\\frac{11}{48}$",
+          "$\\frac{25}{36}$",
+          "$\\frac{37}{48}$",
+          "$\\frac{5}{6}$",
+          "$\\frac{7}{9}$"
+        ],
+        "answer": 2,
+        "explanation": "P(not divisible by 4): all odd $3^4 = 81$, or exactly one of {2, 6} with three odd: $4 \\cdot 2 \\cdot 27 = 216$. $\\frac{297}{1296} = \\frac{11}{48}$. Answer $1 - \\frac{11}{48} = \\frac{37}{48}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M8_Q23",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "A fair coin is tossed 5 times. Given that at least one head occurs, the probability of at least two heads is",
+        "options": [
+          "$\\frac{13}{16}$",
+          "$\\frac{31}{32}$",
+          "$\\frac{25}{31}$",
+          "$\\frac{26}{31}$",
+          "$\\frac{15}{31}$"
+        ],
+        "answer": 3,
+        "explanation": "$P( \\ge 2$ heads) $= 1 - \\frac{6}{32} = \\frac{26}{32}$. $P( \\ge$ $1) = \\frac{31}{32}$. Ratio $= \\frac{26}{31}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M8_Q24",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "A 10 m ladder rests against a vertical wall. Its foot slides away from the wall at 0.5 m $s^{-1}$. When the foot is 6 m from the wall, the top of the ladder is sliding down at",
+        "options": [
+          "$\\frac{3}{8} m s^{-1}$",
+          "$\\frac{4}{3} m s^{-1}$",
+          "$\\frac{3}{4} m s^{-1}$",
+          "$\\frac{1}{3} m s^{-1}$",
+          "$\\frac{8}{3} m s^{-1}$"
+        ],
+        "answer": 0,
+        "explanation": "$x^2 + y^2 = 100$, $y = 8$. $x \\cdot \\, \\frac{dx}{\\}, dt = -y \\cdot \\, \\frac{dy}{\\}, dt \\to$ 6(0.5) $= -8 \\cdot \\, \\frac{dy}{\\}, dt \\to \\, \\frac{dy}{\\}, dt = -\\frac{3}{8}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M8_Q25",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "Evaluate $\\int_{1}^{5} \\frac{x}{\\sqrt{x} - 1} \\, dx$.",
+        "options": [
+          "$\\frac{16}{3}$",
+          "$\\frac{28}{3}$",
+          "$8$",
+          "$\\frac{20}{3}$",
+          "$\\frac{32}{3}$"
+        ],
+        "answer": 1,
+        "explanation": "$u = x - 1$: $\\int _0^4\\frac{u + 1}{\\sqrt{u}}$ $du = [2u^{3/2}/3 + 2u^{1/2}]_0^4 = \\frac{16}{3} + 4 = \\frac{28}{3}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M8_Q26",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "A curve has $\\, \\frac{dy}{\\}, dx = 3x^2 - 6x$ and passes through (1, 0). Its local minimum value is",
+        "options": [
+          "$-4$",
+          "$0$",
+          "$-1$",
+          "$2$",
+          "$-2$"
+        ],
+        "answer": 4,
+        "explanation": "$y = x^3 - 3x^2 + C$, $C = 2$. Minimum at $x = 2$: $8 - 12 + 2 = -2$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M8_Q27",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "The curve $y = ax^2 + bx$ has a stationary point at (2, 8). The area enclosed between the curve and the x-axis is",
+        "options": [
+          "$\\frac{32}{3}$",
+          "$16$",
+          "$\\frac{64}{3}$",
+          "$\\frac{128}{3}$",
+          "$32$"
+        ],
+        "answer": 2,
+        "explanation": "$y' = 2ax + b = 0$ at $x = 2 \\to b = -4a$. $4a + 2b = 8 \\to$ $a = -2$, $b = 8$. $Area =$ $\\int _0^4(-2x^2 + 8x)\\, dx$ $= \\frac{64}{3}$."
+      }
+    ],
+    "Mathematics 2": [
+      {
+        "type_tag": "M2_ADVANCED_C_M8_Q28",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Evaluate $\\int_{0}^{1} x^2e^x \\, dx$.",
+        "options": [
+          "$e$",
+          "$e - 1$",
+          "$1$",
+          "$e - 2$",
+          "$2$"
+        ],
+        "answer": 3,
+        "explanation": "By parts twice: $[e^x(x^2 - 2x + 2)]_0^1 = e - 2$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M8_Q29",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Evaluate $\\int_{0}^{\\pi /2} e^x \\cos x \\, dx$.",
+        "options": [
+          "$\\frac{e^{\\pi /2} - 1}{2}$",
+          "$\\frac{e^{\\pi /2} + 1}{2}$",
+          "$e^{\\pi /2} - 1$",
+          "$e^{\\pi /2}/2$",
+          "$\\frac{1 - e^{\\pi /2}}{2}$"
+        ],
+        "answer": 0,
+        "explanation": "$\\int e^x \\cos x \\, dx$ $= e^x\\frac{\\sin x + \\cos x}{2}$. From 0 to $\\pi /2$: $\\frac{e^{\\pi /2} - 1}{2}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M8_Q30",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Find $\\, \\frac{dy}{\\}, dx$ at the point (1, 2) on the curve $x^2 + xy + y^2 = 7$.",
+        "options": [
+          "$\\frac{4}{5}$",
+          "$\\frac{2}{5}$",
+          "$-\\frac{4}{5}$",
+          "$-\\frac{5}{4}$",
+          "$-\\frac{2}{5}$"
+        ],
+        "answer": 2,
+        "explanation": "$2x + y + xy' + 2yy' = 0 \\to 4 + 5y' = 0 \\to y' = -\\frac{4}{5}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M8_Q31",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "The coefficient of $x^4$ in the Maclaurin expansion of $e^x \\cos x$ is",
+        "options": [
+          "$\\frac{1}{6}$",
+          "$-\\frac{1}{6}$",
+          "$\\frac{1}{24}$",
+          "$-\\frac{1}{24}$",
+          "$\\frac{1}{3}$"
+        ],
+        "answer": 1,
+        "explanation": "Coefficient $= \\frac{1}{24} - \\frac{1}{4} + \\frac{1}{24} = -\\frac{1}{6}$. (Check: $Re(1 + i)^\\frac{4}{24} = -\\frac{4}{24}.)$"
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M8_Q32",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Evaluate the limit as $x \\to 0$ of (sin $x - x \\cos x)/x^3$.",
+        "options": [
+          "$\\frac{1}{6}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{1}{12}$",
+          "$1$",
+          "$\\frac{1}{3}$"
+        ],
+        "answer": 4,
+        "explanation": "$\\sin x - x \\cos x = x^3(-\\frac{1}{6} + \\frac{1}{2}) +$ … $= \\frac{x^3}{3}$. Limit $\\frac{1}{3}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M8_Q33",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Evaluate $\\int_{0}^{1} x/((x + 1)(x + 2)) \\, dx$.",
+        "options": [
+          "$\\ln(\\frac{9}{8})$",
+          "$\\ln(\\frac{3}{2})$",
+          "$\\ln$ 2",
+          "$\\ln(\\frac{9}{4})$",
+          "$\\ln(\\frac{8}{9})$"
+        ],
+        "answer": 0,
+        "explanation": "Partial fractions: $-1/(x +$ $1) +$ 2/(x $+$ 2). Integral $= 2 \\ln$ $3 - 3 \\ln$ $2 = \\ln(\\frac{9}{8})$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M8_Q34",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "The region between $y = x$ and $y = x^2$ is rotated through $2\\pi$ about the x-axis. The volume generated is",
+        "options": [
+          "$\\pi /6$",
+          "$\\pi /30$",
+          "$\\frac{2\\pi}{3}$",
+          "$\\frac{2\\pi}{15}$",
+          "$\\pi /15$"
+        ],
+        "answer": 3,
+        "explanation": "$V =$ π$\\int _0^1(x^2 - x^4)\\, dx$ $= \\pi (\\frac{1}{3} - \\frac{1}{5}) = \\frac{2\\pi}{15}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M8_Q35",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Solve $\\, \\frac{dy}{\\}, dx + 2y = e^{-2x}$ with $y = 3$ when $x = 0$. The value of $y$ when $x = 1$ is",
+        "options": [
+          "$4e^{-1}$",
+          "$4e^{-2}$",
+          "$3e^{-2}$",
+          "$4e^2$",
+          "$3e^{-1}$"
+        ],
+        "answer": 1,
+        "explanation": "Integrating factor $e^{2x}$: $(ye^{2x})' = 1 \\to y = (x + 3)e^{-2x}$. $y(1) = 4e^{-2}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M8_Q36",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "A curve has $x = t^2$, $y = t^3 - 3t$. Find $\\frac{d^2y}{\\}, dx^2$ at $t = 2$.",
+        "options": [
+          "$\\frac{3}{16}$",
+          "$\\frac{3}{8}$",
+          "$\\frac{15}{32}$",
+          "$\\frac{5}{16}$",
+          "$\\frac{15}{16}$"
+        ],
+        "answer": 2,
+        "explanation": "$\\, \\frac{dy}{\\}, dx = \\frac{3t^2 - 3}{2t} = (\\frac{3}{2})(t - \\frac{1}{t})$. $\\frac{d^2y}{\\}, dx^2 = (\\frac{3}{2})\\frac{1 + \\frac{1}{t^2}}{2t} = \\frac{15}{32}$ at $t = 2$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M8_Q37",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "Line $L_1$: $r = (1$, 0, $0) +$ s(1, 1, 0). Line $L_2$: $r = (0$, 0, $2) +$ t(0, 1, 1). The shortest distance between $L_1$ and $L_2$ is",
+        "options": [
+          "$\\frac{1}{3}$",
+          "$1$",
+          "$\\sqrt{3}$",
+          "$\\frac{1}{\\sqrt{2}}$",
+          "$\\sqrt{3}/3$"
+        ],
+        "answer": 4,
+        "explanation": "$d_1 \\times d_2 = (1$, $-1$, 1). Connecting vector $(-1$, 0, 2): $dot = 1$. Distance $= \\frac{1}{\\sqrt{3}}$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M8_Q38",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The sine of the angle between the line with direction (1, 2, 2) and the plane $2x + 3y + 6z = 5$ is",
+        "options": [
+          "$\\frac{20}{21}$",
+          "$\\frac{6}{7}$",
+          "$\\frac{1}{21}$",
+          "$\\frac{17}{21}$",
+          "$\\frac{20}{7}$"
+        ],
+        "answer": 0,
+        "explanation": "$\\sin \\theta = |d \\cdot n|/(|d||n|) =$ 20/(3 $\\times$ $7) = \\frac{20}{21}$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M8_Q39",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The reflection of the point (1, 2, 3) in the plane $x + y + z = 3$ is",
+        "options": [
+          "(0, 1, 2)",
+          "(2, 3, 4)",
+          "(1, 2, 3)",
+          "$(-1$, 0, 1)",
+          "$(-2$, $-1$, 0)"
+        ],
+        "answer": 3,
+        "explanation": "Foot of perpendicular: $t = -1 \\to (0$, 1, 2). Image $=$ 2(0, 1, $2) - (1$, 2, $3) = (-1$, 0, 1)."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M8_Q40",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The triangle with vertices A(1, 0, 2), B(2, 1, 0), C(0, 3, 1) has area",
+        "options": [
+          "$5\\sqrt{2}$",
+          "$5\\sqrt{2}/2$",
+          "$\\frac{5}{2}$",
+          "$5\\sqrt{3}/2$",
+          "$\\frac{25}{2}$"
+        ],
+        "answer": 1,
+        "explanation": "$AB \\times AC = (5$, 3, 4), magnitude $\\sqrt{50}$. $Area = 5\\sqrt{2}/2$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M8_Q41",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The plane through (1, 0, 0), (0, 2, 0) and (0, 0, 3) is at what distance from the origin?",
+        "options": [
+          "$6$",
+          "$\\frac{7}{6}$",
+          "$\\frac{6}{7}$",
+          "$\\frac{1}{7}$",
+          "$7$"
+        ],
+        "answer": 2,
+        "explanation": "$x + \\frac{y}{2} + \\frac{z}{3} = 1 \\to 6x + 3y + 2z = 6$. Distance $= \\frac{6}{7}$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M8_Q42",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "|a| = 3, |b| = 4 and the angle between a and b is 60°. Then |2a − b| equals",
+        "options": [
+          "$2\\sqrt{13}$",
+          "$4\\sqrt{3}$",
+          "$6$",
+          "$2\\sqrt{10}$",
+          "$2\\sqrt{7}$"
+        ],
+        "answer": 4,
+        "explanation": "$a \\cdot b = 6$. $|2a - b|^2 = 36 + 16 - 24 = 28 \\to 2\\sqrt{7}$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M8_Q43",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The lines $r = (1$, 2, $3) +$ t(1, $k$, 2) and $r = (0$, 1, $2) +$ s(2, 1, 1) intersect. Find $k$.",
+        "options": [
+          "$2$",
+          "$1$",
+          "$3$",
+          "$4$",
+          "$-2$"
+        ],
+        "answer": 0,
+        "explanation": "From $x$ and $z$: $t = -\\frac{1}{3}$, $s = \\frac{1}{3}$. $y$: $2 - \\frac{k}{3} = \\frac{4}{3} \\to k = 2$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M8_Q44",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The sphere $x^2 + y^2 + z^2 - 4x + 6y - 2z - 11 = 0$ is touched by the plane $x + 2y + 2z = k$ for two values of $k$. Their sum is",
+        "options": [
+          "$-17$",
+          "$13$",
+          "$30$",
+          "$-4$",
+          "$4$"
+        ],
+        "answer": 3,
+        "explanation": "Centre (2, $-3$, 1), $r = 5$. $|-2 - k|/3 = 5 \\to k = 13$ or $-17$. $Sum = -4$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M8_Q45",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The plane containing the origin and the line $r = (1$, 1, $1) +$ t(1, 2, 3) has equation",
+        "options": [
+          "$x + 2y + z = 0$",
+          "$x - 2y + z = 0$",
+          "$x + y + z = 3$",
+          "$2x - y + z = 1$",
+          "$x - 2y - z = 0$"
+        ],
+        "answer": 1,
+        "explanation": "Normal $= (1$, 1, $1) \\times (1$, 2, $3) = (1$, $-2$, 1). Plane $x - 2y + z = 0$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M8_Q46",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "If $|z - 3 - 4i| = 5$, the greatest value of $|z + 1|$ is",
+        "options": [
+          "$5$",
+          "$9$",
+          "$5 + 4\\sqrt{2}$",
+          "$10$",
+          "$4\\sqrt{2}$"
+        ],
+        "answer": 2,
+        "explanation": "Centre (3, 4) radius 5. Distance to $(-1$, $0) = 4\\sqrt{2}$. $Max = 5 + 4\\sqrt{2}$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M8_Q47",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "The four roots of $z^4 = -16$ are plotted in the Argand diagram. The area of the quadrilateral they form is",
+        "options": [
+          "$8$",
+          "$4$",
+          "$16$",
+          "$4\\sqrt{2}$",
+          "$8\\sqrt{2}$"
+        ],
+        "answer": 0,
+        "explanation": "Roots $2e^{i(\\pi /4 + \\frac{k\\pi}{2}})$ form a square of diagonal 4: $area = \\frac{4^2}{2} = 8$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M8_Q48",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "The real part of $(\\sqrt{3} + i)^{10}$ is",
+        "options": [
+          "$1024$",
+          "$-512$",
+          "$256$",
+          "$1024\\sqrt{3}$",
+          "$512$"
+        ],
+        "answer": 4,
+        "explanation": "$(\\sqrt{3} +$ $i) = 2e^{i\\pi /6}$. Power 10: 1024 $\\cos(\\frac{5\\pi}{3}) = 512$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M8_Q49",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "Let $B =$ $\\begin{pmatrix} 3 & -2 \\\\ 1 & 0 \\end{pmatrix}$. The top-left entry of $B^5$ is",
+        "options": [
+          "$31$",
+          "$93$",
+          "$95$",
+          "$63$",
+          "$64$"
+        ],
+        "answer": 3,
+        "explanation": "Characteristic equation $\\lambda ^2 - 3\\lambda + 2 = 0$. $B^5 = 31B - 30I$, top-left $= 93 - 30 = 63$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M8_Q50",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "The determinant of $\\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 4 \\\\ 1 & 4 & 16 \\end{pmatrix}$ is",
+        "options": [
+          "$8$",
+          "$6$",
+          "$12$",
+          "$3$",
+          "$24$"
+        ],
+        "answer": 1,
+        "explanation": "Vandermonde: $(2 -$ $1)(4 -$ $1)(4 -$ $2) = 6$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M8_Q51",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "The system $x + 2y + z = 4$, $2x + y + 3z = 5$, $3x + 3y + kz = m$ has infinitely many solutions when",
+        "options": [
+          "$k = 3, m = 9$",
+          "$k = 4, m = 8$",
+          "$k = 4, m = 9$",
+          "$k = 3, m = 8$",
+          "$k = 5, m = 9$"
+        ],
+        "answer": 2,
+        "explanation": "Row $1 + Row$ $2 = 3x + 3y + 4z = 9$. So $k = 4$, $m = 9$ gives dependent equations."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M8_Q52",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "The matrix $A =$ $\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 3 & 1 \\\\ 0 & 1 & 3 \\end{pmatrix}$ has eigenvalues $\\lambda _1$, $\\lambda _2$, $\\lambda _3$. Find $\\lambda _1^2 + \\lambda _2^2 + \\lambda _3^2$.",
+        "options": [
+          "$24$",
+          "$20$",
+          "$22$",
+          "$16$",
+          "$36$"
+        ],
+        "answer": 0,
+        "explanation": "Eigenvalues 2, 2, 4. Squares: $4 + 4 + 16 = 24$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M8_Q53",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "A rotation of $90^\\circ$ anticlockwise about the origin is followed by the stretch $\\begin{pmatrix} 2 & 0 \\\\ 0 & 3 \\end{pmatrix}$. The image of (1, 1) is",
+        "options": [
+          "(2, 3)",
+          "(3, $-2)$",
+          "$(-2$, $-3)$",
+          "$(-3$, 2)",
+          "$(-2$, 3)"
+        ],
+        "answer": 4,
+        "explanation": "Combined matrix $=$ $\\begin{pmatrix} 2 & 0 \\\\ 0 & 3 \\end{pmatrix}$$\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$ $=$ $\\begin{pmatrix} 0 & -2 \\\\ 3 & 0 \\end{pmatrix}$. (1, $1) \\to (-2$, 3)."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M8_Q54",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "If $z + \\frac{1}{z} = 1$, then $z^{100} + \\frac{1}{z}^{100}$ equals",
+        "options": [
+          "$1$",
+          "$-2$",
+          "$2$",
+          "$-1$",
+          "$0$"
+        ],
+        "answer": 3,
+        "explanation": "$z = e^{ \\pm \\frac{i\\pi}{3}}$. $z^{100}$: angle $\\frac{100\\pi}{3}$ ≡ $\\frac{4\\pi}{3}$. $2\\cos(\\frac{4\\pi}{3}) = -1$."
+      }
+    ],
+    "Physics": [
+      {
+        "type_tag": "PHY_MECHANICS_M8_Q55",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A ball is thrown at 20 m $s^{-1}$ at $30^\\circ$ above the horizontal from the top of a 40 m cliff. Ignoring air resistance, the horizontal distance from the foot of the cliff at which it lands is about",
+        "options": [
+          "56 m",
+          "69 m",
+          "80 m",
+          "40 m",
+          "35 m"
+        ],
+        "answer": 1,
+        "explanation": "$-40 = 10t - 5t^2 \\to t = 4$ s. Range $= 20\\cos30^\\circ \\times 4 = 69$ m."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M8_Q56",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A block is projected up a rough $30^\\circ$ incline at 6.0 m $s^{-1}$. The coefficient of friction is $\\mu = 0.2\\sqrt{3}$. Taking $g = 10$ m $s^{-2}$, the distance it travels up the slope before stopping is",
+        "options": [
+          "1.5 m",
+          "1.8 m",
+          "3.6 m",
+          "2.25 m",
+          "4.5 m"
+        ],
+        "answer": 3,
+        "explanation": "$a = g(\\sin30^\\circ + \\mu \\cos30^\\circ) =$ 10(0.5 $+$ 0.3) $= 8$ m $s^{-2}$. $d = \\frac{36}{16} = 2.25$ m."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M8_Q57",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A mass on a string of length 0.80 m moves in a vertical circle. The minimum speed it must have at the bottom to just complete the circle with the string taut is",
+        "options": [
+          "$6.3 m s^{-1}$",
+          "$4.0 m s^{-1}$",
+          "$8.9 m s^{-1}$",
+          "$5.0 m s^{-1}$",
+          "$2.8 m s^{-1}$"
+        ],
+        "answer": 0,
+        "explanation": "$v^2 = 5gL = 40 \\to v = 6.3$ m $s^{-1}$."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M8_Q58",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A 2.0 kg mass moving at 6.0 m $s^{-1}$ collides head-on and elastically with a stationary 4.0 kg mass. The kinetic energy gained by the 4.0 kg mass is",
+        "options": [
+          "36 J",
+          "24 J",
+          "32 J",
+          "16 J",
+          "18 J"
+        ],
+        "answer": 2,
+        "explanation": "$v_2 = 2m_\\frac{1u}{m_1 + m_2} = 4$ m $s^{-1}$. $KE =$ ½ $\\times 4 \\times 16 = 32$ J."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M8_Q59",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "Two light springs of force constants 100 N $m^{-1}$ and 300 N $m^{-1}$ are joined end to end (in series). A 3.0 kg mass attached to the combination oscillates with period",
+        "options": [
+          "0.63 s",
+          "3.1 s",
+          "2.5 s",
+          "0.31 s",
+          "1.3 s"
+        ],
+        "answer": 4,
+        "explanation": "$k = 100 \\times \\frac{300}{400} = 75$ N $m^{-1}$. $T = 2\\pi \\sqrt{3/75} = 1.26$ s."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M8_Q60",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A rocket of mass 800 kg expels exhaust gas at 2000 m $s^{-1}$ relative to the rocket at a rate of 5.0 kg $s^{-1}$. Taking $g = 10$ m $s^{-2}$ and ignoring the mass lost, its initial upward acceleration is",
+        "options": [
+          "$2.0 m s^{-2}$",
+          "$2.5 m s^{-2}$",
+          "$3.0 m s^{-2}$",
+          "$1.25 m s^{-2}$",
+          "$5.0 m s^{-2}$"
+        ],
+        "answer": 1,
+        "explanation": "Thrust $= 5 \\times 2000 = 10$ 000 N. $Net = 10$ $000 - 8000 = 2000$ $N \\to$ $a = 2.5$ m $s^{-2}$."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M8_Q61",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A uniform plank of length 6.0 m and mass 30 kg rests on two supports, each 1.0 m from an end. A 60 kg person stands 0.50 m from the right-hand end. The force on the right-hand support is",
+        "options": [
+          "825 N",
+          "900 N",
+          "750 N",
+          "600 N",
+          "75 N"
+        ],
+        "answer": 0,
+        "explanation": "Moments about left support $(x =$ 1): plank $300 \\times 2 = 600$; person $600 \\times 4.5 = 2700$; $R \\times 4 = 3300 \\to R = 825$ N."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M8_Q62",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A 0.20 kg ball dropped from 5.0 m rebounds to 3.2 m. Taking $g = 10$ m $s^{-2}$ and ignoring air resistance, the impulse on the ball from the floor is",
+        "options": [
+          "1.8 N s",
+          "0.72 N s",
+          "2.0 N s",
+          "3.6 N s",
+          "7.2 N s"
+        ],
+        "answer": 3,
+        "explanation": "$v$ before $= 10$ m $s^{-1}$ down, after $= 8$ m $s^{-1}$ up. $\\Delta p = 0.2 \\times 18 = 3.6$ N s."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M8_Q63",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A 1000 kg satellite is moved from a circular orbit of radius $R$ (just above the surface) to one of radius 2R. Take $g = 10$ m $s^{-2}$ at the surface and $R =$ $6.4 \\times 10^6$ m. The increase in its total energy is",
+        "options": [
+          "$3.2 \\times 10^{10} J$",
+          "$6.4 \\times 10^9 J$",
+          "$1.6 \\times 10^{10} J$",
+          "$4.8 \\times 10^{10} J$",
+          "$8.0 \\times 10^9 J$"
+        ],
+        "answer": 2,
+        "explanation": "$E = -\\frac{GMm}{2r}$, so $\\Delta E = \\frac{GMm}{4R} = \\frac{mgR}{4} =$ $1.6 \\times 10^{10}$ J."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M8_Q64",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A cell of e.m.f. 12 V and internal resistance 1.0 Ω is connected to a 5.0 Ω and a 20 Ω resistor in parallel. The power dissipated in the 20 Ω resistor is",
+        "options": [
+          "18 W",
+          "9.6 W",
+          "2.4 W",
+          "7.2 W",
+          "4.6 W"
+        ],
+        "answer": 4,
+        "explanation": "$5 \\parallel 20 = 4$ Ω, total 5 Ω, $I = 2.4$ A, terminal $pd = 9.6$ V. $P = 9.6^\\frac{2}{20} = 4.6$ W."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M8_Q65",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A 200 μF capacitor discharges through a 50 kΩ resistor. The time taken for the stored energy to fall to one quarter of its initial value is",
+        "options": [
+          "3.5 s",
+          "6.9 s",
+          "10 s",
+          "13.9 s",
+          "2.0 s"
+        ],
+        "answer": 1,
+        "explanation": "Energy $\\propto V^2$, so V halves: $t = RC$ $\\ln2 = 10 \\times 0.693 = 6.9$ s."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M8_Q66",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "An electron moves at $2.0 \\times 10^6$ m $s^{-1}$ perpendicular to a uniform magnetic field of 0.50 mT. $(m =$ $9.11 \\times 10^{-31}$ kg, $e =$ $1.60 \\times 10^{-19}$ C.) The radius of its circular path is",
+        "options": [
+          "2.3 cm",
+          "4.6 cm",
+          "1.1 cm",
+          "23 cm",
+          "0.23 cm"
+        ],
+        "answer": 0,
+        "explanation": "$r = \\frac{mv}{eB} = 9.11e-31 \\times \\frac{2e6}{1.6e-19 \\times 5e-4} = 2.3$ cm."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M8_Q67",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "100 kW is transmitted through a cable of total resistance 5.0 Ω at 2.0 kV. The percentage of power lost in the cable is",
+        "options": [
+          "0.5%",
+          "6.25%",
+          "25%",
+          "12.5%",
+          "50%"
+        ],
+        "answer": 3,
+        "explanation": "$I = 100 \\frac{000}{2000} = 50$ A. $Loss = 50^2 \\times 5 = 12.5$ $kW = 12.5%$."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M8_Q68",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "In a double-slit experiment in air, light of wavelength 600 nm and slits 0.30 mm apart give fringes on a screen 2.0 m away. The whole apparatus is then immersed in a liquid of refractive index 1.5. The new fringe spacing is",
+        "options": [
+          "4.0 mm",
+          "6.0 mm",
+          "2.7 mm",
+          "1.8 mm",
+          "3.0 mm"
+        ],
+        "answer": 2,
+        "explanation": "Fringe spacing in $air = \\lambda \\frac{D}{d} = 4.0$ mm. In liquid $\\lambda$ is divided by 1.5 $\\to 2.7$ mm."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M8_Q69",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A pipe closed at one end has length 0.85 m. The speed of sound is 340 m $s^{-1}$. The frequency of its second overtone is",
+        "options": [
+          "300 Hz",
+          "500 Hz",
+          "400 Hz",
+          "700 Hz",
+          "200 Hz"
+        ],
+        "answer": 1,
+        "explanation": "$f_1 = \\frac{v}{4L} = 100$ Hz. Odd harmonics only: 100, 300, 500. Second overtone $= 500$ Hz."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M8_Q70",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "Light passes from glass $(n =$ 1.50) into water $(n =$ 1.33). The critical angle is closest to",
+        "options": [
+          "$41^\\circ$",
+          "$48^\\circ$",
+          "$53^\\circ$",
+          "$75^\\circ$",
+          "$62^\\circ$"
+        ],
+        "answer": 4,
+        "explanation": "$\\sin$ $C = \\frac{1.33}{1.50} = 0.887 \\to C \\approx 62^\\circ$."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M8_Q71",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A source emitting 500 Hz moves towards a stationary observer at 20 m $s^{-1}$. The speed of sound is 340 m $s^{-1}$. The frequency heard is",
+        "options": [
+          "531 Hz",
+          "500 Hz",
+          "472 Hz",
+          "560 Hz",
+          "1000 Hz"
+        ],
+        "answer": 0,
+        "explanation": "$f' = 500 \\times \\frac{340}{320} = 531$ Hz."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M8_Q72",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A rod of length 0.50 m slides at 4.0 m $s^{-1}$ perpendicular to a field of 0.20 T along rails joined to a total resistance of 0.80 Ω. The force needed to keep it moving at constant speed is",
+        "options": [
+          "0.40 N",
+          "0.10 N",
+          "0.05 N",
+          "0.20 N",
+          "0.025 N"
+        ],
+        "answer": 2,
+        "explanation": "ε $= BLv = 0.4$ V, $I = 0.5$ A, $F = BIL = 0.2 \\times 0.5 \\times 0.5 = 0.05$ N."
+      },
+      {
+        "type_tag": "PHY_THERMAL_PH_M8_Q73",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "1.0 mol of an ideal gas at 300 K is compressed isothermally to half its volume. $(R = 8.3$ J $mol^{-1} K^{-1}.)$ The work done on the gas is about",
+        "options": [
+          "0.58 kJ",
+          "1.2 kJ",
+          "3.5 kJ",
+          "1.7 kJ",
+          "2.5 kJ"
+        ],
+        "answer": 3,
+        "explanation": "$W = nRT$ $\\ln2 = 8.3 \\times 300 \\times 0.693 \\approx 1.7$ kJ."
+      },
+      {
+        "type_tag": "PHY_THERMAL_PH_M8_Q74",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "The ratio (r.m.s. speed of helium, $M =$ 4) : (r.m.s. speed of oxygen, $M =$ 32) at the same temperature is",
+        "options": [
+          "$8$",
+          "$2\\sqrt{2}$",
+          "$\\frac{1}{2\\sqrt{2}}$",
+          "$4$",
+          "$\\sqrt{2}$"
+        ],
+        "answer": 1,
+        "explanation": "$c \\propto \\frac{1}{\\sqrt{M}}$, so ratio $= \\sqrt{32/4} = \\sqrt{8} = 2\\sqrt{2}$."
+      },
+      {
+        "type_tag": "PHY_THERMAL_PH_M8_Q75",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "A 0.50 kg metal block (specific heat capacity 400 J $kg^{-1} K^{-1})$ at 200 $^\\circC$ is dropped into 1.0 kg of water at 20 $^\\circC$. (c for water $= 4200$ J $kg^{-1} K^{-1}.)$ The final temperature is about",
+        "options": [
+          "$22 ^\\circC$",
+          "$25 ^\\circC$",
+          "$30 ^\\circC$",
+          "$36 ^\\circC$",
+          "$28 ^\\circC$"
+        ],
+        "answer": 4,
+        "explanation": "200(200 $-$ $T) =$ 4200(T $-$ $20) \\to T = 124 \\frac{000}{4400} = 28 ^\\circC$."
+      },
+      {
+        "type_tag": "PHY_THERMAL_PH_M8_Q76",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "A radioactive sample has $N_0$ nuclei and a half-life of 10 s. The fraction of $N_0$ that decays between $t = 10$ s and $t = 30$ s is",
+        "options": [
+          "$\\frac{3}{8}$",
+          "$\\frac{1}{4}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{5}{8}$",
+          "$\\frac{1}{8}$"
+        ],
+        "answer": 0,
+        "explanation": "At 10 s: $N_\\frac{0}{2}$. At 30 s: $N_\\frac{0}{8}$. Decayed $= \\frac{1}{2} - \\frac{1}{8} = \\frac{3}{8}$."
+      },
+      {
+        "type_tag": "PHY_THERMAL_PH_M8_Q77",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "The Moon has surface gravity 1.6 m $s^{-2}$ and radius $1.7 \\times 10^6$ m. Its escape speed is about",
+        "options": [
+          "$1.6 \\text{km} s^{-1}$",
+          "$4.6 \\text{km} s^{-1}$",
+          "$2.3 \\text{km} s^{-1}$",
+          "$3.3 \\text{km} s^{-1}$",
+          "$5.4 \\text{km} s^{-1}$"
+        ],
+        "answer": 2,
+        "explanation": "$v = \\sqrt{2gR} = √(2 \\times 1.6 \\times$ 1.7e6) $= 2.3$ km $s^{-1}$."
+      },
+      {
+        "type_tag": "PHY_THERMAL_PH_M8_Q78",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "Planet $X$ orbits a star at $\\frac{9}{4}$ times the orbital radius of planet $Y$. The ratio (period of X) : (period of Y) is",
+        "options": [
+          "9 : 4",
+          "3 : 2",
+          "81 : 16",
+          "27 : 8",
+          "8 : 27"
+        ],
+        "answer": 3,
+        "explanation": "$T^2 \\propto r^3 \\to T \\propto r^{3/2}$. Ratio $= (\\frac{9}{4})^{3/2} = \\frac{27}{8}$."
+      },
+      {
+        "type_tag": "PHY_THERMAL_PH_M8_Q79",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "Charges +4.0 μC and +1.0 μC are 0.60 m apart. The point on the line joining them where the net electric field is zero is how far from the 4.0 μC charge?",
+        "options": [
+          "0.2 m",
+          "0.4 m",
+          "0.3 m",
+          "0.5 m",
+          "0.35 m"
+        ],
+        "answer": 1,
+        "explanation": "$k \\cdot \\frac{4}{x^2} = k \\cdot \\frac{1}{0.6 - x}^2 \\to$ (0.6 $- x)/x = \\frac{1}{2} \\to x = 0.4$ m."
+      },
+      {
+        "type_tag": "PHY_THERMAL_PH_M8_Q80",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "A 5.0 μF capacitor is charged to 100 V and isolated. The plate separation is then doubled. The increase in stored energy is",
+        "options": [
+          "50 mJ",
+          "12.5 mJ",
+          "100 mJ",
+          "75 mJ",
+          "25 mJ"
+        ],
+        "answer": 4,
+        "explanation": "$U_1 = ½CV^2 = 0.025$ J. $Q$ fixed, C halves: $U_2 = \\frac{Q^2}{2C}' = 0.050$ J. Increase 25 mJ."
+      },
+      {
+        "type_tag": "PHY_THERMAL_PH_M8_Q81",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "The nuclear mass of $^4_2He$ is 4.0015 u. (Proton mass 1.0073 u, neutron mass 1.0087 u, 1 $u = 931.5$ MeV.) The binding energy per nucleon is about",
+        "options": [
+          "7.1 MeV",
+          "6.8 MeV",
+          "28 MeV",
+          "3.6 MeV",
+          "8.0 MeV"
+        ],
+        "answer": 0,
+        "explanation": "Mass of constituents $=$ 2(1.0073 $+$ 1.0087) $= 4.0320$ u. Defect $= 0.0305$ $u = 28.4$ MeV. Per nucleon $= 7.1$ MeV."
+      }
+    ],
+    "Chemistry": [
+      {
+        "type_tag": "CHEM_ATOMIC_STR_M8_Q82",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "5.00 g of hydrated copper(II) sulfate, $CuSO_4 \\cdot xH_2O$, is heated until it forms 3.20 g of anhydrous $CuSO_4 (M_r =$ 160). $(M_r$ of $H_2O =$ 18.) The value of $x$ is",
+        "options": [
+          "$3$",
+          "$4$",
+          "$5$",
+          "$6$",
+          "$7$"
+        ],
+        "answer": 2,
+        "explanation": "$CuSO_4 = \\frac{3.20}{160} = 0.020$ mol. Water $= \\frac{1.80}{18} = 0.10$ mol. Ratio 1 : 5, $x = 5$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STR_M8_Q83",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "25.0 $cm^3$ of aqueous NaOH is neutralised by 20.0 $cm^3$ of 0.150 mol $dm^{-3} H_2SO_4$. The concentration of the NaOH is",
+        "options": [
+          "$0.240 \\text{mol} \\text{dm}^{-3}$",
+          "$0.120 \\text{mol} \\text{dm}^{-3}$",
+          "$0.480 \\text{mol} \\text{dm}^{-3}$",
+          "$0.0900 \\text{mol} \\text{dm}^{-3}$",
+          "$0.360 \\text{mol} \\text{dm}^{-3}$"
+        ],
+        "answer": 0,
+        "explanation": "$n(H_2SO_4) =$ $3.0 \\times 10^{-3}$, so n(NaOH) $=$ $6.0 \\times 10^{-3}$ in 0.0250 $dm^3 = 0.240$ mol $dm^{-3}$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STR_M8_Q84",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "Complete combustion of 0.280 g of a hydrocarbon gives 0.880 g of $CO_2$ and 0.360 g of $H_2O$. Its relative molecular mass is 56. The molecular formula is",
+        "options": [
+          "$C_2H_4$",
+          "$C_3H_6$",
+          "$C_5H_{10}$",
+          "$CH_2$",
+          "$C_4H_8$"
+        ],
+        "answer": 4,
+        "explanation": "$C = \\frac{0.880}{44} = 0.020$ mol, $H = 2 \\times \\frac{0.360}{18} = 0.040$ mol. Empirical $CH_2 (M_r$ 14), $\\frac{56}{14} = 4 \\to C_4H_8$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STR_M8_Q85",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "Which pair of species both have a square planar shape?",
+        "options": [
+          "$XeF_4 and SF_4$",
+          "$XeF_4 and ICl_4^-$",
+          "$SF_4 and ICl_4^-$",
+          "$XeF_2 and XeF_4$",
+          "$BrF_3 and XeF_4$"
+        ],
+        "answer": 1,
+        "explanation": "$XeF_4$ and $ICl_4^-$ are both $AX_4E_2$ (square planar). $SF_4$ is see-saw, $XeF_2$ is linear, $BrF_3$ is T-shaped."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STR_M8_Q86",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "Use the data to find the lattice enthalpy of formation of NaCl (kJ $mol^{-1})$: $\\Delta H_f(NaCl) = -411$; atomisation of $Na =$ +107; first ionisation energy of $Na =$ +496; atomisation of $½Cl_2 =$ +122; electron affinity of $Cl = -349$.",
+        "options": [
+          "$-411$",
+          "$+787$",
+          "$-398$",
+          "$-787$",
+          "$-1198$"
+        ],
+        "answer": 3,
+        "explanation": "$-411 = 107 + 496 + 122 - 349 + L \\to L = -411 - 376 = -787$ kJ $mol^{-1}$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STR_M8_Q87",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "Which element has the highest second ionisation energy?",
+        "options": [
+          "Be",
+          "Na",
+          "Li",
+          "Mg",
+          "$B$"
+        ],
+        "answer": 2,
+        "explanation": "Removing a second electron from $Li^+$ means removing an inner-shell (1s) electron: 7298 kJ $mol^{-1}$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STR_M8_Q88",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "25.0 $cm^3$ of 0.0200 mol $dm^{-3} KIO_3$ is added to excess acidified KI $(IO_3^- + 5I^- + 6H^+ \\to 3I_2 + 3H_2O)$. The iodine liberated is titrated with 0.100 mol $dm^{-3}$ sodium thiosulfate $(I_2 + 2S_2O_3^{2-} \\to 2I^- + S_4O_6^{2-})$. The volume of thiosulfate needed is",
+        "options": [
+          "$15.0 \\text{cm}^3$",
+          "$30.0 \\text{cm}^3$",
+          "$45.0 \\text{cm}^3$",
+          "$60.0 \\text{cm}^3$",
+          "$10.0 \\text{cm}^3$"
+        ],
+        "answer": 1,
+        "explanation": "$n(IO_3^-) =$ $5.0 \\times 10^{-4}$ $\\to I_2 =$ $1.5 \\times 10^{-3}$ $\\to S_2O_3^{2-} =$ $3.0 \\times 10^{-3}$ $mol \\to 30.0 cm^3$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STR_M8_Q89",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "0.200 g of a gas occupies 100 $cm^3$ at 300 K and 100 kPa. $(R = 8.31$ J $mol^{-1} K^{-1}.)$ Its relative molecular mass is approximately",
+        "options": [
+          "$50$",
+          "$25$",
+          "$100$",
+          "$12$",
+          "$200$"
+        ],
+        "answer": 0,
+        "explanation": "$M_r = \\frac{mRT}{pV} = 0.200 \\times 8.31 \\times \\frac{300}{10^5 \\times 10^{-4}} = 49.9 \\approx 50$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STR_M8_Q90",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "Which shows the correct order of increasing boiling point?",
+        "options": [
+          "$NH_3 < PH_3 < AsH_3$",
+          "$AsH_3 < PH_3 < NH_3$",
+          "$PH_3 < NH_3 < AsH_3$",
+          "$NH_3 < AsH_3 < PH_3$",
+          "$PH_3 < AsH_3 < NH_3$"
+        ],
+        "answer": 4,
+        "explanation": "$NH_3$ has hydrogen bonding (highest). $AsH_3 > PH_3$ because of stronger van der Waals forces from more electrons."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M8_Q91",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "Initial-rate data for $A + B \\to products$:\n\n| [A] / mol dm⁻³ | [B] / mol dm⁻³ | Rate / mol dm⁻³ s⁻¹ |\n|---|---|---|\n| 0.10 | 0.10 | 2.0 × 10⁻³ |\n| 0.20 | 0.10 | 8.0 × 10⁻³ |\n| 0.20 | 0.20 | 8.0 × 10⁻³ |\n\nThe rate equation and rate constant are",
+        "options": [
+          "$rate = k[A][B], k = 0.20 \\text{dm}^3 \\text{mol}^{-1} s^{-1}$",
+          "$rate = k[A]^2[B], k = 2.0 \\text{dm}^6 \\text{mol}^{-2} s^{-1}$",
+          "$rate = k[A]^2, k = 2.0 \\text{dm}^3 \\text{mol}^{-1} s^{-1}$",
+          "$rate = k[A]^2, k = 0.20 \\text{dm}^3 \\text{mol}^{-1} s^{-1}$",
+          "$rate = k[A], k = 0.020 s^{-1}$"
+        ],
+        "answer": 3,
+        "explanation": "Doubling [A] quadruples $rate \\to order$ 2 in A. Doubling [B] no change $\\to zero$ order. $k =$ $2.0 \\times 10^{-3}$/0.01 $= 0.20 dm^3 mol^{-1} s^{-1}$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M8_Q92",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "1.0 mol $N_2$ and 3.0 mol $H_2$ are sealed in a 1.0 $dm^3$ vessel. At equilibrium $N_2 + 3H_2 \\rightleftharpoons 2NH_3$, 0.40 mol $NH_3$ is present. $K_c$ is",
+        "options": [
+          "$1.45 \\times 10^{-1} \\text{mol}^{-2} \\text{dm}^6$",
+          "$6.9 \\times 10^1 \\text{mol}^{-2} \\text{dm}^6$",
+          "$1.45 \\times 10^{-2} \\text{mol}^{-2} \\text{dm}^6$",
+          "$3.6 \\times 10^{-3} \\text{mol}^{-2} \\text{dm}^6$",
+          "$6.9 \\times 10^{-2} \\text{mol}^{-2} \\text{dm}^6$"
+        ],
+        "answer": 2,
+        "explanation": "At equilibrium $N_2$ 0.80, $H_2$ 2.40, $NH_3$ 0.40. $K_c =$ 0.16/(0.80 $\\times 2.40^3) =$ $1.45 \\times 10^{-2}$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M8_Q93",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "The pH of a solution containing 0.10 mol $dm^{-3}$ ethanoic acid $(K_a =$ $1.8 \\times 10^{-5}$ mol $dm^{-3})$ and 0.050 mol $dm^{-3}$ sodium ethanoate is",
+        "options": [
+          "$4.74$",
+          "$4.44$",
+          "$5.04$",
+          "$4.14$",
+          "$3.74$"
+        ],
+        "answer": 1,
+        "explanation": "$pK_a = 4.74$. $pH = 4.74 + \\log(\\frac{0.050}{0.10}) = 4.74 - 0.30 = 4.44$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M8_Q94",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "50.0 $cm^3$ of 0.20 mol $dm^{-3}$ HCl is mixed with 150.0 $cm^3$ of 0.10 mol $dm^{-3}$ NaOH at 298 K $(K_w =$ $1.0 \\times 10^{-14}$). The pH of the mixture is",
+        "options": [
+          "$12.7$",
+          "$1.6$",
+          "$13.0$",
+          "$12.1$",
+          "$12.4$"
+        ],
+        "answer": 4,
+        "explanation": "$n(H^+) = 0.010$, $n(OH^-) = 0.015$, excess $OH^- = 0.005$ mol in 0.200 $dm^3 = 0.025 M$. $pOH = 1.60$, $pH = 12.4$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M8_Q95",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "A reaction has $\\Delta H =$ +40 kJ $mol^{-1}$ and $\\Delta S =$ +120 J $K^{-1} mol^{-1}$. It becomes feasible above a temperature of about",
+        "options": [
+          "333 K",
+          "120 K",
+          "300 K",
+          "400 K",
+          "40 K"
+        ],
+        "answer": 0,
+        "explanation": "Feasible when $\\Delta G < 0$: $T > \\Delta \\frac{H}{\\Delta} S = 40 \\frac{000}{120} = 333$ K."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M8_Q96",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "Molten aluminium oxide is electrolysed with a current of 5.0 A for 1.0 hour. $(F = 96$ 500 C $mol^{-1}$; $A_r$ $Al =$ 27.) The mass of aluminium deposited is",
+        "options": [
+          "0.84 g",
+          "3.4 g",
+          "5.0 g",
+          "1.7 g",
+          "0.56 g"
+        ],
+        "answer": 3,
+        "explanation": "$Q = 18$ 000 $C \\to 0.1865$ mol $e^-$. $Al^{3+} + 3e^- \\to Al$: 0.0622 $mol \\times 27 = 1.7$ g."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M8_Q97",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "The rate constant of a reaction doubles when the temperature rises from 300 K to 310 K. $(R = 8.31$ J $K^{-1} mol^{-1}.)$ The activation energy is approximately",
+        "options": [
+          "$5.4 \\text{kJ} \\text{mol}^{-1}$",
+          "$27 \\text{kJ} \\text{mol}^{-1}$",
+          "$54 \\text{kJ} \\text{mol}^{-1}$",
+          "$107 \\text{kJ} \\text{mol}^{-1}$",
+          "$540 \\text{kJ} \\text{mol}^{-1}$"
+        ],
+        "answer": 2,
+        "explanation": "$\\ln2 = (E_\\frac{a}{R})(\\frac{1}{300} - \\frac{1}{310}) \\to E_a = 8.31 \\times \\frac{0.693}{1.075}e-4 \\approx 54$ kJ $mol^{-1}$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M8_Q98",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "Burning 0.46 g of ethanol $(M_r =$ 46) raises the temperature of 200 g of water by 7.5 K. $(c = 4.2$ J $g^{-1} K^{-1}$; assume no heat loss.) The enthalpy of combustion of ethanol is",
+        "options": [
+          "$-63 \\text{kJ} \\text{mol}^{-1}$",
+          "$-630 \\text{kJ} \\text{mol}^{-1}$",
+          "$+630 \\text{kJ} \\text{mol}^{-1}$",
+          "$-315 \\text{kJ} \\text{mol}^{-1}$",
+          "$-1260 \\text{kJ} \\text{mol}^{-1}$"
+        ],
+        "answer": 1,
+        "explanation": "$q = 200 \\times 4.2 \\times 7.5 = 6300$ J for 0.010 $mol \\to -630$ kJ $mol^{-1}$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M8_Q99",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "$K_sp$ for $Ag_2CrO_4$ is $4.0 \\times 10^{-12}$ $mol^3 dm^{-9}$. Its solubility in 0.10 mol $dm^{-3} K_2CrO_4$ (approximating the added $CrO_4^{2-}$ as 0.10) is about",
+        "options": [
+          "$3.2 \\times 10^{-6} \\text{mol} \\text{dm}^{-3}$",
+          "$1.0 \\times 10^{-4} \\text{mol} \\text{dm}^{-3}$",
+          "$2.0 \\times 10^{-6} \\text{mol} \\text{dm}^{-3}$",
+          "$6.3 \\times 10^{-6} \\text{mol} \\text{dm}^{-3}$",
+          "$1.0 \\times 10^{-6} \\text{mol} \\text{dm}^{-3}$"
+        ],
+        "answer": 0,
+        "explanation": "$(2s)^2(0.10) =$ $4.0 \\times 10^{-12}$ $\\to s^2 = 10^{-11} \\to s =$ $3.2 \\times 10^{-6}$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M8_Q100",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "How many open-chain alkene isomers (counting $\\frac{E}{Z}$ isomers separately) have the formula $C_5H_{10}$?",
+        "options": [
+          "$4$",
+          "$5$",
+          "$7$",
+          "$8$",
+          "$6$"
+        ],
+        "answer": 4,
+        "explanation": "$Pent-1-ene$; $pent-2-ene$ (E and Z); $2-methylbut-1-ene$; $3-methylbut-1-ene$; $2-methylbut-2-ene = 6$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M8_Q101",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "The hydrolysis of $2-bromo-2-methylpropane$ by aqueous NaOH proceeds by the $S_N1$ mechanism. The rate equation is",
+        "options": [
+          "$rate = k[RBr][OH^-]$",
+          "$rate = k[RBr]^2$",
+          "$rate = k[OH^-]$",
+          "$rate = k[RBr]$",
+          "$rate = k[RBr]^2[OH^-]$"
+        ],
+        "answer": 3,
+        "explanation": "$S_N1$: the slow step is C–Br heterolysis; rate depends only on [RBr]."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M8_Q102",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "Ethanal reacts with HCN (with KCN catalyst). The product is",
+        "options": [
+          "a single enantiomer, optically active",
+          "propanenitrile, achiral",
+          "$2-hydroxypropanenitrile$ as a racemic mixture, with no net optical activity",
+          "$2-hydroxypropanenitrile$, optically active",
+          "propanoic acid"
+        ],
+        "answer": 2,
+        "explanation": "$CN^-$ attacks the planar $C=O$ from either face equally, giving a racemic mixture of $2-hydroxypropanenitrile$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M8_Q103",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "A compound has $M^+$ at $m/z = 72$, a base peak at $m/z = 43$, a strong IR absorption near 1715 $cm^{-1}$, no broad O–H and no peak near 2720 $cm^{-1}$. The compound is",
+        "options": [
+          "butanal",
+          "butanone",
+          "$pentan-2-one$",
+          "ethanoic acid",
+          "$butan-1-ol$"
+        ],
+        "answer": 1,
+        "explanation": "$C=O$ at 1715 and no aldehyde C–H $\\to ketone$. $M = 72$ and base peak 43 $(CH_3CO^+) \\to butanone$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M8_Q104",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "How many peaks are in the $^{13}C$ NMR spectrum of 1,2-dimethylbenzene?",
+        "options": [
+          "$4$",
+          "$3$",
+          "$5$",
+          "$6$",
+          "$2$"
+        ],
+        "answer": 0,
+        "explanation": "Two $CH_3$ equivalent (1), two $C–CH_3$ equivalent (1), two pairs of CH $(2) = 4$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M8_Q105",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "9.2 g of ethanol $(M_r =$ 46) is oxidised by excess acidified dichromate under reflux to ethanoic acid $(M_r =$ 60) in 70% yield. The mass of ethanoic acid obtained is",
+        "options": [
+          "12.0 g",
+          "6.0 g",
+          "10.5 g",
+          "4.2 g",
+          "8.4 g"
+        ],
+        "answer": 4,
+        "explanation": "0.20 $mol \\to theoretical$ 12.0 g. 70% $= 8.4$ g."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M8_Q106",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "$Nylon-6,6$ is made from hexanedioic acid and 1,6-diaminohexane. How many molecules of water are eliminated per repeat unit formed?",
+        "options": [
+          "$1$",
+          "$3$",
+          "$4$",
+          "$2$",
+          "$6$"
+        ],
+        "answer": 3,
+        "explanation": "Each repeat unit has two amide links, each formed with loss of one $H_2O$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M8_Q107",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "How many stereoisomers does 2,3-dibromobutane have?",
+        "options": [
+          "$2$",
+          "$3$",
+          "$4$",
+          "$1$",
+          "$6$"
+        ],
+        "answer": 1,
+        "explanation": "Two chiral centres with a plane of symmetry: (R,R), (S,S) and meso (R,S) $= 3$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M8_Q108",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "Nitrobenzene is nitrated further using concentrated $HNO_3$ and concentrated $H_2SO_4$. The main product is",
+        "options": [
+          "$1,2-dinitrobenzene$",
+          "$1,4-dinitrobenzene$",
+          "$1,3-dinitrobenzene$",
+          "$1,2,3-trinitrobenzene$",
+          "$4-nitrophenol$"
+        ],
+        "answer": 2,
+        "explanation": "The $NO_2$ group is deactivating and $3-directing$, giving 1,3-dinitrobenzene."
+      }
+    ],
+    "Biology": [
+      {
+        "type_tag": "BIO_CELL_BIOLO_M8_Q109",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "A competitive inhibitor is added to an enzyme-catalysed reaction. Compared with no inhibitor, the effect on $K_m$ and $V_max$ is",
+        "options": [
+          "$K_m$ increases; $V_max$ unchanged",
+          "$K_m$ unchanged; $V_max$ decreases",
+          "both increase",
+          "$K_m$ decreases; $V_max$ unchanged",
+          "both decrease"
+        ],
+        "answer": 0,
+        "explanation": "The inhibitor competes with substrate: higher substrate concentration is needed $(K_m$ up) but $V_max$ can still be reached."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M8_Q110",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "A plant cell has solute potential $-0.9$ MPa and pressure potential +0.5 MPa. It is placed in pure water. Assuming its volume change is negligible, at equilibrium its pressure potential is",
+        "options": [
+          "$+0.4 MPa$",
+          "$+0.5 MPa$",
+          "0.0 MPa",
+          "$+1.4 MPa$",
+          "$+0.9 MPa$"
+        ],
+        "answer": 4,
+        "explanation": "$\\psi _cell = -0.9 + 0.5 = -0.4$. Water enters until $\\psi = 0$. With constant solute potential, $\\psi p =$ +0.9 MPa."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M8_Q111",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "An organism has $2n = 10$. Ignoring crossing over, the probability that a gamete contains only the chromosomes inherited from one particular parent (e.g. all maternal chromosomes) is",
+        "options": [
+          "$\\frac{1}{10}$",
+          "$\\frac{1}{16}$",
+          "$\\frac{1}{32}$",
+          "$\\frac{1}{64}$",
+          "$\\frac{1}{5}$"
+        ],
+        "answer": 2,
+        "explanation": "Probability for each of 5 pairs $= \\frac{1}{2}$: $(\\frac{1}{2})^5 = \\frac{1}{32}$."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M8_Q112",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "The total number of reduced NAD molecules formed from one glucose molecule during glycolysis, the link reaction and the Krebs cycle is",
+        "options": [
+          "$4$",
+          "$6$",
+          "$8$",
+          "$10$",
+          "$12$"
+        ],
+        "answer": 3,
+        "explanation": "Glycolysis $2 + link$ reaction $2 + Krebs$ cycle $6 = 10$ reduced NAD."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M8_Q113",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "Fixing six $CO_2$ molecules to make one glucose in the Calvin cycle requires",
+        "options": [
+          "12 ATP and 18 reduced NADP",
+          "18 ATP and 12 reduced NADP",
+          "6 ATP and 12 reduced NADP",
+          "36 ATP and 12 reduced NADP",
+          "18 ATP and 6 reduced NADP"
+        ],
+        "answer": 1,
+        "explanation": "Each $CO_2$ fixed needs 3 ATP and 2 reduced NADP: $\\times 6 = 18$ ATP and 12 reduced NADP."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M8_Q114",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "A drawing of a cell is 72 mm long. A scale bar on the drawing is 8 mm long and represents 20 μm. The magnification of the drawing is",
+        "options": [
+          "$\\times 400$",
+          "$\\times 40$",
+          "$\\times 4000$",
+          "$\\times 900$",
+          "$\\times 200$"
+        ],
+        "answer": 0,
+        "explanation": "Actual length $= \\frac{72}{8} \\times 20 = 180$ μm. Magnification $= 72 \\frac{mm}{0.18}$ $mm = \\times 400$."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M8_Q115",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "The rate of an enzyme reaction is 2.0 units at 20 $^\\circC$ and 6.0 units at 40 $^\\circC$. The temperature coefficient $Q_{10}$ over this range is",
+        "options": [
+          "$1.0$",
+          "$3.0$",
+          "$1.7$",
+          "$0.58$",
+          "$2.0$"
+        ],
+        "answer": 2,
+        "explanation": "$Q_{10} = (\\frac{6}{2})^{10/20} = 3^0.5 = 1.7$."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M8_Q116",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "Which sequence correctly shows the pathway of a protein enzyme that is secreted from a cell?",
+        "options": [
+          "Golgi $\\to rough$ $ER \\to secretory$ vesicle $\\to$ cell-surface membrane",
+          "Rough $ER \\to secretory$ vesicle $\\to Golgi \\to lysosome$",
+          "Smooth $ER \\to Golgi \\to nucleus \\to$ cell-surface membrane",
+          "Free ribosome $\\to Golgi \\to rough$ $ER \\to$ cell-surface membrane",
+          "Rough $ER \\to transport$ vesicle $\\to Golgi \\to secretory$ vesicle $\\to$ cell-surface membrane"
+        ],
+        "answer": 4,
+        "explanation": "Rough ER (synthesis) $\\to transport$ vesicle $\\to Golgi$ (modification) $\\to secretory$ vesicle $\\to exocytosis$."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M8_Q117",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "Which change would most directly promote uncontrolled cell division?",
+        "options": [
+          "a $loss-of-function$ mutation in a proto-oncogene",
+          "a $gain-of-function$ mutation in a tumour-suppressor gene",
+          "increased expression of a DNA-repair gene",
+          "$loss-of-function$ mutations in both alleles of a tumour-suppressor gene such as p53",
+          "a silent mutation in an intron of a housekeeping gene"
+        ],
+        "answer": 3,
+        "explanation": "Loss of both alleles of a tumour suppressor removes the brake on the cell cycle and apoptosis."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M8_Q118",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "A dihybrid cross gives 160 offspring. Observed: 95 : 27 : 30 : 8. The expected ratio is 9 : 3 : 3 : 1. The $\\chi ^2$ value is about 0.98 with 3 degrees of freedom (critical value at $p = 0.05$ is 7.81). The correct conclusion is",
+        "options": [
+          "$\\chi ^2$ is small, so the null hypothesis is rejected",
+          "$\\chi ^2$ is below the critical value, so the difference from 9 : 3 : 3 : 1 is not significant",
+          "$\\chi ^2$ is above the critical value, so the genes are linked",
+          "the result is significant at $p = 0.05$",
+          "no conclusion can be drawn without a control"
+        ],
+        "answer": 1,
+        "explanation": "$\\chi ^2 = \\frac{25}{90} + \\frac{9}{30} + 0 + \\frac{4}{10} = 0.98 < 7.81$, so not significant."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M8_Q119",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "A recessive autosomal condition affects 1 in 2500 people. Assuming Hardy–Weinberg equilibrium, the approximate proportion of carriers is",
+        "options": [
+          "3.9%",
+          "2.0%",
+          "0.04%",
+          "7.8%",
+          "1.0%"
+        ],
+        "answer": 0,
+        "explanation": "$q^2 = \\frac{1}{2500} \\to q = 0.02$, $p = 0.98$. $2pq = 0.0392 \\approx 3.9%$."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M8_Q120",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "A test cross of $AaBb \\times aabb$ gives: AaBb 440, aabb 440, Aabb 60, aaBb 60. The distance between the two genes is",
+        "options": [
+          "6 map units",
+          "24 map units",
+          "12 map units",
+          "88 map units",
+          "60 map units"
+        ],
+        "answer": 2,
+        "explanation": "Recombinants $= \\frac{120}{1000} = 12%$, so 12 map units."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M8_Q121",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "Two parents are both carriers of an autosomal recessive allele. They have three children. The probability that exactly one child is affected is",
+        "options": [
+          "$\\frac{9}{64}$",
+          "$\\frac{3}{16}$",
+          "$\\frac{1}{4}$",
+          "$\\frac{3}{64}$",
+          "$\\frac{27}{64}$"
+        ],
+        "answer": 4,
+        "explanation": "$3 \\times (\\frac{1}{4}) \\times (\\frac{3}{4})^2 = \\frac{27}{64}$."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M8_Q122",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "Starting from one double-stranded DNA template, how many double-stranded molecules of exactly the target length are present after 5 PCR cycles?",
+        "options": [
+          "$32$",
+          "$30$",
+          "$26$",
+          "$22$",
+          "$10$"
+        ],
+        "answer": 3,
+        "explanation": "After $n$ cycles there are $2^n$ molecules, of which 2n are longer than the target: $32 - 10 = 22$."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M8_Q123",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "In a Meselson–Stahl type experiment, bacteria grown for many generations in $^{15}N$ are transferred to $^{14}N$ medium and allowed to replicate semi-conservatively for 3 generations. The fraction of DNA molecules containing any $^{15}N$ is",
+        "options": [
+          "$\\frac{1}{8}$",
+          "$\\frac{1}{4}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{3}{4}$",
+          "$\\frac{1}{16}$"
+        ],
+        "answer": 1,
+        "explanation": "Two $^{15}N$ strands are only ever in 2 DNA molecules out of $2^3 = 8$: $\\frac{1}{4}$."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M8_Q124",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "A point mutation changes a codon in mRNA from CAG (glutamine) to UAG. The most likely effect is",
+        "options": [
+          "a nonsense mutation giving a truncated polypeptide",
+          "a missense mutation substituting one amino acid",
+          "a silent mutation with no change",
+          "a frameshift mutation",
+          "no effect because of the degenerate code"
+        ],
+        "answer": 0,
+        "explanation": "UAG is a stop codon, so translation stops early, giving a truncated polypeptide."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M8_Q125",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "In the lac operon, a mutation in lacI means the repressor cannot bind the operator. $\\beta -galactosidase$ would be",
+        "options": [
+          "made only when lactose is present",
+          "never made",
+          "made constitutively, with or without lactose",
+          "made only when glucose is present",
+          "made only when the repressor is bound to lactose"
+        ],
+        "answer": 2,
+        "explanation": "Without a functional repressor the operon is always transcribed (constitutive expression)."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M8_Q126",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "$AaBb \\times AaBb$ (independent assortment, complete dominance). Of the offspring showing both dominant phenotypes, the probability that one is AaBb is",
+        "options": [
+          "$\\frac{1}{4}$",
+          "$\\frac{1}{9}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{4}{9}$",
+          "$\\frac{3}{8}$"
+        ],
+        "answer": 3,
+        "explanation": "Dominant phenotype $A_B_ = \\frac{9}{16}$. $AaBb = \\frac{4}{16}$. Ratio $= \\frac{4}{9}$."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M8_Q127",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "At rest a person has stroke volume 70 $cm^3$ and heart rate 72 beats $min^{-1}$. During exercise stroke volume is 90 $cm^3$ and heart rate 120 beats $min^{-1}$. The percentage increase in cardiac output is about",
+        "options": [
+          "50%",
+          "75%",
+          "100%",
+          "85%",
+          "114%"
+        ],
+        "answer": 4,
+        "explanation": "$70 \\times 72 = 5040$; $90 \\times 120 = 10$ 800 $cm^3 min^{-1}$. Increase $= \\frac{5760}{5040} = 114%$."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M8_Q128",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "A substance has plasma concentration 2.0 mg $cm^{-3}$ and urine concentration 100 mg $cm^{-3}$. Urine is produced at 1.2 $cm^3 min^{-1}$. Its renal clearance is",
+        "options": [
+          "$6 \\text{cm}^3 \\text{min}^{-1}$",
+          "$60 \\text{cm}^3 \\text{min}^{-1}$",
+          "$120 \\text{cm}^3 \\text{min}^{-1}$",
+          "$0.6 \\text{cm}^3 \\text{min}^{-1}$",
+          "$600 \\text{cm}^3 \\text{min}^{-1}$"
+        ],
+        "answer": 1,
+        "explanation": "Clearance $= \\frac{UV}{P} = 100 \\times \\frac{1.2}{2.0} = 60 cm^3 min^{-1}$."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M8_Q129",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "Tetrodotoxin blocks voltage-gated $Na^+$ channels. Applied to a neurone, it would",
+        "options": [
+          "prevent action potentials while the resting potential remains",
+          "abolish the resting potential",
+          "make action potentials larger",
+          "keep $Na^+$ channels open",
+          "lengthen action potentials by blocking $K^+$ channels"
+        ],
+        "answer": 0,
+        "explanation": "Without $Na^+$ influx the membrane cannot depolarise to threshold. The resting potential (set by $K^+$ leak and the $Na^+/K^+$ pump) is unchanged."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M8_Q130",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "A disease has $R_0 = 4$. A vaccine is 90% effective. The proportion of the population that must be vaccinated for herd immunity is about",
+        "options": [
+          "67%",
+          "75%",
+          "90%",
+          "83%",
+          "100%"
+        ],
+        "answer": 3,
+        "explanation": "Threshold $= 1 - \\frac{1}{R}_0 = 75%$. Coverage needed $= \\frac{75}{0.90} = 83%$."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M8_Q131",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "A sample has 3 species with 6, 3 and 1 individuals. Using $D = 1 - \\Sigma n(n -$ 1)/(N(N $-$ 1)), the diversity index is",
+        "options": [
+          "$0.46$",
+          "$0.54$",
+          "$0.60$",
+          "$0.40$",
+          "$1.60$"
+        ],
+        "answer": 2,
+        "explanation": "$\\Sigma n(n -$ $1) = 30 + 6 + 0 = 36$; $N(N -$ $1) = 90$. $D = 1 - 0.4 = 0.60$."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M8_Q132",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "50 animals are caught, marked and released. A later sample of 40 contains 8 marked animals. Using the Lincoln index, the population estimate is",
+        "options": [
+          "$100$",
+          "$160$",
+          "$400$",
+          "$320$",
+          "$250$"
+        ],
+        "answer": 4,
+        "explanation": "$N = \\frac{50 \\times 40}{8} = 250$."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M8_Q133",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "In a potometer the bubble moves 24 mm in 6.0 minutes in a capillary tube of radius 0.50 mm. The rate of water uptake is",
+        "options": [
+          "$1.6 \\text{mm}^3 \\text{min}^{-1}$",
+          "$3.1 \\text{mm}^3 \\text{min}^{-1}$",
+          "$6.3 \\text{mm}^3 \\text{min}^{-1}$",
+          "$12.6 \\text{mm}^3 \\text{min}^{-1}$",
+          "$18.8 \\text{mm}^3 \\text{min}^{-1}$"
+        ],
+        "answer": 1,
+        "explanation": "Volume $= \\pi \\times 0.5^2 \\times 24 = 18.85 mm^3$ in 6 $min = 3.1 mm^3 min^{-1}$."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M8_Q134",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "A sarcomere is 1.8 μm long and its A band is 1.6 μm long. The total length of I band within this sarcomere is",
+        "options": [
+          "$0.2 \\mu m$",
+          "$0.8 \\mu m$",
+          "$1.6 \\mu m$",
+          "$0.4 \\mu m$",
+          "$1.8 \\mu m$"
+        ],
+        "answer": 0,
+        "explanation": "Sarcomere $=$ A $band +$ I band (two half-I bands): 1.8 $- 1.6 = 0.2$ μm."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M8_Q135",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "A lipid-soluble steroid hormone acts on a target cell by",
+        "options": [
+          "binding a surface receptor and activating adenylyl cyclase",
+          "opening ligand-gated ion channels",
+          "diffusing through the membrane, binding an intracellular receptor and altering gene transcription",
+          "being broken down at the membrane to release second messengers",
+          "binding directly to the ribosome"
+        ],
+        "answer": 2,
+        "explanation": "Lipid-soluble steroid hormones pass through the membrane and act via intracellular receptors that regulate transcription."
+      }
+    ]
+  },
+  "full_mock_9": {
+    "Mathematics 1": [
+      {
+        "type_tag": "M1_ALGEBRA_M9_Q1",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Easy",
+        "question": "Solve $5x - 3 > 2x + 9$.",
+        "options": [
+          "$x < 4$",
+          "$x > 2$",
+          "$x > \\frac{12}{7}$",
+          "$x > 3$",
+          "$x > 4$"
+        ],
+        "answer": 4,
+        "explanation": "Subtract $2x$ and add 3: $3x > 12$, so $x > 4$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M9_Q2",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Medium",
+        "question": "Simplify $\\sqrt{48} + \\sqrt{27} - \\sqrt{12}$.",
+        "options": [
+          "$4\\sqrt{3}$",
+          "$6\\sqrt{3}$",
+          "$5\\sqrt{3}$",
+          "$7\\sqrt{3}$",
+          "$5\\sqrt{6}$"
+        ],
+        "answer": 2,
+        "explanation": "$\\sqrt{48} = 4\\sqrt{3}$, $\\sqrt{27} = 3\\sqrt{3}$ and $\\sqrt{12} = 2\\sqrt{3}$. Total $= (4 + 3 - 2)\\sqrt{3} = 5\\sqrt{3}$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M9_Q3",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Medium",
+        "question": "The roots of $2x^2 - 5x + 1 = 0$ are $\\alpha$ and $\\beta$. Find $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$.",
+        "options": [
+          "$\\frac{5}{2}$",
+          "$\\frac{2}{5}$",
+          "$5$",
+          "$\\frac{1}{5}$",
+          "$10$"
+        ],
+        "answer": 2,
+        "explanation": "$\\alpha + \\beta = \\frac{5}{2}$ and $\\alpha \\beta = \\frac{1}{2}$. $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta }{\\alpha \\beta } = \\frac{5/2}{1/2} = 5$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M9_Q4",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Medium",
+        "question": "An infinite geometric series has first term 4 and common ratio $\\frac{1}{5}$. Its sum to infinity is",
+        "options": [
+          "$\\frac{4}{5}$",
+          "$5$",
+          "$\\frac{5}{4}$",
+          "$20$",
+          "$6$"
+        ],
+        "answer": 1,
+        "explanation": "S∞ $=$ a/(1 $-$ $r) = \\frac{4}{4/5} = 5$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M9_Q5",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Medium",
+        "question": "The coefficient of $x^2$ in the expansion of $(1 + x)^n$ is 45. Find $n$.",
+        "options": [
+          "$9$",
+          "$11$",
+          "$10$",
+          "$45$",
+          "$90$"
+        ],
+        "answer": 2,
+        "explanation": "C(n, $2) =$ $n\\frac{n - 1}{2} = 45$, so $n(n -$ $1) = 90$ and $n = 10$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M9_Q6",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Medium",
+        "question": "Find the sum of the squares of all the real solutions of $x^4 - 5x^2 + 4 = 0$.",
+        "options": [
+          "$5$",
+          "$10$",
+          "$20$",
+          "$4$",
+          "$8$"
+        ],
+        "answer": 1,
+        "explanation": "$(x^2 - 1)(x^2 -$ $4) = 0$, so $x = \\pm 1$ and $\\pm 2$. Sum of squares $= 1 + 1 + 4 + 4 = 10$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M9_Q7",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "Given that $2^x \\times 4^y = 32$ and $3^x \\div 9^y = 27$, find xy.",
+        "options": [
+          "$4$",
+          "$\\frac{1}{2}$",
+          "$8$",
+          "$\\frac{5}{2}$",
+          "$2$"
+        ],
+        "answer": 4,
+        "explanation": "$2^(x +$ $2y) = 2^5$ gives $x + 2y = 5$. $3^(x -$ $2y) = 3^3$ gives $x - 2y = 3$. Adding: $x = 4$, so $y = \\frac{1}{2}$ and $xy = 2$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M9_Q8",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "Solve $|x - 1| + |x + 2| < 5$.",
+        "options": [
+          "$-3 < x < 2$",
+          "$-2 < x < 1$",
+          "$-2 < x < 3$",
+          "$x < -3 or x > 2$",
+          "$-3 < x < 1$"
+        ],
+        "answer": 0,
+        "explanation": "For $-2 \\le x \\le 1$ the sum is 3, always $< 5$. For $x > 1$: $2x + 1 < 5$ gives $x < 2$. For $x < -2$: $-2x - 1 < 5$ gives $x > -3$. Together: $-3 < x < 2$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M9_Q9",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "The 3rd term of an arithmetic sequence is 11 and the 8th term is 31. The sum of the first 15 terms is",
+        "options": [
+          "$455$",
+          "$480$",
+          "$930$",
+          "$465$",
+          "$233$"
+        ],
+        "answer": 3,
+        "explanation": "$5d = 20$ so $d = 4$ and $a = 11 - 8 = 3$. $S_{15} = (\\frac{15}{2})(2 \\times 3 + 14 \\times$ $4) = 7.5 \\times 62 = 465$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M9_Q10",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Easy",
+        "question": "The exact value of $\\sin 120^\\circ$ is",
+        "options": [
+          "$-\\sqrt{3}/2$",
+          "$\\frac{1}{2}$",
+          "$-\\frac{1}{2}$",
+          "$\\sqrt{3}/2$",
+          "$\\sqrt{2}/2$"
+        ],
+        "answer": 3,
+        "explanation": "$\\sin 120^\\circ = \\sin(180^\\circ - 120^\\circ) = \\sin 60^\\circ = \\sqrt{3}/2$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M9_Q11",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Medium",
+        "question": "A sector of a circle of radius 5 cm has area 20 $cm^2$. Its arc length is",
+        "options": [
+          "4 cm",
+          "10 cm",
+          "16 cm",
+          "8 cm",
+          "32 cm"
+        ],
+        "answer": 3,
+        "explanation": "$Area = ½r^2\\theta$ gives $20 = 12.5\\theta$, so $\\theta = 1.6$ rad. Arc length $= r\\theta = 5 \\times 1.6 = 8$ cm."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M9_Q12",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Medium",
+        "question": "Find the sum of all solutions of $\\cos 2x = \\frac{1}{2}$ in the range $0 \\le x < \\pi$.",
+        "options": [
+          "$\\pi /2$",
+          "$\\pi$",
+          "$2\\pi$",
+          "$\\frac{7\\pi}{6}$",
+          "$\\frac{3\\pi}{2}$"
+        ],
+        "answer": 1,
+        "explanation": "$0 \\le 2x < 2\\pi$ gives $2x = \\pi /3$ or $\\frac{5\\pi}{3}$, so $x = \\pi /6$ or $\\frac{5\\pi}{6}$. Their sum is $\\pi$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M9_Q13",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Medium",
+        "question": "The line through $(-1$, 3) with gradient 2 meets the x-axis at $x =$",
+        "options": [
+          "$\\frac{5}{2}$",
+          "$-\\frac{5}{2}$",
+          "$-\\frac{1}{2}$",
+          "$-5$",
+          "$\\frac{3}{2}$"
+        ],
+        "answer": 1,
+        "explanation": "$y - 3 =$ $2(x +$ 1) gives $y = 2x + 5$. Setting $y = 0$: $x = -\\frac{5}{2}$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M9_Q14",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Medium",
+        "question": "A circle has a diameter with end points (1, 2) and (7, 10). Its equation is",
+        "options": [
+          "$(x - 4)^2 + (y - 6)^2 = 100$",
+          "$(x + 4)^2 + (y + 6)^2 = 25$",
+          "$(x - 4)^2 + (y - 6)^2 = 25$",
+          "$(x - 4)^2 + (y - 6)^2 = 5$",
+          "$(x - 8)^2 + (y - 12)^2 = 25$"
+        ],
+        "answer": 2,
+        "explanation": "The centre is the midpoint (4, 6). The diameter is $√(36 +$ $64) = 10$, so the radius is 5 and $r^2 = 25$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M9_Q15",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Hard",
+        "question": "Solve sin(x $+ 30^\\circ) = \\cos x$ for $0^\\circ \\le x < 360^\\circ$.",
+        "options": [
+          "$x = 30^\\circ and x = 150^\\circ$",
+          "$x = 60^\\circ and x = 240^\\circ$",
+          "$x = 150^\\circ and x = 330^\\circ$",
+          "$x = 30^\\circ \\text{only}$",
+          "$x = 30^\\circ and x = 210^\\circ$"
+        ],
+        "answer": 4,
+        "explanation": "$(\\sqrt{3}/2) \\sin x + (\\frac{1}{2}) \\cos x = \\cos x$ gives $(\\sqrt{3}/2) \\sin x = (\\frac{1}{2}) \\cos x$, so $\\tan x = \\frac{1}{\\sqrt{3}}$. Solutions: $30^\\circ$ and $210^\\circ$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M9_Q16",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Hard",
+        "question": "A ship sails 12 km on a bearing of $060^\\circ$ and then 5 km on a bearing of $150^\\circ$. Its distance from the start is",
+        "options": [
+          "7 km",
+          "17 km",
+          "13 km",
+          "60 km",
+          "$\\sqrt{119} \\text{km}$"
+        ],
+        "answer": 2,
+        "explanation": "The bearings differ by $90^\\circ$, so the two legs are perpendicular. Distance $= \\sqrt{12^2 + 5^2} = 13$ km."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M9_Q17",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Hard",
+        "question": "The circles $x^2 + y^2 = 25$ and $(x - 8)^2 + y^2 = 9$ touch externally. The point of contact is",
+        "options": [
+          "(5, 0)",
+          "(4, 0)",
+          "(8, 0)",
+          "(3, 0)",
+          "(5, 3)"
+        ],
+        "answer": 0,
+        "explanation": "The centres are (0, 0) and (8, 0), 8 apart, and the radii are 5 and 3. The contact point lies 5 from the first centre along the line of centres: (5, 0)."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_T_M9_Q18",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trig",
+        "difficulty": "Hard",
+        "question": "The angle $\\theta$ is obtuse and $\\cos \\theta = -\\frac{5}{13}$. Find $\\tan 2\\theta$.",
+        "options": [
+          "$-\\frac{120}{119}$",
+          "$\\frac{119}{120}$",
+          "$-\\frac{119}{120}$",
+          "$\\frac{24}{5}$",
+          "$\\frac{120}{119}$"
+        ],
+        "answer": 4,
+        "explanation": "$\\sin \\theta = \\frac{12}{13}$, so $\\tan \\theta = -\\frac{12}{5}$. $\\tan 2\\theta = 2\\tan \\theta /(1 - \\tan^2\\theta ) = \\frac{-\\frac{24}{5}{1} - \\frac{144}{25}} = \\frac{-\\frac{24}{5}{}-\\frac{119}{25}} = \\frac{120}{119}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M9_Q19",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Easy",
+        "question": "Find the gradient of $y = 3x^2 - 4x$ at $x = 2$.",
+        "options": [
+          "$12$",
+          "$4$",
+          "$16$",
+          "$6$",
+          "$8$"
+        ],
+        "answer": 4,
+        "explanation": "$\\, \\frac{dy}{\\}, dx = 6x - 4$. At $x = 2$: $12 - 4 = 8$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M9_Q20",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Easy",
+        "question": "Evaluate $\\int_{0}^{3} (2x + 1) \\, dx$.",
+        "options": [
+          "$12$",
+          "$9$",
+          "$15$",
+          "$10$",
+          "$8$"
+        ],
+        "answer": 0,
+        "explanation": "$[x^2 +$ x] from 0 to $3 = 9 + 3 = 12$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M9_Q21",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Medium",
+        "question": "The function $y = x^3 - 12x$ is decreasing when",
+        "options": [
+          "$x < -2 or x > 2$",
+          "$-2 < x < 2$",
+          "$x < 2$",
+          "$-4 < x < 4$",
+          "$x > 0$"
+        ],
+        "answer": 1,
+        "explanation": "$\\, \\frac{dy}{\\}, dx = 3x^2 - 12 =$ $3(x -$ $2)(x +$ $2) < 0$ when $-2 < x < 2$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M9_Q22",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Medium",
+        "question": "The area enclosed between $y = 4 - x^2$ and $y = x + 2$ is",
+        "options": [
+          "$9$",
+          "$\\frac{3}{2}$",
+          "$\\frac{7}{2}$",
+          "$\\frac{9}{2}$",
+          "$\\frac{27}{2}$"
+        ],
+        "answer": 3,
+        "explanation": "$4 - x^2 = x + 2$ gives $x = -2$ or 1. $Area =$ $\\int_{-2}^{1} (2 - x - x^2) \\, dx$ $= [2x - \\frac{x^2}{2} - \\frac{x^3}{3}] = (2 - \\frac{1}{2} - \\frac{1}{3}) - (-4 - 2 + \\frac{8}{3}) = \\frac{7}{6} + \\frac{10}{3} = \\frac{9}{2}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M9_Q23",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Medium",
+        "question": "In a class of 40 students, 25 study mathematics, 18 study physics and 8 study neither. A student is chosen at random. The probability that the student studies both is",
+        "options": [
+          "$\\frac{7}{40}$",
+          "$\\frac{11}{40}$",
+          "$\\frac{1}{4}$",
+          "$\\frac{3}{10}$",
+          "$\\frac{9}{20}$"
+        ],
+        "answer": 1,
+        "explanation": "32 study at least one subject. Both $= 25 + 18 - 32 = 11$. Probability $= \\frac{11}{40}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M9_Q24",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Medium",
+        "question": "A biased coin has P(heads) $= 0.6$. It is tossed 3 times. The probability of exactly 2 heads is",
+        "options": [
+          "$0.432$",
+          "$0.36$",
+          "$0.288$",
+          "$0.216$",
+          "$0.648$"
+        ],
+        "answer": 0,
+        "explanation": "$C(3,2)(0.6)^2(0.4) = 3 \\times 0.36 \\times 0.4 = 0.432$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M9_Q25",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Hard",
+        "question": "A 5 m ladder leans against a vertical wall. The foot of the ladder slides away from the wall at 0.3 $m/s$. When the foot is 3 m from the wall, the top of the ladder is sliding down the wall at",
+        "options": [
+          "$0.225 m/s$",
+          "$0.4 m/s$",
+          "$0.16 m/s$",
+          "$0.3 m/s$",
+          "$0.5 m/s$"
+        ],
+        "answer": 0,
+        "explanation": "$x^2 + y^2 = 25$, so $2x(\\, \\frac{dx}{\\}, dt) + 2y(\\, \\frac{dy}{\\}, dt) = 0$. With $x = 3$, $y = 4$: $\\, \\frac{dy}{\\}, dt = -3\\frac{0.3}{4} = -0.225 m/s$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M9_Q26",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Hard",
+        "question": "The minimum value of $y = x^4 - 4x^3$ is",
+        "options": [
+          "$-27$",
+          "$27$",
+          "$0$",
+          "$-81$",
+          "$-108$"
+        ],
+        "answer": 0,
+        "explanation": "$\\, \\frac{dy}{\\}, dx = 4x^2(x -$ $3) = 0$ gives $x = 0$ or 3. At $x = 0$ the gradient does not change sign (not a turning point). At $x = 3$ it changes from $- to +$, so it is a minimum: $y = 81 - 108 = -27$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_P_M9_Q27",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Prob",
+        "difficulty": "Hard",
+        "question": "Evaluate $\\int_{0}^{1} x(1 - x)^3 \\, dx$.",
+        "options": [
+          "$\\frac{1}{12}$",
+          "$\\frac{1}{30}$",
+          "$\\frac{1}{4}$",
+          "$\\frac{1}{20}$",
+          "$\\frac{1}{5}$"
+        ],
+        "answer": 3,
+        "explanation": "Let $u = 1 - x$: $\\int _0^1$ $(1 - u)u^3$ $du = [\\frac{u^4}{4} - \\frac{u^5}{5}] = \\frac{1}{4} - \\frac{1}{5} = \\frac{1}{20}$."
+      }
+    ],
+    "Mathematics 2": [
+      {
+        "type_tag": "M2_ADVANCED_C_M9_Q28",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Easy",
+        "question": "Evaluate $\\int_{0}^{\\pi } \\sin x \\, dx$.",
+        "options": [
+          "$0$",
+          "$1$",
+          "$\\pi$",
+          "$2$",
+          "$-2$"
+        ],
+        "answer": 3,
+        "explanation": "$[-\\cos$ x] from 0 to $\\pi = 1 + 1 = 2$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M9_Q29",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Medium",
+        "question": "Evaluate $\\int_{0}^{\\pi /2} \\sin x \\cos x \\, dx$.",
+        "options": [
+          "$1$",
+          "$\\frac{1}{4}$",
+          "$\\pi /4$",
+          "$0$",
+          "$\\frac{1}{2}$"
+        ],
+        "answer": 4,
+        "explanation": "Let $u = \\sin x$: ∫ u $du = \\frac{u^2}{2}$. From 0 to $\\pi /2$: $\\frac{1}{2} - 0 = \\frac{1}{2}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M9_Q30",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Medium",
+        "question": "Find $\\frac{d}{\\}, dx$ [ln(sec x)] at $x = \\pi /4$.",
+        "options": [
+          "$\\sqrt{2}$",
+          "$1$",
+          "$\\frac{1}{2}$",
+          "$0$",
+          "$2$"
+        ],
+        "answer": 1,
+        "explanation": "$\\frac{d}{\\}, dx$ ln(sec $x) = \\tan x$. At $\\pi /4$, $\\tan x = 1$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M9_Q31",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Medium",
+        "question": "If $y = e^{2x} + x^3$, find $\\frac{d^2y}{\\}, dx^2$ at $x = 0$.",
+        "options": [
+          "$2$",
+          "$6$",
+          "$8$",
+          "$0$",
+          "$4$"
+        ],
+        "answer": 4,
+        "explanation": "$y' = 2e^{2x} + 3x^2$, y″ $= 4e^{2x} + 6x$. At $x = 0$: 4."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M9_Q32",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Medium",
+        "question": "Evaluate $\\int_{0}^{1} \\frac{1}{1 + x^2} \\, dx$.",
+        "options": [
+          "$\\pi /2$",
+          "$\\frac{1}{2}$",
+          "$\\ln$ 2",
+          "$\\pi /8$",
+          "$\\pi /4$"
+        ],
+        "answer": 4,
+        "explanation": "$\\int \\frac{1}{1 + x^2} \\, dx$ $= \\arctan x$. From 0 to 1: $\\pi /4$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M9_Q33",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Evaluate $\\int_{0}^{\\pi /4} \\tan^2x \\, dx$.",
+        "options": [
+          "$\\pi /4 - 1$",
+          "$1 - \\pi /4$",
+          "$1 + \\pi /4$",
+          "$\\pi /4$",
+          "$\\frac{1}{2}$"
+        ],
+        "answer": 1,
+        "explanation": "$\\tan^2x = \\sec^2x - 1$. The integral is [tan $x -$ x] from 0 to $\\pi /4 = (1 - \\pi /4) - 0$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M9_Q34",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "In the Maclaurin expansion of $\\cos^2x$, the coefficient of $x^4$ is",
+        "options": [
+          "$\\frac{1}{3}$",
+          "$\\frac{1}{6}$",
+          "$\\frac{1}{12}$",
+          "$\\frac{2}{3}$",
+          "$-\\frac{1}{3}$"
+        ],
+        "answer": 0,
+        "explanation": "$\\cos^2x = \\frac{1 + \\cos 2x}{2}$. $\\cos 2x$ has $x^4$ term $(2x)^\\frac{4}{24} = (\\frac{2}{3})x^4$. Halving: $\\frac{1}{3}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M9_Q35",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Evaluate $\\int_{1}^{e} (\\ln x)^2 \\, dx$.",
+        "options": [
+          "$e - 2$",
+          "$e - 1$",
+          "$2 - e$",
+          "$e + 2$",
+          "$1$"
+        ],
+        "answer": 0,
+        "explanation": "By parts twice: $\\int (\\ln x)^2 \\, dx$ $=$ x(ln $x)^2 - 2x \\ln x + 2x$. From 1 to $e$: $(e - 2e +$ $2e) - (0 - 0 +$ $2) = e - 2$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_C_M9_Q36",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "$\\, \\frac{dy}{\\}, dx + y = e^{-x}$ and $y = 2$ when $x = 0$. Find $y$ when $x = 1$.",
+        "options": [
+          "$\\frac{3}{e}$",
+          "$\\frac{2}{e}$",
+          "$\\frac{1}{e}$",
+          "$3e$",
+          "$2 + e$"
+        ],
+        "answer": 0,
+        "explanation": "The integrating factor is $e^x$: $d\\frac{ye^x}{\\}, dx = 1$, so $ye^x = x + C$. $y(0) = 2$ gives $C = 2$, so $y = (x + 2)e^{-x}$. At $x = 1$: $\\frac{3}{e}$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M9_Q37",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Easy",
+        "question": "$a = (1$, 2, $-1)$ and $b = (3$, 0, 2). Find $a + 2b$.",
+        "options": [
+          "(7, 2, 3)",
+          "(5, 2, 1)",
+          "(4, 2, 1)",
+          "$(-5$, 2, $-5)$",
+          "(7, 2, $-3)$"
+        ],
+        "answer": 0,
+        "explanation": "$2b = (6$, 0, 4). Adding a gives (7, 2, 3)."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M9_Q38",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Easy",
+        "question": "The distance between A(1, 2, 3) and B(4, 6, 3) is",
+        "options": [
+          "$7$",
+          "$5$",
+          "$25$",
+          "$\\sqrt{7}$",
+          "$3$"
+        ],
+        "answer": 1,
+        "explanation": "$AB = (3$, 4, 0), with magnitude $√(9 +$ $16) = 5$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M9_Q39",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Medium",
+        "question": "The line $r = (0$, 1, $2) +$ t(1, 1, $-1)$ passes through the point with $y = 4$. That point is",
+        "options": [
+          "(1, 2, 1)",
+          "(2, 3, 0)",
+          "(4, 5, $-2)$",
+          "(3, 3, $-1)$",
+          "(3, 4, $-1)$"
+        ],
+        "answer": 4,
+        "explanation": "$1 + t = 4$ gives $t = 3$, so the point is (3, 4, $2 -$ $3) = (3$, 4, $-1)$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M9_Q40",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Medium",
+        "question": "Find the cosine of the angle between the vectors (2, $-2$, 1) and (2, 3, 6).",
+        "options": [
+          "$\\frac{4}{7}$",
+          "$\\frac{4}{9}$",
+          "$\\frac{2}{21}$",
+          "$\\frac{4}{21}$",
+          "$\\frac{1}{21}$"
+        ],
+        "answer": 3,
+        "explanation": "Dot product $= 4 - 6 + 6 = 4$. Magnitudes 3 and 7. $\\cos \\theta = \\frac{4}{21}$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M9_Q41",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Medium",
+        "question": "The perpendicular distance from the point (1, 1, 1) to the plane $x + 2y - 2z = 9$ is",
+        "options": [
+          "$\\frac{1}{3}$",
+          "$\\frac{8}{9}$",
+          "$\\frac{8}{3}$",
+          "$8$",
+          "$3$"
+        ],
+        "answer": 2,
+        "explanation": "Distance $= |1 + 2 - 2 - 9|/√(1 + 4 +$ $4) = \\frac{8}{3}$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M9_Q42",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Medium",
+        "question": "The triangle with vertices A(1, 0, 1), B(2, 2, 1) and C(1, 3, 3) has area",
+        "options": [
+          "$\\sqrt{29}$",
+          "$\\sqrt{29}/2$",
+          "$\\sqrt{13}/2$",
+          "$\\frac{29}{2}$",
+          "$\\sqrt{58}$"
+        ],
+        "answer": 1,
+        "explanation": "$AB = (1$, 2, 0), $AC = (0$, 3, 2). $AB \\times AC = (4$, $-2$, 3), magnitude $\\sqrt{29}$. $Area = \\sqrt{29}/2$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M9_Q43",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The point on the line $r = (1$, 0, $2) +$ t(1, 2, $-1)$ that is closest to P(3, 2, 0) is",
+        "options": [
+          "(1, 0, 2)",
+          "$(\\frac{7}{3}, \\frac{8}{3}, \\frac{2}{3})$",
+          "(2, 2, 1)",
+          "(3, 4, 0)",
+          "$(\\frac{5}{3}, \\frac{4}{3}, \\frac{4}{3})$"
+        ],
+        "answer": 1,
+        "explanation": "For $F = (1 + t$, $2t$, $2 -$ t), $PF = (t - 2$, $2t - 2$, $2 -$ t). $PF \\cdot (1$, 2, $-1) = 6t - 8 = 0$, so $t = \\frac{4}{3}$ and $F = (\\frac{7}{3}$, $\\frac{8}{3}$, $\\frac{2}{3})$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M9_Q44",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The volume of the parallelepiped with edges $a = (1$, 1, 0), $b = (0$, 1, 1) and $c = (1$, 0, 1) is",
+        "options": [
+          "$1$",
+          "$3$",
+          "$2$",
+          "$0$",
+          "$4$"
+        ],
+        "answer": 2,
+        "explanation": "$b \\times c = (1$, 1, $-1)$. $a \\cdot (b \\times$ $c) = 1 + 1 + 0 = 2$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M9_Q45",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The plane containing the point (1, 0, 0) and the line $r = (0$, 1, $0) +$ t(1, 1, 1) has equation",
+        "options": [
+          "$x + y - 2z = 1$",
+          "$x + y + 2z = 1$",
+          "$x - y - 2z = 1$",
+          "$x + y - 2z = 0$",
+          "$2x + y - z = 2$"
+        ],
+        "answer": 0,
+        "explanation": "The direction is (1, 1, 1) and a second vector in the plane is (0, 1, $0) - (1$, 0, $0) = (-1$, 1, 0). The normal is (1, 1, $1) \\times (-1$, 1, $0) = (-1$, $-1$, 2). The plane is $x + y - 2z = 1$ (check: (1, 0, 0) and (0, 1, 0) both give 1)."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M9_Q46",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Easy",
+        "question": "Simplify $i^{47}$.",
+        "options": [
+          "$i$",
+          "$1$",
+          "$-i$",
+          "$-1$",
+          "$47i$"
+        ],
+        "answer": 2,
+        "explanation": "$i^4 = 1$, so $i^{47} = i^{44} \\times i^3 = i^3 = -i$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M9_Q47",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Medium",
+        "question": "If $A =$ $\\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix}$, then $A^2$ is",
+        "options": [
+          "$\\begin{pmatrix} 4 & 9 \\\\ 1 & 4 \\end{pmatrix}$",
+          "$\\begin{pmatrix} 7 & 12 \\\\ 4 & 8 \\end{pmatrix}$",
+          "$\\begin{pmatrix} 5 & 6 \\\\ 2 & 4 \\end{pmatrix}$",
+          "$\\begin{pmatrix} 7 & 12 \\\\ 4 & 7 \\end{pmatrix}$",
+          "$\\begin{pmatrix} 4 & 6 \\\\ 2 & 4 \\end{pmatrix}$"
+        ],
+        "answer": 3,
+        "explanation": "$Row \\times column$: $(2 \\cdot 2 + 3 \\cdot 1$, $2 \\cdot 3 + 3 \\cdot 2$; $1 \\cdot 2 + 2 \\cdot 1$, $1 \\cdot 3 + 2 \\cdot 2) = (7$, 12; 4, 7)."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M9_Q48",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Medium",
+        "question": "The solutions of $z^2 + 2z + 10 = 0$ are",
+        "options": [
+          "$1 \\pm 3i$",
+          "$-1 \\pm 9i$",
+          "$-1 \\pm i\\sqrt{11}$",
+          "$-2 \\pm 3i$",
+          "$-1 \\pm 3i$"
+        ],
+        "answer": 4,
+        "explanation": "$(z + 1)^2 = -9$, so $z + 1 = \\pm 3i$ and $z = -1 \\pm 3i$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M9_Q49",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Medium",
+        "question": "Simplify $(5 +$ 5i)/(1 $+$ 2i).",
+        "options": [
+          "$3 + i$",
+          "$1 - i$",
+          "$3 - i$",
+          "$3 - 5i$",
+          "$15 - 5i$"
+        ],
+        "answer": 2,
+        "explanation": "Multiply top and bottom by $(1 -$ 2i): $(5 +$ 5i)(1 $- 2i)/5 = \\frac{5 - 10i + 5i + 10}{5} = \\frac{15 - 5i}{5} = 3 - i$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M9_Q50",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Medium",
+        "question": "If $z = 3 + 4i$, then $z^2$ equals",
+        "options": [
+          "$7 + 24i$",
+          "$-7 - 24i$",
+          "$9 + 16i$",
+          "$-7 + 24i$",
+          "$25$"
+        ],
+        "answer": 3,
+        "explanation": "$(3 + 4i)^2 = 9 + 24i + 16i^2 = -7 + 24i$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M9_Q51",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Hard",
+        "question": "The matrix $\\begin{pmatrix} 3 & k \\\\ 1 & 4 \\end{pmatrix}$ has an eigenvalue 5. Find $k$.",
+        "options": [
+          "$1$",
+          "$2$",
+          "$3$",
+          "$5$",
+          "$6$"
+        ],
+        "answer": 1,
+        "explanation": "det(A $-$ $5I) = (3 -$ $5)(4 -$ $5) - k = 2 - k = 0$, so $k = 2$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M9_Q52",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Hard",
+        "question": "One root of $z^4 = -4$ is $1 + i$. The other three roots are",
+        "options": [
+          "$1 - i, -1 + i and -1 - i$",
+          "$-1 - i$, $2i$ and $-2i$",
+          "$1 - i, i\\sqrt{2} and -i\\sqrt{2}$",
+          "$-1 + i, -1 - i and 2$",
+          "$1 - i, 1 + 2i and -1$"
+        ],
+        "answer": 0,
+        "explanation": "$(1 + i)^2 = 2i$ and $(2i)^2 = -4$. The four roots are equally spaced by $90^\\circ$ on a circle of radius $\\sqrt{2}$: $1 + i$, $-1 + i$, $-1 - i$, $1 - i$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M9_Q53",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Hard",
+        "question": "$M =$ $\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$ represents a rotation of $90^\\circ$ anticlockwise. $M^{2026}$ equals",
+        "options": [
+          "I",
+          "$M$",
+          "$-I$",
+          "$-M$",
+          "$0$"
+        ],
+        "answer": 2,
+        "explanation": "$M^4 =$ I. $2026 = 4 \\times 506 + 2$, so $M^{2026} = M^2 =$ $\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix}$ $= -I$."
+      },
+      {
+        "type_tag": "M2_MATRICES_C_M9_Q54",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex",
+        "difficulty": "Hard",
+        "question": "The matrix $\\begin{pmatrix} 1 & 0 & 2 \\\\ 0 & 1 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}$ has an inverse. The entry in row 1, column 3 of the inverse is",
+        "options": [
+          "$2$",
+          "$-1$",
+          "$1$",
+          "$-2$",
+          "$0$"
+        ],
+        "answer": 3,
+        "explanation": "Solving $A \\cdot B =$ I for the unit upper triangular matrix gives $B =$ $\\begin{pmatrix} 1 & 0 & -2 \\\\ 0 & 1 & -1 \\\\ 0 & 0 & 1 \\end{pmatrix}$. The (1, 3) entry is $-2$."
+      }
+    ],
+    "Physics": [
+      {
+        "type_tag": "PHY_MECHANICS_M9_Q55",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Easy",
+        "question": "A car travels at 72 $km/h$. Its speed in $m/s$ is",
+        "options": [
+          "$72 m/s$",
+          "$20 m/s$",
+          "$259 m/s$",
+          "$7.2 m/s$",
+          "$2 m/s$"
+        ],
+        "answer": 1,
+        "explanation": "72 $km/h = 72$ 000 $m/3600$ $s = 20 m/s$."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M9_Q56",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Easy",
+        "question": "The gravitational field strength on the Moon is 1.6 $N/kg$. The weight of a 60 kg astronaut there is",
+        "options": [
+          "600 N",
+          "96 N",
+          "60 N",
+          "9.6 N",
+          "37.5 N"
+        ],
+        "answer": 1,
+        "explanation": "$W = mg = 60 \\times 1.6 = 96$ N."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M9_Q57",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Medium",
+        "question": "A 5 kg object falls freely through 8 m from rest. Its kinetic energy at the end is",
+        "options": [
+          "400 J",
+          "40 J",
+          "200 J",
+          "800 J",
+          "4000 J"
+        ],
+        "answer": 0,
+        "explanation": "Gain in $KE = loss$ in $GPE = mgh = 5 \\times 10 \\times 8 = 400$ J."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M9_Q58",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Medium",
+        "question": "A 10 kg block rests on a smooth $30^\\circ$ slope and is held by a force acting up and parallel to the slope. The force needed is",
+        "options": [
+          "100 N",
+          "87 N",
+          "50 N",
+          "25 N",
+          "500 N"
+        ],
+        "answer": 2,
+        "explanation": "$F = mg \\sin 30^\\circ = 10 \\times 10 \\times 0.5 = 50$ N."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M9_Q59",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Medium",
+        "question": "A 1000 kg car accelerates from rest to 30 $m/s$ in 10 s. The average power developed is",
+        "options": [
+          "90 kW",
+          "450 kW",
+          "4.5 kW",
+          "22.5 kW",
+          "45 kW"
+        ],
+        "answer": 4,
+        "explanation": "KE gained $=$ ½ $\\times 1000 \\times 900 = 450$ 000 J. Power $= 450 \\frac{000}{10} = 45$ 000 W."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M9_Q60",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Medium",
+        "question": "A couple consists of two forces of 15 N, equal and opposite, acting along parallel lines 0.40 m apart. The moment of the couple is",
+        "options": [
+          "12 N m",
+          "3 N m",
+          "60 N m",
+          "6 N m",
+          "$0$"
+        ],
+        "answer": 3,
+        "explanation": "Moment of a couple $= force \\times perpendicular$ distance $= 15 \\times 0.40 = 6$ N m."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M9_Q61",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A 2 kg block rests on a rough horizontal floor $(\\mu =$ 0.5). A 10 N force acts at $53^\\circ$ above the horizontal. (Take $\\sin 53^\\circ = 0.8$ and $\\cos 53^\\circ =$ 0.6.) The acceleration of the block is",
+        "options": [
+          "$1 m/s^2$",
+          "zero",
+          "$2 m/s^2$",
+          "$3 m/s^2$",
+          "$4 m/s^2$"
+        ],
+        "answer": 1,
+        "explanation": "Vertical: $N = 20 - 8 = 12$ N, so friction (max) $= 0.5 \\times 12 = 6$ N. Horizontal $pull = 10 \\times 0.6 = 6$ N. They balance, so $a = 0$."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M9_Q62",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A pendulum bob on a 2.0 m string is released from rest with the string at $60^\\circ$ to the vertical. Its speed at the lowest point is",
+        "options": [
+          "$2\\sqrt{5} m/s$",
+          "$\\sqrt{10} m/s$",
+          "$4 m/s$",
+          "$2\\sqrt{10} m/s$",
+          "$5 m/s$"
+        ],
+        "answer": 0,
+        "explanation": "Height fallen $=$ $L(1 - \\cos 60^\\circ) = 2 \\times 0.5 = 1.0$ m. $v^2 = 2gh = 20$, so $v = \\sqrt{20} = 2\\sqrt{5} m/s$."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M9_Q63",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A satellite in a circular orbit has kinetic energy $2 \\times 10^9$ J. Its total (kinetic $+ gravitational$ potential) energy is",
+        "options": [
+          "$+2 \\times 10^9 J$",
+          "$-4 \\times 10^9 J$",
+          "$-2 \\times 10^9 J$",
+          "$+4 \\times 10^9 J$",
+          "$0$"
+        ],
+        "answer": 2,
+        "explanation": "For a circular orbit $KE = \\frac{GMm}{2r}$ and $GPE = -\\frac{GMm}{r}$. The total is $-\\frac{GMm}{2r} = -KE =$ −$2 \\times 10^9$ J."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M9_Q64",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Easy",
+        "question": "A current of 2.0 A flows through a 5.0 Ω resistor. The power dissipated is",
+        "options": [
+          "10 W",
+          "40 W",
+          "20 W",
+          "100 W",
+          "4 W"
+        ],
+        "answer": 2,
+        "explanation": "$P = I^2R = 4 \\times 5 = 20$ W."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M9_Q65",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Medium",
+        "question": "A 12 Ω and a 4 Ω resistor are connected in parallel. Their combined resistance is",
+        "options": [
+          "16 Ω",
+          "8 Ω",
+          "2.4 Ω",
+          "6 Ω",
+          "3 Ω"
+        ],
+        "answer": 4,
+        "explanation": "$R = (12 \\times$ 4)/(12 $+$ $4) = \\frac{48}{16} = 3$ Ω."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M9_Q66",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Medium",
+        "question": "A transverse wave has wavelength 0.40 m and period 0.050 s. Its speed is",
+        "options": [
+          "$0.8 m/s$",
+          "$2 m/s$",
+          "$80 m/s$",
+          "$8 m/s$",
+          "$20 m/s$"
+        ],
+        "answer": 3,
+        "explanation": "$v = \\lambda /T = \\frac{0.40}{0.050} = 8 m/s$."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M9_Q67",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Medium",
+        "question": "An object is 15 cm from a converging lens of focal length 10 cm. The image distance is",
+        "options": [
+          "6 cm",
+          "5 cm",
+          "25 cm",
+          "30 cm",
+          "$-30$ cm"
+        ],
+        "answer": 3,
+        "explanation": "$\\frac{1}{v} = \\frac{1}{10} - \\frac{1}{15} = \\frac{1}{30}$, so $v = 30$ cm (real image)."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M9_Q68",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Medium",
+        "question": "A straight wire of length 0.25 m carries 6.0 A at right angles to a uniform field of 0.40 T. The force on the wire is",
+        "options": [
+          "0.06 N",
+          "6.0 N",
+          "0.60 N",
+          "1.5 N",
+          "0.15 N"
+        ],
+        "answer": 2,
+        "explanation": "$F = BIL = 0.40 \\times 6.0 \\times 0.25 = 0.60$ N."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M9_Q69",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A 4 Ω and a 12 Ω resistor in parallel are connected in series with a 3 Ω resistor across a 12 V supply of negligible internal resistance. The power dissipated in the parallel pair is",
+        "options": [
+          "6 W",
+          "24 W",
+          "8 W",
+          "12 W",
+          "36 W"
+        ],
+        "answer": 3,
+        "explanation": "Parallel $pair = 3$ Ω, total $= 6$ Ω, $I = 2$ A. Voltage across the $pair = 2 \\times 3 = 6$ V. $P = \\frac{V^2}{R} = \\frac{36}{3} = 12$ W."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M9_Q70",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "In a double-slit experiment the slit separation is 0.30 mm, the screen is 1.5 m away and the fringe spacing is 3.0 mm. The wavelength is",
+        "options": [
+          "$6.0 \\times 10^{-7} m$",
+          "$6.0 \\times 10^{-6} m$",
+          "$1.5 \\times 10^{-7} m$",
+          "$3.0 \\times 10^{-7} m$",
+          "$6.0 \\times 10^{-8} m$"
+        ],
+        "answer": 0,
+        "explanation": "Fringe spacing $s = \\lambda \\frac{D}{d}$, so $\\lambda = \\frac{sd}{D} =$ ($3.0 \\times 10^{-3}$ $\\times$ $0.30 \\times 10^{-3}$)/1.5 $=$ $6.0 \\times 10^{-7}$ m."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M9_Q71",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A charged particle with $q/m =$ $1.0 \\times 10^8$ $C/kg$ moves in a circle in a uniform magnetic field of 0.20 T. (Take $\\pi =$ 3.14.) The frequency of its circular motion is approximately",
+        "options": [
+          "$2.0 \\times 10^7 \\text{Hz}$",
+          "$1.0 \\times 10^7 \\text{Hz}$",
+          "$3.2 \\times 10^7 \\text{Hz}$",
+          "$3.2 \\times 10^6 \\text{Hz}$",
+          "$1.6 \\times 10^6 \\text{Hz}$"
+        ],
+        "answer": 3,
+        "explanation": "$f = (q/m)\\frac{B}{2\\pi } =$ ($1.0 \\times 10^8$ $\\times$ 0.20)/(2 $\\times$ 3.14) $\\approx$ $3.2 \\times 10^6$ Hz (independent of speed)."
+      },
+      {
+        "type_tag": "PHY_ELECTRICIT_M9_Q72",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "Unpolarised light of intensity $I_0$ passes through a polarising filter and then through a second filter whose axis is at $60^\\circ$ to the first. The final intensity is",
+        "options": [
+          "$I_\\frac{0}{8}$",
+          "$I_\\frac{0}{4}$",
+          "$I_\\frac{0}{2}$",
+          "$3I_\\frac{0}{8}$",
+          "$I_\\frac{0}{16}$"
+        ],
+        "answer": 0,
+        "explanation": "The first filter halves the intensity: $I_\\frac{0}{2}$. Malus's law: $I = (I_\\frac{0}{2})\\cos^260^\\circ = (I_\\frac{0}{2})(\\frac{1}{4}) = I_\\frac{0}{8}$."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M9_Q73",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Easy",
+        "question": "A temperature of 27 $^\\circC$ is equal to",
+        "options": [
+          "246 K",
+          "300 K",
+          "27 K",
+          "273 K",
+          "327 K"
+        ],
+        "answer": 1,
+        "explanation": "$T(K) = \\theta (^\\circC) + 273 = 300$ K."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M9_Q74",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Medium",
+        "question": "A fixed mass of gas has volume 2.0 $dm^3$ at 300 K and constant pressure. It is heated to 450 K. The new volume is",
+        "options": [
+          "$1.3 \\text{dm}^3$",
+          "$3.0 \\text{dm}^3$",
+          "$4.5 \\text{dm}^3$",
+          "$2.0 \\text{dm}^3$",
+          "$6.0 \\text{dm}^3$"
+        ],
+        "answer": 1,
+        "explanation": "Charles's law: $V \\propto T$, so $V = 2.0 \\times \\frac{450}{300} = 3.0 dm^3$."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M9_Q75",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Medium",
+        "question": "A 70 kg person weighs 700 N at the Earth's surface. Their weight at a height equal to the Earth's radius above the surface is",
+        "options": [
+          "175 N",
+          "350 N",
+          "700 N",
+          "87.5 N",
+          "233 N"
+        ],
+        "answer": 0,
+        "explanation": "The distance from the centre doubles, so the field falls to $\\frac{g}{4}$. Weight $= \\frac{700}{4} = 175$ N."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M9_Q76",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Medium",
+        "question": "The plates of a parallel plate capacitor each have their area doubled and their separation halved. The capacitance changes from C to",
+        "options": [
+          "C",
+          "2C",
+          "$\\frac{C}{4}$",
+          "8C",
+          "4C"
+        ],
+        "answer": 4,
+        "explanation": "$C = \\varepsilon _\\frac{0A}{d}$. Doubling A and halving $d$ multiplies C by $2 \\times 2 = 4$."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M9_Q77",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Medium",
+        "question": "A radioactive sample initially contains 80 g of an isotope. After three half-lives the mass of the isotope left is",
+        "options": [
+          "40 g",
+          "20 g",
+          "26.7 g",
+          "5 g",
+          "10 g"
+        ],
+        "answer": 4,
+        "explanation": "$80 \\to 40 \\to 20 \\to 10$ g."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M9_Q78",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Medium",
+        "question": "How much energy is needed to raise the temperature of a 0.40 kg copper block from 20 $^\\circC$ to 30 $^\\circC$? $(c = 400$ J $kg^{-1} K^{-1})$",
+        "options": [
+          "160 J",
+          "1600 J",
+          "16 000 J",
+          "400 J",
+          "8000 J"
+        ],
+        "answer": 1,
+        "explanation": "$Q = mc\\Delta T = 0.40 \\times 400 \\times 10 = 1600$ J."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M9_Q79",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Hard",
+        "question": "A planet has radius $3.2 \\times 10^6$ m and surface gravitational field strength 5.0 $N/kg$. The escape speed from its surface is approximately",
+        "options": [
+          "$3.2 \\times 10^3 m/s$",
+          "$8.0 \\times 10^3 m/s$",
+          "$5.7 \\times 10^3 m/s$",
+          "$1.1 \\times 10^4 m/s$",
+          "$1.6 \\times 10^7 m/s$"
+        ],
+        "answer": 2,
+        "explanation": "$v = \\sqrt{2gR} = √(2 \\times 5.0 \\times$ $3.2 \\times 10^6$) $=$ √($3.2 \\times 10^7$) $\\approx$ $5.7 \\times 10^3$ $m/s$."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M9_Q80",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Hard",
+        "question": "$A$ +1.0 μC charge is moved from 0.30 m to 0.10 m from a fixed +2.0 μC point charge. $(k =$ $9 \\times 10^9$ N $m^2 C^{-2}.)$ The work done on the charge is",
+        "options": [
+          "0.12 J",
+          "0.06 J",
+          "0.18 J",
+          "0.24 J",
+          "1.2 J"
+        ],
+        "answer": 0,
+        "explanation": "$\\Delta V = kQ(\\frac{1}{r}_2 - \\frac{1}{r}_1) =$ $9 \\times 10^9$ $\\times$ $2 \\times 10^{-6}$ $\\times (10 -$ 3.33) $=$ $1.2 \\times 10^5$ V. $W = q\\Delta V =$ $1.0 \\times 10^{-6}$ $\\times$ $1.2 \\times 10^5$ $= 0.12$ J."
+      },
+      {
+        "type_tag": "PHY_THERMAL_FI_M9_Q81",
+        "module": "Physics",
+        "topic": "Thermal & Fields",
+        "difficulty": "Hard",
+        "question": "A fossil contains 25% of the $carbon-14$ found in living tissue. The half-life of $carbon-14$ is 5730 years. The age of the fossil is",
+        "options": [
+          "5730 years",
+          "17 190 years",
+          "22 920 years",
+          "2865 years",
+          "11 460 years"
+        ],
+        "answer": 4,
+        "explanation": "25% $= (\\frac{1}{2})^2$, so two half-lives have passed: $2 \\times 5730 = 11$ 460 years."
+      }
+    ],
+    "Chemistry": [
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M9_Q82",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Easy",
+        "question": "How many neutrons are there in an atom of $^{56}Fe$? $(Z =$ 26)",
+        "options": [
+          "$26$",
+          "$30$",
+          "$56$",
+          "$82$",
+          "$28$"
+        ],
+        "answer": 1,
+        "explanation": "Neutrons $= mass$ number $- atomic$ number $= 56 - 26 = 30$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M9_Q83",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Easy",
+        "question": "The formula of aluminium oxide is",
+        "options": [
+          "AlO",
+          "$Al_3O_2$",
+          "$Al_2O_3$",
+          "$AlO_3$",
+          "$Al_2O$"
+        ],
+        "answer": 2,
+        "explanation": "$Al^{3+}$ and $O^{2-}$: to balance charges, $2 \\times (+3) = 3 \\times (-2)$, giving $Al_2O_3$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M9_Q84",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Medium",
+        "question": "A hydrocarbon contains 2.4 g of carbon and 0.40 g of hydrogen. $(A_r$: $C = 12$, $H =$ 1.) Its empirical formula is",
+        "options": [
+          "CH",
+          "$CH_3$",
+          "$CH_2$",
+          "$C_2H_3$",
+          "$C_2H_5$"
+        ],
+        "answer": 2,
+        "explanation": "C: $\\frac{2.4}{12} = 0.20$ mol. $H$: $\\frac{0.40}{1} = 0.40$ mol. Ratio 1 : 2, so $CH_2$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M9_Q85",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Medium",
+        "question": "What is the mass of $1.2 \\times 10^{23}$ molecules of oxygen, $O_2$? $(N_A =$ $6.0 \\times 10^{23}$ $mol^{-1}$, $A_r$ of $O =$ 16)",
+        "options": [
+          "6.4 g",
+          "3.2 g",
+          "12.8 g",
+          "0.2 g",
+          "64 g"
+        ],
+        "answer": 0,
+        "explanation": "$n =$ $1.2 \\times 10^{23}$/$6.0 \\times 10^{23}$ $= 0.20$ mol. $Mass = 0.20 \\times 32 = 6.4$ g."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M9_Q86",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Medium",
+        "question": "Which of these atoms has the smallest atomic radius?",
+        "options": [
+          "Na",
+          "Mg",
+          "Al",
+          "Si",
+          "K"
+        ],
+        "answer": 3,
+        "explanation": "Across period 3 the nuclear charge increases while shielding stays about the same, so the radius decreases: Si is smallest of Na, Mg, Al, Si. K is in period 4 and is larger."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M9_Q87",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Medium",
+        "question": "Which compound can form hydrogen bonds with water molecules?",
+        "options": [
+          "$CH_3OH$",
+          "$CH_4$",
+          "$CCl_4$",
+          "$C_2H_6$",
+          "$CH_3Cl$"
+        ],
+        "answer": 0,
+        "explanation": "Methanol has an O–H group, with a highly polar bond and lone pairs on oxygen. The others have no $H$ bonded to N, $O$ or $F$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M9_Q88",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Hard",
+        "question": "0.20 mol of an ideal gas is at 300 K and $1.0 \\times 10^5$ Pa. $(R = 8.3$ J $mol^{-1} K^{-1}.)$ The volume is approximately",
+        "options": [
+          "$5.0 \\text{dm}^3$",
+          "$0.50 \\text{dm}^3$",
+          "$50 \\text{dm}^3$",
+          "$5.0 m^3$",
+          "$12 \\text{dm}^3$"
+        ],
+        "answer": 0,
+        "explanation": "$V = \\frac{nRT}{p} =$ (0.20 $\\times 8.3 \\times$ 300)/($1.0 \\times 10^5$) $=$ $4.98 \\times 10^{-3}$ $m^3 \\approx 5.0 dm^3$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M9_Q89",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Hard",
+        "question": "2.4 g of magnesium is added to 100 $cm^3$ of 1.0 mol $dm^{-3}$ hydrochloric acid. $(A_r$ of $Mg = 24$; molar gas volume $= 24 dm^3$ at room temperature and pressure.) The volume of hydrogen formed is",
+        "options": [
+          "$2.4 \\text{dm}^3$",
+          "$0.6 \\text{dm}^3$",
+          "$4.8 \\text{dm}^3$",
+          "$3.6 \\text{dm}^3$",
+          "$1.2 \\text{dm}^3$"
+        ],
+        "answer": 4,
+        "explanation": "n(Mg) $= 0.10$ mol needs 0.20 mol HCl, but only 0.10 mol HCl is present, so HCl is limiting. $Mg + 2HCl \\to MgCl_2 + H_2$ gives 0.050 mol $H_2 = 0.050 \\times 24 = 1.2 dm^3$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_BON_M9_Q90",
+        "module": "Chemistry",
+        "topic": "Atomic & Bonding",
+        "difficulty": "Hard",
+        "question": "The shape of the $ICl_2^-$ ion is",
+        "options": [
+          "bent",
+          "trigonal planar",
+          "$T-shaped$",
+          "tetrahedral",
+          "linear"
+        ],
+        "answer": 4,
+        "explanation": "Iodine has $7 + 1$ (charge) $= 8$ outer electrons: 2 are used in bonds and 6 form three lone pairs. Five pairs give a trigonal bipyramid with the lone pairs in the equatorial plane, so the two Cl atoms are collinear."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M9_Q91",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Easy",
+        "question": "Which change would increase the rate of reaction of marble chips with dilute hydrochloric acid?",
+        "options": [
+          "using a larger lump of marble",
+          "lowering the temperature",
+          "grinding the marble chips into a powder",
+          "diluting the acid",
+          "using fewer acid molecules"
+        ],
+        "answer": 2,
+        "explanation": "Grinding increases the surface area, so more collisions per second occur with the acid."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M9_Q92",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Medium",
+        "question": "0.50 g of a fuel $(M_r =$ 50) is burned and heats 200 g of water by 20 K. $(c = 4.2$ J $g^{-1} K^{-1}.)$ The enthalpy of combustion is approximately",
+        "options": [
+          "$-16.8 \\text{kJ} \\text{mol}^{-1}$",
+          "$-1680 \\text{kJ} \\text{mol}^{-1}$",
+          "$-168 \\text{kJ} \\text{mol}^{-1}$",
+          "$+1680 \\text{kJ} \\text{mol}^{-1}$",
+          "$-3360 \\text{kJ} \\text{mol}^{-1}$"
+        ],
+        "answer": 1,
+        "explanation": "$q = 200 \\times 4.2 \\times 20 = 16$ 800 J. $n = \\frac{0.50}{50} = 0.010$ mol. $\\Delta H = -16 \\frac{800}{0.010} = -1$ 680 000 J $mol^{-1} = -1680$ kJ $mol^{-1}$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M9_Q93",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Medium",
+        "question": "$\\Delta Hf$ values (kJ $mol^{-1})$: $CO_2(g) = -394$, $H_2O(l) = -286$, $C_2H_5OH(l) = -277$. The enthalpy of combustion of ethanol is",
+        "options": [
+          "$+1369 \\text{kJ} \\text{mol}^{-1}$",
+          "$-1923 \\text{kJ} \\text{mol}^{-1}$",
+          "$-1085 \\text{kJ} \\text{mol}^{-1}$",
+          "$-1647 \\text{kJ} \\text{mol}^{-1}$",
+          "$-1369 \\text{kJ} \\text{mol}^{-1}$"
+        ],
+        "answer": 4,
+        "explanation": "$C_2H_5OH + 3O_2 \\to 2CO_2 + 3H_2O$. $\\Delta Hc = [2(-394) + 3(-286)] - (-277) = (-788 -$ $858) + 277 = -1369$ kJ $mol^{-1}$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M9_Q94",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Medium",
+        "question": "1.0 mol of A and 1.0 mol of $B$ are mixed in a 2.0 $dm^3$ vessel. At equilibrium $A + B \\rightleftharpoons C$, 0.50 mol of C is present. $K_c$ is",
+        "options": [
+          "$4 \\text{mol} \\text{dm}^{-3}$",
+          "$4 \\text{mol}^{-1} \\text{dm}^3$",
+          "$0.25 \\text{mol}^{-1} \\text{dm}^3$",
+          "$1.0 \\text{mol}^{-1} \\text{dm}^3$",
+          "$16 \\text{mol}^{-1} \\text{dm}^3$"
+        ],
+        "answer": 1,
+        "explanation": "At equilibrium $n(A) =$ $n(B) = 0.50$ mol and $n(C) = 0.50$ mol, so each is 0.25 mol $dm^{-3}$. $K_c =$ 0.25/(0.25 $\\times$ 0.25) $= 4 mol^{-1} dm^3$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M9_Q95",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Medium",
+        "question": "Water is removed from the equilibrium mixture $CH_3COOH + C_2H_5OH \\rightleftharpoons CH_3COOC_2H_5 + H_2O$. The result is that",
+        "options": [
+          "the position shifts to the left and $K_c$ decreases",
+          "the position shifts to the right and $K_c$ increases",
+          "the position shifts to the left and $K_c$ is unchanged",
+          "the position shifts to the right and $K_c$ is unchanged",
+          "there is no change"
+        ],
+        "answer": 3,
+        "explanation": "Removing a product makes the system oppose the change by forming more product. $K_c$ is constant at fixed temperature."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M9_Q96",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Medium",
+        "question": "The pH of 0.0010 mol $dm^{-3}$ sodium hydroxide at 298 K $(K_w =$ $1.0 \\times 10^{-14}$) is",
+        "options": [
+          "$3$",
+          "$10$",
+          "$12$",
+          "$11$",
+          "$14$"
+        ],
+        "answer": 3,
+        "explanation": "$[OH^-] =$ $1.0 \\times 10^{-3}$, so $pOH = 3$ and $pH = 14 - 3 = 11$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M9_Q97",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Hard",
+        "question": "The half-life of a reaction is 20 minutes whatever the starting concentration. The rate constant is approximately (ln $2 =$ 0.693)",
+        "options": [
+          "$0.069 \\text{min}^{-1}$",
+          "$0.50 \\text{min}^{-1}$",
+          "$0.035 \\text{min}^{-1}$",
+          "$0.20 \\text{min}^{-1}$",
+          "$29 \\text{min}^{-1}$"
+        ],
+        "answer": 2,
+        "explanation": "A constant half-life shows the reaction is first order. $k = \\ln \\frac{2}{t}½ = \\frac{0.693}{20} = 0.035 min^{-1}$."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M9_Q98",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Hard",
+        "question": "A reaction has $\\Delta H = -100$ kJ $mol^{-1}$ and $\\Delta S = -200$ J $K^{-1} mol^{-1}$. It is spontaneous",
+        "options": [
+          "only above 500 K",
+          "only below 500 K",
+          "at all temperatures",
+          "at no temperature",
+          "only below 0.5 K"
+        ],
+        "answer": 1,
+        "explanation": "$\\Delta G = \\Delta H - T\\Delta S = -100$ $000 + 200T < 0$ requires $T < 500$ K."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_M9_Q99",
+        "module": "Chemistry",
+        "topic": "Energetics & Kinetics",
+        "difficulty": "Hard",
+        "question": "$N_2O_4(g) \\rightleftharpoons 2NO_2(g)$. Starting from pure $N_2O_4$, equilibrium is reached when 50% has dissociated at a total pressure of 1.0 atm. $K_p$ is",
+        "options": [
+          "$\\frac{4}{3} \\text{atm}$",
+          "$\\frac{1}{3} \\text{atm}$",
+          "$\\frac{2}{3} \\text{atm}$",
+          "$\\frac{4}{9} \\text{atm}$",
+          "$\\frac{3}{4} \\text{atm}$"
+        ],
+        "answer": 0,
+        "explanation": "Take 1 mol start: $N_2O_4 = 0.5$ mol, $NO_2 = 1.0$ mol, total 1.5 mol. $p(N_2O_4) = \\frac{1}{3}$ atm and $p(NO_2) = \\frac{2}{3}$ atm. $K_p = (\\frac{2}{3})^\\frac{2}{1/3} = \\frac{4}{3}$ atm."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M9_Q100",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Easy",
+        "question": "The molecular formula of hexane is",
+        "options": [
+          "$C_6H_{12}$",
+          "$C_6H_{14}$",
+          "$C_6H_6$",
+          "$C_5H_{12}$",
+          "$C_6H_{16}$"
+        ],
+        "answer": 1,
+        "explanation": "Alkanes have the formula $CₙH_2ₙ₊_2$, so $n = 6$ gives $C_6H_{14}$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M9_Q101",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Medium",
+        "question": "The reaction of propene with bromine is an example of",
+        "options": [
+          "nucleophilic substitution",
+          "electrophilic addition",
+          "free-radical substitution",
+          "electrophilic substitution",
+          "nucleophilic addition"
+        ],
+        "answer": 1,
+        "explanation": "The $\\pi$ bond of the alkene attacks the polarised Br–Br bond, so the bromine acts as an electrophile and adds across the double bond."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M9_Q102",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Medium",
+        "question": "Ethanol is heated with acidified potassium dichromate(VI) and the product is distilled off as soon as it forms. The product is",
+        "options": [
+          "ethanal",
+          "ethanoic acid",
+          "ethene",
+          "ethyl ethanoate",
+          "ethane"
+        ],
+        "answer": 0,
+        "explanation": "Distilling off immediately removes the aldehyde before it can be oxidised further to ethanoic acid (which needs reflux)."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M9_Q103",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Medium",
+        "question": "The repeat unit of poly(propene) is",
+        "options": [
+          "$–CH=CH(CH_3)–$",
+          "$–CH_2–CH_2–CH_2–$",
+          "$–CH_2–CH(CH_3)–$",
+          "$–CH(CH_3)–CH(CH_3)–$",
+          "$–CH_2–C(CH_3)_2–$"
+        ],
+        "answer": 2,
+        "explanation": "Addition polymerisation opens the $C=C$ bond of $CH_2=CH(CH_3)$. The repeat unit is $–CH_2–CH(CH_3)–$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M9_Q104",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Medium",
+        "question": "How many structural isomers have the molecular formula $C_3H_8O$?",
+        "options": [
+          "$2$",
+          "$4$",
+          "$5$",
+          "$1$",
+          "$3$"
+        ],
+        "answer": 4,
+        "explanation": "$Propan-1-ol$, $propan-2-ol$ and methoxyethane (an ether)."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M9_Q105",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "How many chiral centres are there in an open-chain molecule of glucose, $CH_2OH(CHOH)_4CHO$?",
+        "options": [
+          "$3$",
+          "$5$",
+          "$6$",
+          "$2$",
+          "$4$"
+        ],
+        "answer": 4,
+        "explanation": "Carbons 2 to 5, each bonded to four different groups, are chiral. C1 (CHO) and C6 $(CH_2OH)$ are not."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M9_Q106",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "Ethanoyl chloride reacts with which reagent to form ethanamide?",
+        "options": [
+          "ethylamine",
+          "dilute hydrochloric acid",
+          "ethanol",
+          "concentrated ammonia",
+          "aqueous sodium hydroxide"
+        ],
+        "answer": 3,
+        "explanation": "Nucleophilic addition–elimination with $NH_3$ gives $CH_3CONH_2$ and HCl. Ethylamine would give N-ethylethanamide, ethanol an ester and NaOH a carboxylate salt."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M9_Q107",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "The mass spectrum of a haloalkane shows two molecular ion peaks at $m/z$ 108 and 110 of equal height. The halogen is",
+        "options": [
+          "bromine",
+          "chlorine",
+          "iodine",
+          "fluorine",
+          "both chlorine and bromine"
+        ],
+        "answer": 0,
+        "explanation": "$^{79}Br$ and $^{81}Br$ occur in roughly equal amounts, giving $M$ and $M + 2$ peaks of equal height. Chlorine gives a 3 : 1 pattern, and I and $F$ are monoisotopic."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CH_M9_Q108",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "5.00 g of benzene $(M_r =$ 78) is converted to nitrobenzene $(M_r =$ 123) in 60% yield. The mass of nitrobenzene obtained is",
+        "options": [
+          "7.9 g",
+          "3.2 g",
+          "2.8 g",
+          "4.7 g",
+          "6.0 g"
+        ],
+        "answer": 3,
+        "explanation": "$n(C_6H_6) = \\frac{5.00}{78} = 0.0641$ mol. Theoretical $mass = 0.0641 \\times 123 = 7.88$ g. 60% of $this = 4.7$ g."
+      }
+    ],
+    "Biology": [
+      {
+        "type_tag": "BIO_CELL_BIOLO_M9_Q109",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Easy",
+        "question": "In which part of the cell does glycolysis take place?",
+        "options": [
+          "The mitochondrial matrix",
+          "The nucleus",
+          "The cytoplasm",
+          "The inner mitochondrial membrane",
+          "The Golgi apparatus"
+        ],
+        "answer": 2,
+        "explanation": "Glycolysis is catalysed by enzymes dissolved in the cytoplasm and does not need oxygen."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M9_Q110",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Easy",
+        "question": "In a phospholipid bilayer, which part of the molecules forms the hydrophobic core?",
+        "options": [
+          "The phosphate heads",
+          "The glycoprotein chains",
+          "The fatty acid tails",
+          "The cholesterol hydroxyl groups",
+          "The channel proteins"
+        ],
+        "answer": 2,
+        "explanation": "The hydrophilic phosphate heads face the water on either side, while the hydrophobic fatty acid tails face inwards, away from water."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M9_Q111",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Medium",
+        "question": "A cell has an actual diameter of 8 μm. In a drawing it is 4 cm across. The magnification is",
+        "options": [
+          "$\\times 500$",
+          "$\\times 5000$",
+          "$\\times 50$",
+          "$\\times 2000$",
+          "$\\times 0.0002$"
+        ],
+        "answer": 1,
+        "explanation": "4 $cm = 40$ 000 μm. Magnification $= 40 \\frac{000}{8} = 5000$."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M9_Q112",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Medium",
+        "question": "A human cell $(2n =$ 46) has just completed $S$ phase. How many DNA molecules does it contain?",
+        "options": [
+          "$46$",
+          "$23$",
+          "$184$",
+          "$92$",
+          "$69$"
+        ],
+        "answer": 3,
+        "explanation": "DNA has replicated, so each of the 46 chromosomes has two sister chromatids. Each chromatid is one DNA molecule: 92."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M9_Q113",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Medium",
+        "question": "A non-competitive inhibitor is added to an enzyme-catalysed reaction. The effect on $V_max$ and $K_m$ is",
+        "options": [
+          "$V_max$ decreases and $K_m$ is unchanged",
+          "$V_max$ is unchanged and $K_m$ increases",
+          "$V_max and K_m both decrease$",
+          "$V_max$ increases and $K_m$ is unchanged",
+          "$V_max and K_m are both unchanged$"
+        ],
+        "answer": 0,
+        "explanation": "The inhibitor binds away from the active site, reducing the number of functional enzyme molecules (lower $V_max)$ without changing the affinity for substrate (same $K_m)$."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M9_Q114",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Medium",
+        "question": "Energy is released when which bond in ATP is hydrolysed?",
+        "options": [
+          "The bond between adenine and ribose",
+          "The bond between ribose and the first phosphate",
+          "The hydrogen bonds between bases",
+          "The peptide bond",
+          "The bond between the second and third (terminal) phosphate groups"
+        ],
+        "answer": 4,
+        "explanation": "$ATP + H_2O \\to ADP +$ Pᵢ breaks the terminal phosphoanhydride bond, releasing about 30 kJ $mol^{-1}$."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M9_Q115",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "During oxidative phosphorylation, protons flow",
+        "options": [
+          "from the intermembrane space into the matrix, through ATP synthase",
+          "from the matrix into the intermembrane space, through ATP synthase",
+          "from the cytosol into the intermembrane space, through porins",
+          "from the matrix into the cytosol, through Krebs cycle enzymes",
+          "not at all; electrons drive ATP synthase directly"
+        ],
+        "answer": 0,
+        "explanation": "The electron transport chain pumps $H^+$ into the intermembrane space. The gradient drives $H^+$ back into the matrix through ATP synthase, which makes ATP (chemiosmosis)."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M9_Q116",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "How many turns of the Calvin cycle are needed to make one molecule of glucose?",
+        "options": [
+          "$3$",
+          "$6$",
+          "$12$",
+          "$2$",
+          "$1$"
+        ],
+        "answer": 1,
+        "explanation": "Each turn fixes one $CO_2$. Glucose has six carbon atoms, so six turns are needed."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLO_M9_Q117",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "A cell has $2n = 14$. How many bivalents are visible in prophase I of meiosis?",
+        "options": [
+          "$14$",
+          "$28$",
+          "$3$",
+          "$7$",
+          "$21$"
+        ],
+        "answer": 3,
+        "explanation": "Homologous chromosomes pair to form bivalents. 14 chromosomes form 7 pairs."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M9_Q118",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Easy",
+        "question": "Which molecule carries amino acids to the ribosome?",
+        "options": [
+          "mRNA",
+          "rRNA",
+          "DNA",
+          "tRNA",
+          "ATP"
+        ],
+        "answer": 3,
+        "explanation": "Transfer RNA binds a specific amino acid and has an anticodon that pairs with the mRNA codon."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M9_Q119",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Medium",
+        "question": "A heterozygous plant (Aa) is test-crossed with aa. Three offspring are produced. The probability that all three are aa is",
+        "options": [
+          "$\\frac{1}{2}$",
+          "$\\frac{1}{4}$",
+          "$\\frac{3}{8}$",
+          "$\\frac{1}{16}$",
+          "$\\frac{1}{8}$"
+        ],
+        "answer": 4,
+        "explanation": "P(aa) $= \\frac{1}{2}$ for each offspring, so $(\\frac{1}{2})^3 = \\frac{1}{8}$."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M9_Q120",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Medium",
+        "question": "How many of the 64 possible triplet codons code for amino acids?",
+        "options": [
+          "$64$",
+          "$20$",
+          "$61$",
+          "$3$",
+          "$60$"
+        ],
+        "answer": 2,
+        "explanation": "Three of the 64 codons (UAA, UAG, UGA) are stop codons, leaving 61 that specify amino acids."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M9_Q121",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Medium",
+        "question": "Huntington's disease is autosomal dominant. A heterozygous affected person has a child with an unaffected person. The probability that the child is affected is",
+        "options": [
+          "$\\frac{1}{4}$",
+          "$\\frac{3}{4}$",
+          "$0$",
+          "$1$",
+          "$\\frac{1}{2}$"
+        ],
+        "answer": 4,
+        "explanation": "$Hh \\times hh$ gives $\\frac{1}{2}$ Hh (affected) and $\\frac{1}{2}$ hh (unaffected)."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M9_Q122",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Medium",
+        "question": "The deletion of a single base from the middle of a coding sequence most likely causes",
+        "options": [
+          "a silent mutation",
+          "a change in a single amino acid",
+          "a stop codon at that position only",
+          "a frameshift that alters all codons after the deletion",
+          "no change in the protein"
+        ],
+        "answer": 3,
+        "explanation": "Triplets are read from a fixed start, so removing one base shifts the reading frame for every codon downstream."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M9_Q123",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Hard",
+        "question": "Why is the lagging strand synthesised in short fragments?",
+        "options": [
+          "Helicase unwinds only part of the DNA at a time",
+          "DNA polymerase can only extend a 3′ end, so synthesis away from the fork must be discontinuous",
+          "RNA primers cannot bind to the lagging strand",
+          "DNA polymerase works on only one template strand",
+          "DNA ligase breaks the strand into fragments"
+        ],
+        "answer": 1,
+        "explanation": "DNA polymerase adds nucleotides only to a 3′ end, so on the template that runs the other way it must make short Okazaki fragments away from the fork, which ligase later joins."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M9_Q124",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Hard",
+        "question": "Two unaffected parents have an affected daughter. The condition is inherited in the manner of",
+        "options": [
+          "X-linked recessive",
+          "X-linked dominant",
+          "autosomal dominant",
+          "$Y-linked$",
+          "autosomal recessive"
+        ],
+        "answer": 4,
+        "explanation": "Unaffected parents mean the allele is recessive. An affected daughter means the father must carry it too, which rules out X-linked recessive (he would be affected)."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M9_Q125",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Hard",
+        "question": "In a population of 2000 in Hardy–Weinberg equilibrium the frequency of a recessive allele is 0.3. The expected number of homozygous recessive individuals is",
+        "options": [
+          "$90$",
+          "$180$",
+          "$600$",
+          "$360$",
+          "$900$"
+        ],
+        "answer": 1,
+        "explanation": "$q^2 = 0.09$, so 0.09 $\\times 2000 = 180$."
+      },
+      {
+        "type_tag": "BIO_GENETICS_M_M9_Q126",
+        "module": "Biology",
+        "topic": "Genetics & Molecular",
+        "difficulty": "Hard",
+        "question": "The mRNA sequence $5'-AUGAAAUUUUAG-3'$ is translated. How many amino acids are in the polypeptide?",
+        "options": [
+          "$4$",
+          "$3$",
+          "$12$",
+          "$2$",
+          "$5$"
+        ],
+        "answer": 1,
+        "explanation": "The codons are AUG, AAA, UUU, UAG. UAG is a stop codon, so three amino acids are added."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M9_Q127",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Easy",
+        "question": "Which organ secretes insulin?",
+        "options": [
+          "The liver",
+          "The kidney",
+          "The pancreas",
+          "The pituitary gland",
+          "The adrenal gland"
+        ],
+        "answer": 2,
+        "explanation": "Insulin is secreted by the $\\beta$ cells of the islets of Langerhans in the pancreas."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M9_Q128",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Medium",
+        "question": "In the lungs, ventilation and blood flow together maintain",
+        "options": [
+          "a steep concentration gradient for oxygen and carbon dioxide",
+          "a shorter diffusion pathway",
+          "a larger surface area",
+          "a higher temperature",
+          "a lower blood pressure"
+        ],
+        "answer": 0,
+        "explanation": "Ventilation replaces alveolar air and the blood carries gases away, keeping the concentration gradients steep so diffusion continues."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M9_Q129",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Medium",
+        "question": "Which valve prevents blood flowing back from the aorta into the left ventricle?",
+        "options": [
+          "The tricuspid valve",
+          "The bicuspid valve",
+          "The aortic (semilunar) valve",
+          "The pulmonary valve",
+          "The venous valves"
+        ],
+        "answer": 2,
+        "explanation": "The aortic semilunar valve closes when ventricular pressure falls below aortic pressure."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M9_Q130",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Medium",
+        "question": "Producers fix 50 000 kJ $m^{-2} year^{-1}$. Assume 10% of the energy is transferred at each trophic level. The energy reaching secondary consumers is",
+        "options": [
+          "$500 \\text{kJ} m^{-2} year^{-1}$",
+          "$5000 \\text{kJ} m^{-2} year^{-1}$",
+          "$50 \\text{kJ} m^{-2} year^{-1}$",
+          "$50 000 \\text{kJ} m^{-2} year^{-1}$",
+          "$5 \\text{kJ} m^{-2} year^{-1}$"
+        ],
+        "answer": 0,
+        "explanation": "Primary consumers receive 5000 and secondary consumers 10% of that: 500 kJ $m^{-2} year^{-1}$."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M9_Q131",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Medium",
+        "question": "Which hormone raises blood glucose concentration by stimulating the breakdown of glycogen in the liver?",
+        "options": [
+          "Insulin",
+          "ADH",
+          "Thyroxine",
+          "Glucagon",
+          "Aldosterone"
+        ],
+        "answer": 3,
+        "explanation": "Glucagon from the pancreatic $\\alpha$ cells activates glycogenolysis in liver cells."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M9_Q132",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Medium",
+        "question": "Clonal selection means that",
+        "options": [
+          "all $B$ cells divide when any antigen enters the body",
+          "antibodies change shape to fit any new antigen",
+          "T cells make a clone of antibody-secreting cells",
+          "memory cells secrete antibody continuously",
+          "the antigen binds to the $B$ cell with a complementary receptor, which is selected to divide and form a clone"
+        ],
+        "answer": 4,
+        "explanation": "Each $B$ cell has receptors for one antigen. Only the matching $B$ cell is activated, so it divides to form plasma cells and memory cells."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M9_Q133",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "Repolarisation of an axon membrane after the peak of an action potential is mainly due to",
+        "options": [
+          "voltage-gated $K^+$ channels opening so that $K^+$ leaves the axon",
+          "$Na^+$ channels opening wider",
+          "the $Na^+/K^+$ pump alone",
+          "$Ca^{2+}$ entering the axon",
+          "$Cl^-$ leaving the axon"
+        ],
+        "answer": 0,
+        "explanation": "Sodium channels inactivate and voltage-gated potassium channels open, so $K^+$ diffuses out and the inside becomes negative again."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M9_Q134",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "In a mark–release–recapture study, which of these would cause the Lincoln index to overestimate the population size?",
+        "options": [
+          "Marked animals are less likely to be recaptured than unmarked ones",
+          "Marked animals are more easily caught the second time",
+          "Marked animals mix randomly with the rest of the population",
+          "The same total number of animals is caught in both samples",
+          "The study is completed over a short period"
+        ],
+        "answer": 0,
+        "explanation": "$N = \\frac{M \\times n}{m}$. If marked animals avoid recapture, m is smaller than it should be, which makes the estimate of N too large."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_M9_Q135",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "During exercise, rising $CO_2$ lowers blood pH. Chemoreceptors signal the medulla, which increases heart rate by sending impulses along",
+        "options": [
+          "the vagus nerve to the SAN",
+          "the sympathetic nerve to the SAN",
+          "the phrenic nerve to the diaphragm",
+          "the Purkyne fibres directly",
+          "the vagus nerve to the ventricles"
+        ],
+        "answer": 1,
+        "explanation": "Sympathetic impulses to the sinoatrial node increase the rate of pacemaker firing. The vagus (parasympathetic) nerve slows the heart."
+      }
+    ]
+  },
+  "full_mock_10": {
+    "Mathematics 1": [
+      {
+        "type_tag": "M1_ALGEBRA_M10_Q1",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "Find the sum of all real solutions of $2^x + 2^{3-x} = 9$.",
+        "options": [
+          "$0$",
+          "$1$",
+          "$3$",
+          "$6$",
+          "$9$"
+        ],
+        "answer": 2,
+        "explanation": "Let $t = 2^x$: $t + \\frac{8}{t} = 9 \\to t^2 - 9t + 8 = 0 \\to t = 1, 8 \\to x = 0, 3$. Sum $= 3$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M10_Q2",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "The sum of the first n terms of a sequence is $S_n = 3n^2 +$ 2n. The tenth term is",
+        "options": [
+          "$57$",
+          "$61$",
+          "$54$",
+          "$63$",
+          "$59$"
+        ],
+        "answer": 4,
+        "explanation": "$a_{10} = S_{10} - S_9 = 320 - 261 = 59.$"
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M10_Q3",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "When $p(x) = x^3 +$ ax $+ b$ is divided by (x $- 2)$ the remainder is 5, and when divided by (x $+ 1)$ the remainder is −4. Find $p(3)$.",
+        "options": [
+          "$24$",
+          "$27$",
+          "$21$",
+          "$30$",
+          "$18$"
+        ],
+        "answer": 0,
+        "explanation": "$8 + 2a + b = 5 and -1 - a + b = -4 \\to b = a - 3, so 3a = 0: a = 0, b = -3. p(3) = 27 - 3 = 24.$"
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M10_Q4",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "For how many integers n with 1 $\\le n \\le 20$ is $2^n > n^3$?",
+        "options": [
+          "$11$",
+          "$12$",
+          "$13$",
+          "$10$",
+          "$9$"
+        ],
+        "answer": 1,
+        "explanation": "$n = 1$ works; $n = 2$ to 9 fail (e.g. $2^9 = 512 < 729)$; from $n = 10 (1024 > 1000)$ onward all work: 1 $+ 11 = 12$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M10_Q5",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "Given $log_62 = p$, express $log_{12}18$ in terms of p.",
+        "options": [
+          "$\\frac{1 + p}{2 - p}$",
+          "$(2 - p)/p$",
+          "$\\frac{2 + p}{1 + p}$",
+          "$\\frac{2 - p}{1 + p}$",
+          "$2/(1 + p)$"
+        ],
+        "answer": 3,
+        "explanation": "$log_612 = 1 + p; log_618 = 1 + log_63 = 2 - p$. Ratio (2 $- p)/(1 + p)$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M10_Q6",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "Evaluate $\\Sigma (r = 1$ to 20) 1/(r(r $+ 2))$.",
+        "options": [
+          "$\\frac{325}{231}$",
+          "$\\frac{163}{231}$",
+          "$\\frac{325}{462}$",
+          "$\\frac{7}{12}$",
+          "$\\frac{650}{231}$"
+        ],
+        "answer": 2,
+        "explanation": "Telescoping: ½(1 $+$ ½ $- \\frac{1}{21} - \\frac{1}{22}) =$ ½(650/462) $= \\frac{325}{462}$."
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M10_Q7",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "Find the coefficient of $x^3$ in the expansion of (2x $- \\frac{1}{x})^9$.",
+        "options": [
+          "$-5376$",
+          "$5376$",
+          "$-2688$",
+          "$672$",
+          "$-1344$"
+        ],
+        "answer": 0,
+        "explanation": "$k = 3: C(9,3)(2x)^6(-\\frac{1}{x})^3 = 84 \\times 64 \\times (-1) = -5376.$"
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M10_Q8",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "The roots of $x^2 -$ 4x $+ 1 = 0$ are $\\alpha$ and $\\beta$. Find $\\alpha ^4 + \\beta ^4$.",
+        "options": [
+          "$196$",
+          "$192$",
+          "$14$",
+          "$210$",
+          "$194$"
+        ],
+        "answer": 4,
+        "explanation": "$\\alpha ^2 + \\beta ^2 = 16 - 2 = 14; \\alpha ^4 + \\beta ^4 = 196 - 2 = 194.$"
+      },
+      {
+        "type_tag": "M1_ALGEBRA_M10_Q9",
+        "module": "Mathematics 1",
+        "topic": "Algebra",
+        "difficulty": "Hard",
+        "question": "For how many integer values of k is $x^2 -$ 2kx $+ k + 6 > 0$ for every real x?",
+        "options": [
+          "$3$",
+          "$4$",
+          "$5$",
+          "$6$",
+          "$2$"
+        ],
+        "answer": 1,
+        "explanation": "Need $4k^2 -$ 4(k $+ 6) < 0 \\to k^2 - k - 6 < 0 \\to$ −2 $< k < 3$. Integers −1, 0, 1, 2: 4."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_TRIGONOMETRY_M10_Q10",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "How many solutions does sin 2x $=$ cos 3x have in the interval 0 $\\le x < 2\\pi$?",
+        "options": [
+          "$4$",
+          "$5$",
+          "$8$",
+          "$6$",
+          "$7$"
+        ],
+        "answer": 3,
+        "explanation": "sin 2x $= \\sin(\\frac{\\pi}{2} -$ 3x). So $x = \\frac{\\pi}{10} + 2\\pi \\frac{k}{5} (5$ values: $\\frac{\\pi}{10}, \\frac{\\pi}{2}, 9\\pi /10, 13\\pi /10, 17\\pi /10)$ or $x = 3\\pi /2$. Total 6."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_TRIGONOMETRY_M10_Q11",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "A triangle has sides 13, 14 and 15. The length of its shortest altitude is",
+        "options": [
+          "$\\frac{56}{5}$",
+          "$12$",
+          "$\\frac{28}{5}$",
+          "$15$",
+          "$\\frac{84}{13}$"
+        ],
+        "answer": 0,
+        "explanation": "Area 84. Shortest altitude is to the longest side: 2 $\\times \\frac{84}{15} = \\frac{56}{5}$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_TRIGONOMETRY_M10_Q12",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "The circles $x^2 + y^2 = 25$ and $x^2 + y^2 -$ 6x $-$ 8y $= 0$ intersect at two points. The length of their common chord is",
+        "options": [
+          "$10$",
+          "$5$",
+          "$5\\sqrt{3}$",
+          "$5\\sqrt{2}$",
+          "$5\\sqrt{3}/2$"
+        ],
+        "answer": 2,
+        "explanation": "Subtracting gives 6x $+$ 8y $= 25$, at distance 2.5 from the origin. $Half-chord = \\sqrt{25 - 6.25} = 5\\sqrt{3}/2$, chord $= 5\\sqrt{3}$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_TRIGONOMETRY_M10_Q13",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "The acute angle $\\theta$ between the lines 2x $- y = 3$ and $x +$ 3y $= 1$ satisfies tan $\\theta =$",
+        "options": [
+          "$\\frac{1}{7}$",
+          "$\\frac{5}{7}$",
+          "$\\frac{3}{5}$",
+          "$5$",
+          "$7$"
+        ],
+        "answer": 4,
+        "explanation": "$m_1 = 2, m_2 = -\\frac{1}{3}: \\tan \\theta = \\frac{\\frac{7}{3}}{1 - \\frac{2}{3}} = 7.$"
+      },
+      {
+        "type_tag": "M1_GEOMETRY_TRIGONOMETRY_M10_Q14",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "If tan $x = \\frac{1}{2}$, then sin 2x $+$ cos 2x equals",
+        "options": [
+          "$1$",
+          "$\\frac{7}{5}$",
+          "$\\frac{4}{5}$",
+          "$\\frac{3}{5}$",
+          "$\\frac{6}{5}$"
+        ],
+        "answer": 1,
+        "explanation": "$\\sin 2x = 2t/(1 + t^2) = \\frac{4}{5}; \\cos 2x = \\frac{1 - t^2}{1 + t^2} = \\frac{3}{5}. Sum \\frac{7}{5}.$"
+      },
+      {
+        "type_tag": "M1_GEOMETRY_TRIGONOMETRY_M10_Q15",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "The exact value of cos $20^\\circ$ cos $40^\\circ$ cos $80^\\circ$ is",
+        "options": [
+          "$\\frac{1}{4}$",
+          "$\\frac{1}{16}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{1}{8}$",
+          "$\\frac{\\sqrt{3}}{8}$"
+        ],
+        "answer": 3,
+        "explanation": "Multiply by sin $20^\\circ$: sin $20^\\circ$ cos $20^\\circ$ cos $40^\\circ$ cos $80^\\circ \\to$ sin $160^\\circ/8$ sin $20^\\circ = \\frac{1}{8}$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_TRIGONOMETRY_M10_Q16",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "A triangle has sides 3, 5 and 7. Its largest angle is",
+        "options": [
+          "$5\\pi /6$",
+          "$\\frac{\\pi}{2}$",
+          "$2\\pi /3$",
+          "$3\\pi /4$",
+          "$5\\pi /4$"
+        ],
+        "answer": 2,
+        "explanation": "$\\cos C = (9 + 25 - 49)/30 = -\\frac{1}{2} \\to 2\\pi /3.$"
+      },
+      {
+        "type_tag": "M1_GEOMETRY_TRIGONOMETRY_M10_Q17",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "A sector of a circle has perimeter 20 cm. The maximum possible area of the sector is",
+        "options": [
+          "$25 cm^2$",
+          "$50 cm^2$",
+          "$20 cm^2$",
+          "$100 cm^2$",
+          "$10 cm^2$"
+        ],
+        "answer": 0,
+        "explanation": "2r $+ r\\theta = 20$; area $= ½r^2\\theta =$ 10r $- r^2$. Maximum at $r = 5: 25 cm^2$."
+      },
+      {
+        "type_tag": "M1_GEOMETRY_TRIGONOMETRY_M10_Q18",
+        "module": "Mathematics 1",
+        "topic": "Geometry & Trigonometry",
+        "difficulty": "Hard",
+        "question": "The circle passing through (0, 0), (4, 0) and (0, 6) has radius",
+        "options": [
+          "$13$",
+          "$5$",
+          "$2\\sqrt{3}$",
+          "$2\\sqrt{13}$",
+          "$\\sqrt{13}$"
+        ],
+        "answer": 4,
+        "explanation": "Right angle at the origin, so the hypotenuse (4, 0)–(0, 6) is a diameter: $\\frac{\\sqrt{52}}{2} = \\sqrt{13}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_PROBABILITY_M10_Q19",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "Evaluate ∫ from 0 to $\\frac{\\pi}{4}$ of $\\tan^2x$ dx.",
+        "options": [
+          "$\\frac{\\pi}{4}$",
+          "$1 - \\frac{\\pi}{4}$",
+          "$\\frac{\\pi}{4} - 1$",
+          "$1$",
+          "$1 + \\frac{\\pi}{4}$"
+        ],
+        "answer": 1,
+        "explanation": "$\\tan^2x = \\sec^2x - 1: [\\tan x - x]_0^(\\frac{\\pi}{4}) = 1 - \\frac{\\pi}{4}.$"
+      },
+      {
+        "type_tag": "M1_CALCULUS_PROBABILITY_M10_Q20",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "For $x > 1$, the minimum value of $(x^2 +$ 1)/(x $- 1)$ is",
+        "options": [
+          "$4$",
+          "$2\\sqrt{2}$",
+          "$2 + \\sqrt{2}$",
+          "$2 + 2\\sqrt{2}$",
+          "$3 + 2\\sqrt{2}$"
+        ],
+        "answer": 3,
+        "explanation": "$(x^2 +$ 1)/(x $- 1) = x + 1 +$ 2/(x $- 1) = (u +$ 2/u) $+ 2$ with $u = x - 1$. Minimum $2\\sqrt{2} + 2$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_PROBABILITY_M10_Q21",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "The region enclosed by $y = \\sqrt{x}$ and $y = \\frac{x}{2}$ has area",
+        "options": [
+          "$\\frac{2}{3}$",
+          "$\\frac{8}{3}$",
+          "$\\frac{4}{3}$",
+          "$\\frac{16}{3}$",
+          "$\\frac{1}{3}$"
+        ],
+        "answer": 2,
+        "explanation": "Intersect at $x = 0, 4. ∫_0^4(\\sqrt{x} - \\frac{x}{2})dx = \\frac{16}{3} - 4 = \\frac{4}{3}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_PROBABILITY_M10_Q22",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "Two cards are drawn without replacement from a set of 5 red and 3 blue cards. Given that at least one is red, the probability that both are red is",
+        "options": [
+          "$\\frac{2}{5}$",
+          "$\\frac{5}{14}$",
+          "$\\frac{25}{28}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{3}{10}$"
+        ],
+        "answer": 0,
+        "explanation": "$P(RR) =$ (5/8)(4/7) $= \\frac{5}{14}. P( \\ge 1$ red) $= 1 -$ (3/8)(2/7) $= \\frac{25}{28}$. Ratio $= \\frac{2}{5}$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_PROBABILITY_M10_Q23",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "$P(A) = 0.6, P(B$ | A) $= 0.5$ and $P(B$ | A′) $= 0.25$. Find $P(A$ | B).",
+        "options": [
+          "$\\frac{3}{5}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{5}{6}$",
+          "$\\frac{2}{3}$",
+          "$\\frac{3}{4}$"
+        ],
+        "answer": 4,
+        "explanation": "$P(B) = 0.3 + 0.1 = 0.4. P(A | B) = 0.\\frac{3}{0}.4 = \\frac{3}{4}.$"
+      },
+      {
+        "type_tag": "M1_CALCULUS_PROBABILITY_M10_Q24",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "A rectangle has its base on the $x-axis$ and its two upper vertices on $y = 12 - x^2$, symmetrically about the $y-axis$. The maximum area is",
+        "options": [
+          "$16$",
+          "$32$",
+          "$48$",
+          "$24$",
+          "$64$"
+        ],
+        "answer": 1,
+        "explanation": "Area $=$ 2x(12 $- x^2). dA/dx = 24 - 6x^2 = 0 \\to x = 2$: A $= 4 \\times 8 = 32$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_PROBABILITY_M10_Q25",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "Evaluate ∫ from 0 to 1 of $x(1 - x)^5$ dx.",
+        "options": [
+          "$\\frac{1}{30}$",
+          "$\\frac{1}{21}$",
+          "$\\frac{1}{56}$",
+          "$\\frac{1}{42}$",
+          "$\\frac{1}{36}$"
+        ],
+        "answer": 3,
+        "explanation": "$B(2, 6) = 1! 5!/7! = \\frac{1}{42}.$"
+      },
+      {
+        "type_tag": "M1_CALCULUS_PROBABILITY_M10_Q26",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "A particle has velocity $v = 3t^2 -$ 12t $+ 9 (m s^{-1})$ along a line. The total distance travelled between $t = 0$ and $t = 4$ is",
+        "options": [
+          "$12 m$",
+          "$8 m$",
+          "$4 m$",
+          "$16 m$",
+          "$20 m$"
+        ],
+        "answer": 0,
+        "explanation": "$v =$ 3(t $-$ 1)(t $- 3). s = t^3 - 6t^2 +$ 9t: $s(1) = 4, s(3) = 0, s(4) = 4$. Distance $= 4 + 4 + 4 = 12$."
+      },
+      {
+        "type_tag": "M1_CALCULUS_PROBABILITY_M10_Q27",
+        "module": "Mathematics 1",
+        "topic": "Calculus & Probability",
+        "difficulty": "Hard",
+        "question": "The normal to $y = x^3$ at the point (2, 8) meets the $x-axis$ at $x =$",
+        "options": [
+          "$14$",
+          "$50$",
+          "$98$",
+          "$24$",
+          "$74$"
+        ],
+        "answer": 2,
+        "explanation": "Gradient 12, normal gradient −1/12: 0 $- 8 =$ −(x $-$ 2)/12 $\\to x = 98$."
+      }
+    ],
+    "Mathematics 2": [
+      {
+        "type_tag": "M2_ADVANCED_CALCULUS_M10_Q1",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Evaluate ∫ from 0 to $\\frac{\\pi}{2}$ of x cos x dx.",
+        "options": [
+          "$\\frac{\\pi}{2}$",
+          "$\\frac{\\pi}{2} + 1$",
+          "$1 - \\frac{\\pi}{2}$",
+          "$\\pi - 1$",
+          "$\\frac{\\pi}{2} - 1$"
+        ],
+        "answer": 4,
+        "explanation": "By parts: [x sin $x +$ cos $x]_0^(\\frac{\\pi}{2}) = \\frac{\\pi}{2} - 1$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_CALCULUS_M10_Q2",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Evaluate ∫ from −1 to 1 of $1/(x^2 +$ 2x $+ 5)$ dx.",
+        "options": [
+          "$\\frac{\\pi}{4}$",
+          "$\\frac{\\pi}{16}$",
+          "$\\frac{\\pi}{8}$",
+          "$\\frac{\\pi}{2}$",
+          "$\\frac{1}{2}$"
+        ],
+        "answer": 2,
+        "explanation": "Complete the square: (x $+ 1)^2 + 4$. Integral $=$ ½[arctan((x $+$ 1)/2)] $=$ ½ $\\times \\frac{\\pi}{4} = \\frac{\\pi}{8}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_CALCULUS_M10_Q3",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Evaluate the limit as $x \\to 0$ of $(e^(x^2) -$ cos $x)/x^2$.",
+        "options": [
+          "$1$",
+          "$\\frac{3}{2}$",
+          "$\\frac{1}{2}$",
+          "$2$",
+          "$\\frac{5}{2}$"
+        ],
+        "answer": 1,
+        "explanation": "$e^(x^2) \\approx 1 + x^2$, cos x $\\approx 1 - \\frac{x^2}{2}$: difference $\\approx 3x^\\frac{2}{2}$. Limit 3/2."
+      },
+      {
+        "type_tag": "M2_ADVANCED_CALCULUS_M10_Q4",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "The coefficient of $x^3$ in the Maclaurin expansion of $\\ln\\frac{1 + x}{1 - x}$ is",
+        "options": [
+          "$\\frac{5}{6}$",
+          "$\\frac{1}{6}$",
+          "$\\frac{1}{3}$",
+          "$\\frac{7}{6}$",
+          "$\\frac{1}{2}$"
+        ],
+        "answer": 0,
+        "explanation": "(x $- \\frac{x^2}{2} + \\frac{x^3}{3})(1 + x + x^2): x^3$ coefficient $= \\frac{1}{3} - \\frac{1}{2} + 1 = \\frac{5}{6}$."
+      },
+      {
+        "type_tag": "M2_ADVANCED_CALCULUS_M10_Q5",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "The region under $y =$ sin x between $x = 0$ and $x = \\frac{\\pi}{2}$ is rotated through $2\\pi$ about the $x-axis$. The volume is",
+        "options": [
+          "$\\pi ^\\frac{2}{2}$",
+          "$\\frac{\\pi}{2}$",
+          "$\\pi ^\\frac{2}{8}$",
+          "$\\pi ^\\frac{2}{4}$",
+          "$\\frac{\\pi}{4}$"
+        ],
+        "answer": 3,
+        "explanation": "$V = \\pi ∫_0^(\\frac{\\pi}{2}) \\sin^2x dx = \\pi \\times \\frac{\\pi}{4} = \\pi ^\\frac{2}{4}.$"
+      },
+      {
+        "type_tag": "M2_ADVANCED_CALCULUS_M10_Q6",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Solve $dy/dx = xy^2$ with $y = 1$ when $x = 0$. The value of y when $x = 1$ is",
+        "options": [
+          "$1$",
+          "$\\frac{3}{2}$",
+          "e",
+          "$\\frac{1}{2}$",
+          "$2$"
+        ],
+        "answer": 4,
+        "explanation": "$∫dy/y^2 = ∫x dx \\to -\\frac{1}{y} = \\frac{x^2}{2} - 1 \\to y = 2/(2 - x^2). y(1) = 2.$"
+      },
+      {
+        "type_tag": "M2_ADVANCED_CALCULUS_M10_Q7",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "Evaluate ∫ from 1 to e of $x^2$ ln x dx.",
+        "options": [
+          "$(2e^3 - 1)/9$",
+          "$(2e^3 + 1)/9$",
+          "$(e^3 + 1)/9$",
+          "$(e^3 - 1)/3$",
+          "$2e^\\frac{3}{9}$"
+        ],
+        "answer": 1,
+        "explanation": "$[x^3 \\ln \\frac{x}{3} - \\frac{x^3}{9}]_1^e = (\\frac{e^3}{3} - \\frac{e^3}{9}) + \\frac{1}{9} = (2e^3 + 1)/9.$"
+      },
+      {
+        "type_tag": "M2_ADVANCED_CALCULUS_M10_Q8",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "The maximum value of $f(x) = x^2e^{-x}$ for $x \\ge 0$ is",
+        "options": [
+          "$\\frac{2}{e^2}$",
+          "$\\frac{2}{e}$",
+          "$\\frac{4}{e^2}$",
+          "$\\frac{4}{e}$",
+          "$\\frac{1}{e^2}$"
+        ],
+        "answer": 2,
+        "explanation": "$f′ = e^{-x}(2x - x^2) = 0 \\to x = 2: f = 4e^{-2}.$"
+      },
+      {
+        "type_tag": "M2_ADVANCED_CALCULUS_M10_Q9",
+        "module": "Mathematics 2",
+        "topic": "Advanced Calculus",
+        "difficulty": "Hard",
+        "question": "The Newton–Raphson method is applied to $f(x) = x^3 -$ 2x $- 5$ with $x_0 = 2$. The value of $x_1$ is",
+        "options": [
+          "$2.1$",
+          "$2.2$",
+          "$2.0$",
+          "$2.25$",
+          "$1.9$"
+        ],
+        "answer": 0,
+        "explanation": "$f(2) = -1, f′(2) = 10: x_1 = 2 + 0.1 = 2.1.$"
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M10_Q10",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "a $= (2, 1$, −2) and $b = (1$, −4, 8). The cosine of the angle between a and b is",
+        "options": [
+          "$\\frac{2}{3}$",
+          "$\\frac{1}{3}$",
+          "$-\\frac{1}{3}$",
+          "$-\\frac{2}{3}$",
+          "$-\\frac{1}{9}$"
+        ],
+        "answer": 3,
+        "explanation": "$a \\cdot b = 2 - 4 - 16 = -18; |a| = 3, |b| = 9. \\cos \\theta = -\\frac{18}{27} = -\\frac{2}{3}.$"
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M10_Q11",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The distance from the point (2, 3, −1) to the plane 2x $-$ 2y $+ z = 5$ is",
+        "options": [
+          "$3$",
+          "$\\frac{5}{3}$",
+          "$\\frac{8}{3}$",
+          "$\\frac{11}{3}$",
+          "$\\frac{8}{9}$"
+        ],
+        "answer": 2,
+        "explanation": "$|4 - 6 - 1 - 5|/3 = \\frac{8}{3}.$"
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M10_Q12",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The line $r = (2$, −1, 3) $+ t(1, 2$, −1) meets the plane 2x $+ y +$ 3z $= 15$ at the point",
+        "options": [
+          "$(4, 3, 1)$",
+          "$(5, 5, 0)$",
+          "$(2, -1, 3)$",
+          "$(3, 1, 2)$",
+          "$(6, 7, -1)$"
+        ],
+        "answer": 1,
+        "explanation": "$2(2 + t) + (-1 + 2t) + 3(3 - t) = 12 + t = 15 \\to t = 3: (5, 5, 0).$"
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M10_Q13",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "Find the volume of the parallelepiped with edges a $= (1, 2, 3), b = (0, 1, 4), c = (5, 6, 0)$.",
+        "options": [
+          "$24$",
+          "$10$",
+          "$6$",
+          "$0$",
+          "$1$"
+        ],
+        "answer": 4,
+        "explanation": "$det = 1(0 - 24) - 2(0 - 20) + 3(0 - 5) = 1.$"
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M10_Q14",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The distance from the point (1, 1, 1) to the line $r = t(1, 2, 2)$ is",
+        "options": [
+          "$\\frac{\\sqrt{2}}{3}$",
+          "$\\frac{2}{9}$",
+          "$\\frac{\\sqrt{3}}{3}$",
+          "$\\sqrt{2}$",
+          "$2\\sqrt{2}/3$"
+        ],
+        "answer": 0,
+        "explanation": "$|P|^2 = 3; projection^2 = \\frac{25}{9}. Distance^2 = \\frac{2}{9} \\to \\frac{\\sqrt{2}}{3}.$"
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M10_Q15",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The plane through $A(1, 0, 0), B(1, 1, 1)$ and $C(2, 1, 0)$ has equation",
+        "options": [
+          "$x + y + z = 1$",
+          "$x - y - z = 1$",
+          "$x + y - z = 1$",
+          "$x - y + z = 1$",
+          "$-x - y + z = 1$"
+        ],
+        "answer": 3,
+        "explanation": "AB $\\times$ AC $= (0, 1, 1) \\times (1, 1, 0) =$ (−1, 1, −1). Plane $x - y + z = 1$ (check B and C)."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M10_Q16",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The planes 2x $- y +$ 2z $= 3$ and $x +$ 2y $-$ 2z $= 5$ meet at an acute angle $\\theta$. Then cos $\\theta =$",
+        "options": [
+          "$\\frac{2}{9}$",
+          "$\\frac{1}{3}$",
+          "$\\frac{4}{9}$",
+          "$\\frac{2}{3}$",
+          "$\\frac{8}{9}$"
+        ],
+        "answer": 2,
+        "explanation": "$n_1 \\cdot n_2 = 2 - 2 - 4 =$ −4; $|n_1||n_2| = 9$. Acute angle: cos $\\theta = \\frac{4}{9}$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M10_Q17",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The sphere with centre (1, 2, 3) and radius 3 is cut by the plane $z = 1$. The area of the circle of intersection is",
+        "options": [
+          "$9\\pi$",
+          "$5\\pi$",
+          "$4\\pi$",
+          "$3\\pi$",
+          "$\\sqrt{5}\\pi$"
+        ],
+        "answer": 1,
+        "explanation": "Distance from centre to plane $= 2. Radius^2 = 9 - 4 = 5$. Area $5\\pi$."
+      },
+      {
+        "type_tag": "M2_VECTORS_3D_M10_Q18",
+        "module": "Mathematics 2",
+        "topic": "Vectors & 3D",
+        "difficulty": "Hard",
+        "question": "The lines $r = (1, 1, 0) + t(1, 0, 1)$ and $r = (0, 2, k) + s(0, 1, 1)$ intersect. Find k.",
+        "options": [
+          "$0$",
+          "$1$",
+          "$-1$",
+          "$2$",
+          "$-2$"
+        ],
+        "answer": 0,
+        "explanation": "$x: 1 + t = 0 \\to t = -1; y: 1 = 2 + s \\to s = -1; z: t = k + s \\to k = 0.$"
+      },
+      {
+        "type_tag": "M2_MATRICES_COMPLEX_NUMBERS_M10_Q19",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "The roots of $z^3 =$ 8i are plotted in the Argand diagram. The root with a negative imaginary part is",
+        "options": [
+          "$\\sqrt{3} + i$",
+          "$-\\sqrt{3} + i$",
+          "$2$",
+          "$2i$",
+          "$-2i$"
+        ],
+        "answer": 4,
+        "explanation": "$z = 2e^(i(\\frac{\\pi}{6} + 2\\pi \\frac{k}{3})): \\sqrt{3} + i, -\\sqrt{3} + i, -2i.$"
+      },
+      {
+        "type_tag": "M2_MATRICES_COMPLEX_NUMBERS_M10_Q20",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "Find 1/(1 $+ i)^6$.",
+        "options": [
+          "$-\\frac{i}{8}$",
+          "$\\frac{1}{8}$",
+          "$-8i$",
+          "$\\frac{i}{8}$",
+          "$8i$"
+        ],
+        "answer": 3,
+        "explanation": "$(1 + i)^6 = (2i)^3 = -8i. 1/(-8i) = \\frac{i}{8}.$"
+      },
+      {
+        "type_tag": "M2_MATRICES_COMPLEX_NUMBERS_M10_Q21",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "For $M =$ [[2, 1], [1, 2]], the $top-right$ entry of $M^4$ is",
+        "options": [
+          "$41$",
+          "$39$",
+          "$40$",
+          "$80$",
+          "$82$"
+        ],
+        "answer": 2,
+        "explanation": "Eigenvalues 3 and 1: $M^n = ½\\begin{pmatrix} 3^n + 1 & 3^n - 1 \\\\ 3^n - 1 & 3^n + 1 \\end{pmatrix}$. For $n = 4$: ½(81 $- 1) = 40$."
+      },
+      {
+        "type_tag": "M2_MATRICES_COMPLEX_NUMBERS_M10_Q22",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "The determinant of [[1, 2, 3], [2, 3, 4], [3, 4, 6]] is",
+        "options": [
+          "$1$",
+          "$-1$",
+          "$2$",
+          "$0$",
+          "$-2$"
+        ],
+        "answer": 1,
+        "explanation": "$1(18 - 16) - 2(12 - 12) + 3(8 - 9) = 2 - 0 - 3 = -1.$"
+      },
+      {
+        "type_tag": "M2_MATRICES_COMPLEX_NUMBERS_M10_Q23",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "A $=$ [[1, 2], [3, 4]] satisfies $A^2 =$ 5A $+$ 2I. The sum of all four entries of $A^3$ is",
+        "options": [
+          "$290$",
+          "$280$",
+          "$300$",
+          "$189$",
+          "$118$"
+        ],
+        "answer": 0,
+        "explanation": "$A^3 = 27A + 10I = \\begin{pmatrix} 37 & 54 \\\\ 81 & 118 \\end{pmatrix}. Sum = 290.$"
+      },
+      {
+        "type_tag": "M2_MATRICES_COMPLEX_NUMBERS_M10_Q24",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "The matrix [[3, 1], [2, 4]] transforms a triangle of area 6. The area of the image is",
+        "options": [
+          "$10$",
+          "$20$",
+          "$30$",
+          "$36$",
+          "$60$"
+        ],
+        "answer": 4,
+        "explanation": "det $= 12 - 2 = 10$. Area $= 6 \\times 10 = 60$."
+      },
+      {
+        "type_tag": "M2_MATRICES_COMPLEX_NUMBERS_M10_Q25",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "An eigenvector of [[5, −2], [4, −1]] corresponding to its larger eigenvalue is",
+        "options": [
+          "$(1, -1)$",
+          "$(1, 2)$",
+          "$(2, 1)$",
+          "$(1, 1)$",
+          "$(1, 0)$"
+        ],
+        "answer": 3,
+        "explanation": "Trace 4, det 3 $\\to \\lambda = 1, 3$. For $\\lambda = 3$: 2x $-$ 2y $= 0 \\to (1, 1)$."
+      },
+      {
+        "type_tag": "M2_MATRICES_COMPLEX_NUMBERS_M10_Q26",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "Let $\\omega = e^(2\\pi \\frac{i}{5})$. Evaluate |1 $- \\omega |$ · |1 $- \\omega ^2|$ · |1 $- \\omega ^3|$ · |1 $- \\omega ^4|$.",
+        "options": [
+          "$4$",
+          "$6$",
+          "$5$",
+          "$1$",
+          "$24$"
+        ],
+        "answer": 2,
+        "explanation": "The product is $(z^5 -$ 1)/(z $- 1)$ evaluated at $z = 1$, which is 5."
+      },
+      {
+        "type_tag": "M2_MATRICES_COMPLEX_NUMBERS_M10_Q27",
+        "module": "Mathematics 2",
+        "topic": "Matrices & Complex Numbers",
+        "difficulty": "Hard",
+        "question": "Find |1 $+ e^(2\\pi \\frac{i}{3})|$.",
+        "options": [
+          "$0$",
+          "$1$",
+          "$\\sqrt{3}$",
+          "$2$",
+          "$\\frac{1}{2}$"
+        ],
+        "answer": 1,
+        "explanation": "$|1 + e^(i\\theta )| = 2|\\cos(\\theta /2)| = 2 \\cos(\\frac{\\pi}{3}) = 1.$"
+      }
+    ],
+    "Physics": [
+      {
+        "type_tag": "PHY_MECHANICS_M10_Q1",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A 1000 kg car has a constant engine power of 20 kW. The total resistive force is 500 N. At a speed of 10 $m s^{-1}$ its acceleration is",
+        "options": [
+          "$1.5 m s^{-2}$",
+          "$2.0 m s^{-2}$",
+          "$4.0 m s^{-2}$",
+          "$1.0 m s^{-2}$",
+          "$3.0 m s^{-2}$"
+        ],
+        "answer": 0,
+        "explanation": "$F = \\frac{P}{v} = 2000 N. Net = 1500 N, a = 1.5 m s^{-2}.$"
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M10_Q2",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A 3.0 kg block slides from rest down a smooth curved track, falling through 5.0 m, and then moves onto a rough horizontal surface $(\\mu = 0.25)$. The distance it slides on the rough surface before stopping is",
+        "options": [
+          "$5.0 m$",
+          "$12.5 m$",
+          "$20 m$",
+          "$15 m$",
+          "$25 m$"
+        ],
+        "answer": 2,
+        "explanation": "$mgh = \\mu mg d \\to d = h/\\mu = \\frac{5}{0}.25 = 20 m.$"
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M10_Q3",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A car rounds a frictionless banked curve of radius 40 m at 20 $m s^{-1}$ without any sideways force from friction. The angle of banking is",
+        "options": [
+          "$20^\\circ$",
+          "$30^\\circ$",
+          "$60^\\circ$",
+          "$53^\\circ$",
+          "$45^\\circ$"
+        ],
+        "answer": 4,
+        "explanation": "$\\tan \\theta = v^2/(rg) = \\frac{400}{400} = 1 \\to 45^\\circ.$"
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M10_Q4",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A 0.50 kg ball strikes a wall perpendicularly at 4.0 $m s^{-1}$ and rebounds at 3.0 $m s^{-1}$. The contact time is 0.020 s. The average force on the ball is",
+        "options": [
+          "$125 N$",
+          "$175 N$",
+          "$25 N$",
+          "$87.5 N$",
+          "$350 N$"
+        ],
+        "answer": 1,
+        "explanation": "$\\Delta p = 0.5 \\times 7 = 3.5 N s; F = 3.\\frac{5}{0}.02 = 175 N.$"
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M10_Q5",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A simple pendulum has period 2.0 s on Earth (g $= 10 m s^{-2})$. On the Moon (g $= 1.6 m s^{-2})$ its period would be",
+        "options": [
+          "$0.8 s$",
+          "$1.25 s$",
+          "$12.5 s$",
+          "$5.0 s$",
+          "$3.2 s$"
+        ],
+        "answer": 3,
+        "explanation": "$T \\propto \\frac{1}{\\sqrt{g}}: 2 \\times \\sqrt{\\frac{10}{1}.6} = 2 \\times 2.5 = 5.0 s.$"
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M10_Q6",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A stone is thrown horizontally at 12 $m s^{-1}$ from the top of a 45 m cliff. The speed with which it hits the ground is about",
+        "options": [
+          "$12 m s^{-1}$",
+          "$30 m s^{-1}$",
+          "$32 m s^{-1}$",
+          "$36 m s^{-1}$",
+          "$42 m s^{-1}$"
+        ],
+        "answer": 2,
+        "explanation": "$t = 3 s, v_y = 30 m s^{-1}: v = \\sqrt{144 + 900} \\approx 32 m s^{-1}.$"
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M10_Q7",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A 40 N weight hangs from two light strings that make angles of $30^\\circ$ and $60^\\circ$ with the horizontal ceiling on opposite sides. The tension in the string at $60^\\circ$ to the horizontal is about",
+        "options": [
+          "$35 N$",
+          "$20 N$",
+          "$40 N$",
+          "$23 N$",
+          "$69 N$"
+        ],
+        "answer": 0,
+        "explanation": "$T_1cos30^\\circ = T_2cos60^\\circ \\to T_2 = \\sqrt{3} T_1 (T_1$ is the string at $30^\\circ)$. Vertical: $T_1/2 + (\\sqrt{3T}_1)(\\frac{\\sqrt{3}}{2}) = 2T_1 = 40 \\to T_1 = 20, T_2 = 20\\sqrt{3} \\approx 35$ N."
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M10_Q8",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "A 6.0 kg shell at rest explodes into two fragments of mass 2.0 kg and 4.0 kg. The total kinetic energy released is 300 J. The speed of the 2.0 kg fragment is",
+        "options": [
+          "$7.1 m s^{-1}$",
+          "$10 m s^{-1}$",
+          "$20 m s^{-1}$",
+          "$28 m s^{-1}$",
+          "$14 m s^{-1}$"
+        ],
+        "answer": 4,
+        "explanation": "$2v_1 = 4v_2 \\to v_1 = 2v_2. KE: ½(2)(4v_2^2) + ½(4)v_2^2 = 6v_2^2 = 300 \\to v_2^2 = 50, v_1 = \\sqrt{200} \\approx 14 m s^{-1}.$"
+      },
+      {
+        "type_tag": "PHY_MECHANICS_M10_Q9",
+        "module": "Physics",
+        "topic": "Mechanics",
+        "difficulty": "Hard",
+        "question": "(g $= 10 m s^{-2}, R = 6.4 \\times 10^6 m.)$ The increase in gravitational potential energy of a 2.0 kg mass raised from the Earth's surface to a height R above the surface is",
+        "options": [
+          "$3.2 \\times 10^7 J$",
+          "$6.4 \\times 10^7 J$",
+          "$1.28 \\times 10^8 J$",
+          "$6.4 \\times 10^6 J$",
+          "$1.6 \\times 10^7 J$"
+        ],
+        "answer": 1,
+        "explanation": "$\\Delta U = GMm/2R = mgR/2 = 2 \\times 10 \\times 6.4e6/2 = 6.4 \\times 10^7 J.$"
+      },
+      {
+        "type_tag": "PHY_ELECTRICITY_WAVES_M10_Q10",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A 6 $k\\Omega$ and a 12 $k\\Omega$ resistor are in series across a 24 V supply (negligible internal resistance). A voltmeter of resistance 12 $k\\Omega$ is connected across the 12 $k\\Omega$ resistor. It reads",
+        "options": [
+          "$8 V$",
+          "$10 V$",
+          "$14 V$",
+          "$12 V$",
+          "$16 V$"
+        ],
+        "answer": 3,
+        "explanation": "12 $k\\Omega$ ∥ 12 $k\\Omega = 6 k\\Omega$; total 12 $k\\Omega$; I $= 2$ mA; $V = 2$ mA $\\times 6 k\\Omega = 12$ V."
+      },
+      {
+        "type_tag": "PHY_ELECTRICITY_WAVES_M10_Q11",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A 4.0 $\\mu F$ capacitor charged to 90 V is connected across an uncharged 2.0 $\\mu F$ capacitor. The energy lost is",
+        "options": [
+          "$2.7 mJ$",
+          "$10.8 mJ$",
+          "$5.4 mJ$",
+          "$16.2 mJ$",
+          "$8.1 mJ$"
+        ],
+        "answer": 2,
+        "explanation": "$Q = 360 \\mu C$. Final $V = \\frac{360}{6} = 60$ V. Energy: 16.2 mJ $- 10.8$ mJ $= 5.4$ mJ."
+      },
+      {
+        "type_tag": "PHY_ELECTRICITY_WAVES_M10_Q12",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A coil of 200 turns and area 50 $cm^2$ rotates at 50 Hz in a uniform field of 0.20 T. The peak e.m.f. is",
+        "options": [
+          "$63 V$",
+          "$31 V$",
+          "$10 V$",
+          "$126 V$",
+          "$200 V$"
+        ],
+        "answer": 0,
+        "explanation": "$\\varepsilon _0 = NBA\\omega = 200 \\times 0.20 \\times 5.0 \\times 10^{-3} \\times 314 \\approx 63 V.$"
+      },
+      {
+        "type_tag": "PHY_ELECTRICITY_WAVES_M10_Q13",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A 0.40 m wire carries 5.0 A at $30^\\circ$ to a uniform field of 0.20 T. The force on the wire is",
+        "options": [
+          "$0.10 N$",
+          "$0.20 N$",
+          "$0.35 N$",
+          "$0.40 N$",
+          "$0.17 N$"
+        ],
+        "answer": 1,
+        "explanation": "$F = BIL \\sin \\theta = 0.20 \\times 5.0 \\times 0.40 \\times 0.5 = 0.20 N.$"
+      },
+      {
+        "type_tag": "PHY_ELECTRICITY_WAVES_M10_Q14",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A wire of resistance 2.0 $\\Omega$ is stretched uniformly to twice its original length (constant volume and resistivity). Its new resistance is",
+        "options": [
+          "$2.0 \\Omega$",
+          "$4.0 \\Omega$",
+          "$6.0 \\Omega$",
+          "$16 \\Omega$",
+          "$8.0 \\Omega$"
+        ],
+        "answer": 4,
+        "explanation": "L doubles and A halves, so R $\\propto L^2$: ×4 $= 8.0 \\Omega$."
+      },
+      {
+        "type_tag": "PHY_ELECTRICITY_WAVES_M10_Q15",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A diffraction grating has 500 lines per mm. Light of wavelength 550 nm falls on it at normal incidence. The angle of the $second-order$ maximum is",
+        "options": [
+          "$20^\\circ$",
+          "$27^\\circ$",
+          "$41^\\circ$",
+          "$33^\\circ$",
+          "$66^\\circ$"
+        ],
+        "answer": 3,
+        "explanation": "$d = 2.0 \\mu m. \\sin \\theta = 2 \\times 0.\\frac{55}{2}.0 = 0.55 \\to 33^\\circ.$"
+      },
+      {
+        "type_tag": "PHY_ELECTRICITY_WAVES_M10_Q16",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "Two identical $in-phase$ sources are 3.0 m apart and emit waves of wavelength 1.0 m. How many points of destructive interference lie on the straight line segment between the sources?",
+        "options": [
+          "$3$",
+          "$4$",
+          "$6$",
+          "$5$",
+          "$7$"
+        ],
+        "answer": 2,
+        "explanation": "Path difference $\\Delta =$ |2x $-$ 3| takes every value from 0 to 3. Destructive at $\\Delta = 0.5, 1.5, 2.5$, each at two positions: 6 points."
+      },
+      {
+        "type_tag": "PHY_ELECTRICITY_WAVES_M10_Q17",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "Light is completely $plane-polarised$ on reflection from a glass surface of refractive index 1.73 (in air). The angle of incidence is about",
+        "options": [
+          "$60^\\circ$",
+          "$30^\\circ$",
+          "$54^\\circ$",
+          "$45^\\circ$",
+          "$73^\\circ$"
+        ],
+        "answer": 0,
+        "explanation": "Brewster: tan $\\theta = 1.73 \\to \\theta = 60^\\circ$."
+      },
+      {
+        "type_tag": "PHY_ELECTRICITY_WAVES_M10_Q18",
+        "module": "Physics",
+        "topic": "Electricity & Waves",
+        "difficulty": "Hard",
+        "question": "A diverging lens has focal length 30 cm. A real object is 15 cm from the lens. The linear magnification is",
+        "options": [
+          "$\\frac{1}{3}$",
+          "$\\frac{2}{3}$",
+          "$\\frac{3}{2}$",
+          "$3$",
+          "$\\frac{1}{2}$"
+        ],
+        "answer": 1,
+        "explanation": "$\\frac{1}{v} = -\\frac{1}{30} - \\frac{1}{15} \\to v = -10 cm. m = \\frac{10}{15} = \\frac{2}{3}.$"
+      },
+      {
+        "type_tag": "PHY_THERMAL_PHYSICS_FIELDS_NUCLEAR_M10_Q19",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "2.0 mol of a monatomic ideal gas is heated at constant pressure from 300 K to 400 K. (R $= 8.3 J mol^{-1} K^{-1}.)$ The heat supplied is about",
+        "options": [
+          "$1.7 kJ$",
+          "$2.5 kJ$",
+          "$3.3 kJ$",
+          "$6.6 kJ$",
+          "$4.2 kJ$"
+        ],
+        "answer": 4,
+        "explanation": "$Q = nC_p\\Delta T = 2 \\times (\\frac{5}{2})(8.3) \\times 100 = 4150 J.$"
+      },
+      {
+        "type_tag": "PHY_THERMAL_PHYSICS_FIELDS_NUCLEAR_M10_Q20",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "50 g of ice at 0 $^\\circC$ is added to 200 g of water at 40 $^\\circC$ in an insulated container. (Specific latent heat of fusion 334 kJ $kg^{-1}; c = 4200 J kg^{-1} K^{-1}.)$ The final temperature is about",
+        "options": [
+          "$8 ^\\circC$",
+          "$12 ^\\circC$",
+          "$20 ^\\circC$",
+          "$16 ^\\circC$",
+          "$24 ^\\circC$"
+        ],
+        "answer": 3,
+        "explanation": "Melting needs 16.7 kJ. 0.2 $\\times 4200 \\times (40 -$ T) $= 16 700 + 0.05 \\times 4200 \\times T \\to$ T $\\approx 16 ^\\circC$."
+      },
+      {
+        "type_tag": "PHY_THERMAL_PHYSICS_FIELDS_NUCLEAR_M10_Q21",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "A radioactive source has an activity of 8000 Bq after 6.0 hours. Its $half-life$ is 2.0 hours. Its initial activity was",
+        "options": [
+          "$32 000 Bq$",
+          "$16 000 Bq$",
+          "$64 000 Bq$",
+          "$24 000 Bq$",
+          "$48 000 Bq$"
+        ],
+        "answer": 2,
+        "explanation": "6 $h = 3 half-lives$: initial $= 8000 \\times 8 = 64 000$ Bq."
+      },
+      {
+        "type_tag": "PHY_THERMAL_PHYSICS_FIELDS_NUCLEAR_M10_Q22",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "(k $= 1.38 \\times 10^{-23} J K^{-1}.)$ The temperature at which the mean translational kinetic energy of a gas molecule is 1.0 $\\times 10^{-20}$ J is about",
+        "options": [
+          "$480 K$",
+          "$320 K$",
+          "$970 K$",
+          "$240 K$",
+          "$720 K$"
+        ],
+        "answer": 0,
+        "explanation": "$T = 2E/3k = 2 \\times 10^{-20}/(3 \\times 1.38 \\times 10^{-23}) \\approx 480 K.$"
+      },
+      {
+        "type_tag": "PHY_THERMAL_PHYSICS_FIELDS_NUCLEAR_M10_Q23",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "An electron is accelerated from rest through a potential difference of 2.5 kV. (e $= 1.60 \\times 10^{-19}$ C, $m = 9.11 \\times 10^{-31}$ kg.) Its final speed is about",
+        "options": [
+          "$1.5 \\times 10^7 m s^{-1}$",
+          "$3.0 \\times 10^7 m s^{-1}$",
+          "$6.0 \\times 10^7 m s^{-1}$",
+          "$9.4 \\times 10^6 m s^{-1}$",
+          "$2.1 \\times 10^7 m s^{-1}$"
+        ],
+        "answer": 1,
+        "explanation": "$v = \\sqrt{2eV/m} = \\sqrt{8.0 \\times 10^{-16}/9.11 \\times 10^{-31}} \\approx 3.0 \\times 10^7 m s^{-1}.$"
+      },
+      {
+        "type_tag": "PHY_THERMAL_PHYSICS_FIELDS_NUCLEAR_M10_Q24",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "Light of wavelength 400 nm falls on a metal of work function 2.48 eV. (hc $= 1240$ eV nm.) The stopping potential is",
+        "options": [
+          "$0.31 V$",
+          "$1.55 V$",
+          "$0.80 V$",
+          "$0.62 V$",
+          "$3.1 V$"
+        ],
+        "answer": 3,
+        "explanation": "Photon $= \\frac{1240}{400} = 3.10$ eV. Stopping potential $= 3.10 - 2.48 = 0.62$ V."
+      },
+      {
+        "type_tag": "PHY_THERMAL_PHYSICS_FIELDS_NUCLEAR_M10_Q25",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "In the fusion $^2H + ^3H \\to ^4He + n$ the masses are $^2H 2.0141 u, ^3H 3.0160 u, ^4He 4.0026 u$ and n 1.0087 u. (1 $u = 931.5$ MeV.) The energy released is about",
+        "options": [
+          "$3.5 MeV$",
+          "$28.4 MeV$",
+          "$5.0 MeV$",
+          "$11.2 MeV$",
+          "$17.5 MeV$"
+        ],
+        "answer": 4,
+        "explanation": "$\\Delta m = 5.0301 - 5.0113 = 0.0188 u \\to 17.5 MeV.$"
+      },
+      {
+        "type_tag": "PHY_THERMAL_PHYSICS_FIELDS_NUCLEAR_M10_Q26",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "A 2.0 kW heater supplies energy only to boil 0.50 kg of water already at 100 $^\\circC$. (Specific latent heat of vaporisation $= 2.26 \\times 10^6 J kg^{-1}.)$ The time taken is",
+        "options": [
+          "$113 s$",
+          "$1130 s$",
+          "$565 s$",
+          "$282 s$",
+          "$226 s$"
+        ],
+        "answer": 2,
+        "explanation": "$E = 0.5 \\times 2.26 \\times 10^6 = 1.13 \\times 10^6 J. t = 1.13 \\times 10^\\frac{6}{2000} = 565 s.$"
+      },
+      {
+        "type_tag": "PHY_THERMAL_PHYSICS_FIELDS_NUCLEAR_M10_Q27",
+        "module": "Physics",
+        "topic": "Thermal Physics, Fields & Nuclear",
+        "difficulty": "Hard",
+        "question": "A tiny oil drop of mass 1.28 $\\times 10^{-15}$ kg is held stationary between horizontal plates 5.0 cm apart with 400 V across them. The charge on the drop is how many multiples of e (1.60 $\\times 10^{-19}$ C)? (g $= 10 m s^{-2}.)$",
+        "options": [
+          "$10$",
+          "$5$",
+          "$20$",
+          "$8$",
+          "$12$"
+        ],
+        "answer": 0,
+        "explanation": "$E = \\frac{400}{0}.05 = 8000 V m^{-1}. q = mg/E = 1.28 \\times 10^{-14}/8000 = 1.6 \\times 10^{-18} C = 10e.$"
+      }
+    ],
+    "Chemistry": [
+      {
+        "type_tag": "CHEM_ATOMIC_STRUCTURE_BONDING_AMOUNT_OF_SUBSTANCE_M10_Q1",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "0.500 g of a Group 1 carbonate $M_2CO_3$ reacts with excess acid to give 87.0 $cm^3$ of $CO_2$ at room temperature and pressure (molar volume 24 000 $cm^3 mol^{-1}). (A_r: C = 12, O =$ 16.) The metal M is",
+        "options": [
+          "sodium",
+          "potassium",
+          "lithium",
+          "rubidium",
+          "caesium"
+        ],
+        "answer": 1,
+        "explanation": "$n = \\frac{87.0}{24000} = 3.625 \\times 10^{-3}$ mol. $M_r =$ 0.500/3.625 $\\times 10^{-3} = 137.9. A_r(M) = (137.9 -$ 60)/2 $\\approx 39$: potassium."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STRUCTURE_BONDING_AMOUNT_OF_SUBSTANCE_M10_Q2",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "0.500 g of impure calcium carbonate is warmed with 50.0 $cm^3$ of 0.200 mol $dm^{-3}$ HCl. The excess acid needs 20.0 $cm^3$ of 0.100 mol $dm^{-3}$ NaOH. $(M_r CaCO_3 =$ 100.) The percentage purity is",
+        "options": [
+          "$40%$",
+          "$50%$",
+          "$64%$",
+          "$80%$",
+          "$90%$"
+        ],
+        "answer": 3,
+        "explanation": "$n(HCl)$ added $= 0.0100$; excess $= 0.00200$; reacted $= 0.00800 \\to n(CaCO_3) = 0.00400 = 0.400 g$. Purity 80%."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STRUCTURE_BONDING_AMOUNT_OF_SUBSTANCE_M10_Q3",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "Which reaction is a disproportionation?",
+        "options": [
+          "$Cl_2 +$ 2NaOH $\\to$ NaCl $+$ NaClO $+ H_2O$",
+          "$Zn + 2HCl \\to ZnCl_2 + H_2$",
+          "$2Mg + O_2 \\to 2MgO$",
+          "$CH_4 + 2O_2 \\to CO_2 + 2H_2O$",
+          "NaOH $+$ HCl $\\to$ NaCl $+ H_2O$"
+        ],
+        "answer": 0,
+        "explanation": "Chlorine is simultaneously oxidised (to $ClO^{-})$ and reduced (to $Cl^{-})$."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STRUCTURE_BONDING_AMOUNT_OF_SUBSTANCE_M10_Q4",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "Which molecule has polar bonds but is $non-polar$ overall?",
+        "options": [
+          "$SF_4$",
+          "$BrF_3$",
+          "$XeF_4$",
+          "$ClF_3$",
+          "$NF_3$"
+        ],
+        "answer": 2,
+        "explanation": "$XeF_4$ is square planar, so the bond dipoles cancel."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STRUCTURE_BONDING_AMOUNT_OF_SUBSTANCE_M10_Q5",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "Which compound has the lattice enthalpy of greatest magnitude?",
+        "options": [
+          "NaCl",
+          "$CaCl_2$",
+          "KBr",
+          "LiF",
+          "MgO"
+        ],
+        "answer": 4,
+        "explanation": "$Mg^{2+}$ and $O^{2-}$ both carry 2+ $/$ 2−, and are small: highest charge product and smallest ions."
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STRUCTURE_BONDING_AMOUNT_OF_SUBSTANCE_M10_Q6",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "Which pair of ions has the same electron configuration $[Ar]3d^5$?",
+        "options": [
+          "$Mn^{2+}$ and $Fe^{2+}$",
+          "$Mn^{2+}$ and $Fe^{3+}$",
+          "$Cr^{3+}$ and $Fe^{3+}$",
+          "$Fe^{2+}$ and $Co^{3+}$",
+          "$Mn^{3+}$ and $Fe^{3+}$"
+        ],
+        "answer": 1,
+        "explanation": "$Mn^{2+} and Fe^{3+} are both 3d^5.$"
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STRUCTURE_BONDING_AMOUNT_OF_SUBSTANCE_M10_Q7",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "25.0 $cm^3$ of an acidified $Fe^{2+}$ solution needs 18.0 $cm^3$ of 0.0200 mol $dm^{-3} KMnO_4$ for complete oxidation $(MnO_4^{-} + 5Fe^{2+} + 8H^{+} \\to Mn^{2+} + 5Fe^{3+} + 4H_2O)$. The concentration of $Fe^{2+}$ is",
+        "options": [
+          "$0.0720 mol dm^{-3}$",
+          "$0.0360 mol dm^{-3}$",
+          "$0.144 mol dm^{-3}$",
+          "$0.0144 mol dm^{-3}$",
+          "$0.0900 mol dm^{-3}$"
+        ],
+        "answer": 0,
+        "explanation": "$n(MnO_4^{-}) = 3.6 \\times 10^{-4} \\to n(Fe^{2+}) = 1.8 \\times 10^{-3} in 0.0250 dm^3 = 0.0720 mol dm^{-3}.$"
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STRUCTURE_BONDING_AMOUNT_OF_SUBSTANCE_M10_Q8",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "2.0 g of helium $(A_r = 4)$ is held in a 5.0 $dm^3$ container at 27 $^\\circC$. (R $= 8.31 J mol^{-1} K^{-1}.)$ The pressure is about",
+        "options": [
+          "$25 kPa$",
+          "$125 kPa$",
+          "$498 kPa$",
+          "$249 kPa$",
+          "$83 kPa$"
+        ],
+        "answer": 3,
+        "explanation": "$n = 0.50 mol; p = nRT/V = 0.50 \\times 8.31 \\times \\frac{300}{0}.0050 = 2.49 \\times 10^5 Pa.$"
+      },
+      {
+        "type_tag": "CHEM_ATOMIC_STRUCTURE_BONDING_AMOUNT_OF_SUBSTANCE_M10_Q9",
+        "module": "Chemistry",
+        "topic": "Atomic Structure, Bonding & Amount of Substance",
+        "difficulty": "Hard",
+        "question": "The fermentation $C_6H_{12}O_6 \\to 2C_2H_5OH + 2CO_2$ is used to make ethanol. The atom economy for ethanol is",
+        "options": [
+          "$25%$",
+          "$46%$",
+          "$51%$",
+          "$100%$",
+          "$92%$"
+        ],
+        "answer": 2,
+        "explanation": "$\\frac{92}{180} = 51%.$"
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_KINETICS_EQUILIBRIA_M10_Q10",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "$\\Delta H_c(ethanol) =$ −1367 kJ $mol^{-1}, \\Delta H_f(CO_2) =$ −394 kJ $mol^{-1}$ and $\\Delta H_f(H_2O(l)) =$ −286 kJ $mol^{-1}$. The enthalpy of formation of ethanol is",
+        "options": [
+          "$+279 kJ mol^{-1}$",
+          "$-1367 kJ mol^{-1}$",
+          "$-1100 kJ mol^{-1}$",
+          "$-788 kJ mol^{-1}$",
+          "$-279 kJ mol^{-1}$"
+        ],
+        "answer": 4,
+        "explanation": "$\\Delta H_f = 2(-394) + 3(-286) - (-1367) = -279 kJ mol^{-1}.$"
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_KINETICS_EQUILIBRIA_M10_Q11",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "$S^\\circ$ values (J $K^{-1} mol^{-1}): N_2 = 192, H_2 = 131, NH_3 = 193$. The entropy change for $N_2 + 3H_2 \\to 2NH_3$ is",
+        "options": [
+          "$+199$",
+          "$-199$",
+          "$-586$",
+          "$-391$",
+          "$-8$"
+        ],
+        "answer": 1,
+        "explanation": "$\\Delta S = 2(193) - (192 + 393) = -199 J K^{-1} mol^{-1}.$"
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_KINETICS_EQUILIBRIA_M10_Q12",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "The pH of $0.10\\text{ mol dm}^{-3}$ $\\text{NH}_3\\text{(aq)}$ ($K_b = 1.8 \\times 10^{-5}\\text{ mol dm}^{-3}$; $K_w = 1.0 \\times 10^{-14}$) is",
+        "options": [
+          "$11.1$",
+          "$9.3$",
+          "$2.9$",
+          "$10.6$",
+          "$12.0$"
+        ],
+        "answer": 0,
+        "explanation": "$[OH^{-}] = \\sqrt{1.8 \\times 10^{-5} \\times 0.10} = 1.34 \\times 10^{-3}; pOH = 2.87; pH = 11.1.$"
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_KINETICS_EQUILIBRIA_M10_Q13",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "A $first-order$ reaction has $k = 4.0 \\times 10^{-3} s^{-1}$. (ln 2 $=$ 0.693.) The time for 75% of the reactant to be used up is",
+        "options": [
+          "$173 s$",
+          "$693 s$",
+          "$347 s$",
+          "$250 s$",
+          "$520 s$"
+        ],
+        "answer": 2,
+        "explanation": "75% used up $= 2 half-lives = 2 ln2/k = 347$ s."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_KINETICS_EQUILIBRIA_M10_Q14",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "$N_2O_4(g) \\rightleftharpoons 2NO_2(g)$. At a total pressure of 1.0 atm, $N_2O_4$ is 40% dissociated at equilibrium. $K_p$ is",
+        "options": [
+          "$0.35 atm$",
+          "$1.31 atm$",
+          "$0.57 atm$",
+          "$0.76 atm$",
+          "$2.1 atm$"
+        ],
+        "answer": 3,
+        "explanation": "Moles: $N_2O_4 0.6, NO_2 0.8$, total 1.4. $K_p = (0.\\frac{8}{1}.4)^2/(0.\\frac{6}{1}.4) = 0.76$ atm."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_KINETICS_EQUILIBRIA_M10_Q15",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "The electrode potential of a $Cu^{2+}(0.010$ mol $dm^{-3})|Cu half-cell$ at 298 K is about $(E^\\circ =$ +0.34 V; $E = E^\\circ +$ (0.0592/n) $\\log[Cu^{2+}])$",
+        "options": [
+          "$0.34 V$",
+          "$0.28 V$",
+          "$0.40 V$",
+          "$0.22 V$",
+          "$0.46 V$"
+        ],
+        "answer": 1,
+        "explanation": "$E = 0.34 + 0.0296 \\times \\log(0.010) = 0.34 - 0.059 = 0.28 V.$"
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_KINETICS_EQUILIBRIA_M10_Q16",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "Which mixture is a buffer solution?",
+        "options": [
+          "50 $cm^3 0.1$ M HCl $+ 50 cm^3 0.1$ M NaOH",
+          "50 $cm^3 0.1 M CH_3COOH + 50 cm^3 0.1$ M NaOH",
+          "50 $cm^3 0.1 M CH_3COOH + 75 cm^3 0.1$ M NaOH",
+          "50 $cm^3 0.1$ M HCl $+ 25 cm^3 0.1$ M NaOH",
+          "50 $cm^3 0.1 M CH_3COOH + 25 cm^3 0.1$ M NaOH"
+        ],
+        "answer": 4,
+        "explanation": "A buffer has weak acid and its conjugate base in comparable amounts. In E, half the acid is neutralised."
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_KINETICS_EQUILIBRIA_M10_Q17",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "Bond enthalpies (kJ $mol^{-1})$: H–H 436, Cl–Cl 243, H–Cl 432. The enthalpy change for $H_2 + Cl_2 \\to$ 2HCl is",
+        "options": [
+          "$-185$",
+          "$+185$",
+          "$-679$",
+          "$-864$",
+          "$-247$"
+        ],
+        "answer": 0,
+        "explanation": "$\\Delta H = (436 + 243) - 2(432) = -185 kJ mol^{-1}.$"
+      },
+      {
+        "type_tag": "CHEM_ENERGETICS_KINETICS_EQUILIBRIA_M10_Q18",
+        "module": "Chemistry",
+        "topic": "Energetics, Kinetics & Equilibria",
+        "difficulty": "Hard",
+        "question": "A reaction is first order in A and second order in B. If both concentrations are tripled, the rate increases by a factor of",
+        "options": [
+          "$6$",
+          "$9$",
+          "$27$",
+          "$18$",
+          "$81$"
+        ],
+        "answer": 2,
+        "explanation": "$3^1 \\times 3^2 = 27.$"
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CHEMISTRY_M10_Q19",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "How many structural isomers (ignoring optical isomerism) have the formula $C_4H_{10}O$?",
+        "options": [
+          "$4$",
+          "$5$",
+          "$6$",
+          "$7$",
+          "$8$"
+        ],
+        "answer": 3,
+        "explanation": "Four alcohols and three ethers $= 7$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CHEMISTRY_M10_Q20",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "The electrophilic addition of bromine to ethene proceeds via",
+        "options": [
+          "a primary carbocation",
+          "a cyclic bromonium ion",
+          "a free radical",
+          "a carbanion",
+          "a carbene"
+        ],
+        "answer": 1,
+        "explanation": "The Br–Br bond is polarised by the $\\pi$ bond; a cyclic bromonium ion forms before $Br^{-}$ attacks."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CHEMISTRY_M10_Q21",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "Which alcohol cannot be oxidised by warm acidified potassium $dichromate(VI)$?",
+        "options": [
+          "$propan-2-ol$",
+          "$butan-2-ol$",
+          "$propan-1-ol$",
+          "ethanol",
+          "2-methylpropan-2-ol"
+        ],
+        "answer": 4,
+        "explanation": "A tertiary alcohol has no H on the carbon bearing the OH, so it resists oxidation."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CHEMISTRY_M10_Q22",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "In the mass spectrum of $CH_2Cl_2 (^{35}Cl$ : $^{37}Cl = 3$ : 1) the relative heights of the M, $M+2$ and $M+4$ peaks are",
+        "options": [
+          "$9 : 6 : 1$",
+          "$1 : 1 : 1$",
+          "$3 : 2 : 1$",
+          "$3 : 1 : 0$",
+          "$1 : 2 : 1$"
+        ],
+        "answer": 0,
+        "explanation": "The combinations: $(\\frac{3}{4})^2$ : 2(3/4)(1/4) : $(\\frac{1}{4})^2 = 9$ : 6 : 1."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CHEMISTRY_M10_Q23",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "In the $^1H$ NMR spectrum of $propan-2-ol$, the signal from the six equivalent $CH_3$ hydrogens is a",
+        "options": [
+          "singlet",
+          "triplet",
+          "doublet",
+          "quartet",
+          "septet"
+        ],
+        "answer": 2,
+        "explanation": "The six H's have one neighbouring H (on the CH): $n + 1 = 2, a$ doublet."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CHEMISTRY_M10_Q24",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "How many stereoisomers does $CH_3CHBrCHClCH_3$ have?",
+        "options": [
+          "$2$",
+          "$3$",
+          "$6$",
+          "$4$",
+          "$8$"
+        ],
+        "answer": 3,
+        "explanation": "Two different chiral centres: $2^2 = 4$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CHEMISTRY_M10_Q25",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "Ethanoyl chloride reacts with concentrated ammonia. The organic product is",
+        "options": [
+          "ethylamine",
+          "ethanamide",
+          "ethanenitrile",
+          "ethanoic acid",
+          "ethanol"
+        ],
+        "answer": 1,
+        "explanation": "Nucleophilic addition–elimination gives ethanamide (and $NH_4Cl)$."
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CHEMISTRY_M10_Q26",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "An addition polymer of chloroethene (PVC, repeat unit $M_r = 62.5)$ has a relative molecular mass of 62 500. The average number of repeat units per molecule is",
+        "options": [
+          "$100$",
+          "$500$",
+          "$10 000$",
+          "$62 500$",
+          "$1000$"
+        ],
+        "answer": 4,
+        "explanation": "$62 \\frac{500}{62}.5 = 1000.$"
+      },
+      {
+        "type_tag": "CHEM_ORGANIC_CHEMISTRY_M10_Q27",
+        "module": "Chemistry",
+        "topic": "Organic Chemistry",
+        "difficulty": "Hard",
+        "question": "The best route for converting benzene to phenylamine is",
+        "options": [
+          "conc. $HNO_3/conc. H_2SO_4$ at about 50 $^\\circC$, then $Sn/conc$. HCl under reflux, then NaOH",
+          "$Br_2/FeBr_3$, then $NH_3$",
+          "$NH_3$ under pressure with a catalyst",
+          "$LiAlH_4$ in dry ether",
+          "dilute $HNO_3$ at room temperature"
+        ],
+        "answer": 0,
+        "explanation": "Nitration, then reduction of the nitro group with tin and HCl, then NaOH to free the amine."
+      }
+    ],
+    "Biology": [
+      {
+        "type_tag": "BIO_CELL_BIOLOGY_M10_Q1",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "Enzyme X has $K_m = 2$ mmol $dm^{-3}$ and enzyme Y has $K_m = 10$ mmol $dm^{-3}$ for the same substrate. Which statement is correct?",
+        "options": [
+          "Y has the higher affinity for the substrate",
+          "X has the higher $V_max$",
+          "X has a higher affinity for the substrate than Y",
+          "The enzymes have equal affinity",
+          "Y reaches half its $V_max$ at the lower substrate concentration"
+        ],
+        "answer": 2,
+        "explanation": "A lower $K_m$ means the enzyme reaches half $V_max$ at a lower substrate concentration: higher affinity."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLOGY_M10_Q2",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "In a sample of 400 cells from a tissue, 36 are in mitosis. The cell cycle lasts 20 hours. The duration of mitosis is about",
+        "options": [
+          "1.8 hours",
+          "0.9 hours",
+          "3.6 hours",
+          "9.0 hours",
+          "2.0 hours"
+        ],
+        "answer": 0,
+        "explanation": "36/400 $=$ 9%; 0.09 $\\times 20 = 1.8$ hours."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLOGY_M10_Q3",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "An organism has 2n $= 14$. Ignoring crossing over, how many different combinations of chromosomes can be present in its gametes?",
+        "options": [
+          "$14$",
+          "$49$",
+          "$64$",
+          "$128$",
+          "$256$"
+        ],
+        "answer": 3,
+        "explanation": "$2^7 = 128.$"
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLOGY_M10_Q4",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "In the Hill reaction, DCPIP changes from blue to colourless when illuminated chloroplasts are present. This is because DCPIP",
+        "options": [
+          "is oxidised by the chloroplast",
+          "accepts electrons from the $light-dependent$ reactions, replacing NADP as an electron acceptor",
+          "is a coenzyme that carries hydrogen in the Calvin cycle",
+          "absorbs light and so loses its colour",
+          "is converted to starch"
+        ],
+        "answer": 1,
+        "explanation": "DCPIP takes electrons that would otherwise reduce NADP, so it is reduced and loses its blue colour."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLOGY_M10_Q5",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "The net number of ATP molecules made by $substrate-level$ phosphorylation per glucose in aerobic respiration (glycolysis, link reaction and Krebs cycle) is",
+        "options": [
+          "$2$",
+          "$6$",
+          "$8$",
+          "$32$",
+          "$4$"
+        ],
+        "answer": 4,
+        "explanation": "2 ATP (glycolysis) $+ 2$ ATP (Krebs cycle, one per turn) $= 4$."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLOGY_M10_Q6",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "The role of cholesterol in animal cell membranes is to",
+        "options": [
+          "increase membrane fluidity at all temperatures",
+          "act as a channel for polar molecules",
+          "regulate fluidity, reducing it at high temperatures and preventing close packing at low temperatures",
+          "act as a receptor for hormones",
+          "provide the energy for active transport"
+        ],
+        "answer": 2,
+        "explanation": "Cholesterol sits between phospholipids, buffering fluidity across temperatures."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLOGY_M10_Q7",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "In differential centrifugation of a homogenised, isotonic tissue sample at low speed, the first pellet contains mainly",
+        "options": [
+          "nuclei",
+          "mitochondria",
+          "ribosomes",
+          "lysosomes",
+          "fragments of ER"
+        ],
+        "answer": 0,
+        "explanation": "Nuclei are the $densest/largest$ and pellet first."
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLOGY_M10_Q8",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "A spherical cell has radius 5 $\\mu m$. Its surface area to volume ratio is",
+        "options": [
+          "$0.06 \\mu m^{-1}$",
+          "$1.7 \\mu m^{-1}$",
+          "$0.3 \\mu m^{-1}$",
+          "$0.6 \\mu m^{-1}$",
+          "$6.0 \\mu m^{-1}$"
+        ],
+        "answer": 3,
+        "explanation": "$SA/V = 4\\pi r^2/(\\frac{4}{3} \\pi r^3) = \\frac{3}{r} = 0.6 \\mu m^{-1}.$"
+      },
+      {
+        "type_tag": "BIO_CELL_BIOLOGY_M10_Q9",
+        "module": "Biology",
+        "topic": "Cell Biology",
+        "difficulty": "Hard",
+        "question": "Which statement about DNA replication is correct?",
+        "options": [
+          "Both strands are synthesised continuously in the 5′ to 3′ direction away from the fork",
+          "The lagging strand is made in short Okazaki fragments, joined by DNA ligase",
+          "DNA polymerase adds nucleotides in the 3′ to 5′ direction",
+          "Helicase joins the Okazaki fragments",
+          "Primase is needed only on the leading strand"
+        ],
+        "answer": 1,
+        "explanation": "DNA polymerase works 5′ $\\to$ 3′, so the lagging strand is made discontinuously; ligase seals the fragments."
+      },
+      {
+        "type_tag": "BIO_GENETICS_MOLECULAR_BIOLOGY_M10_Q10",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "A couple have 5 children. The probability that exactly 3 are boys and 2 are girls is",
+        "options": [
+          "$\\frac{1}{32}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{3}{16}$",
+          "$\\frac{5}{32}$",
+          "$\\frac{5}{16}$"
+        ],
+        "answer": 4,
+        "explanation": "$C(5,3)/2^5 = \\frac{10}{32} = \\frac{5}{16}.$"
+      },
+      {
+        "type_tag": "BIO_GENETICS_MOLECULAR_BIOLOGY_M10_Q11",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "An $X-linked$ recessive condition affects a man. He has children with a carrier woman. The probability that a daughter is affected is",
+        "options": [
+          "$0$",
+          "$\\frac{1}{4}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{3}{4}$",
+          "$1$"
+        ],
+        "answer": 2,
+        "explanation": "Father $X^hY$, mother $X^HX^h$. Daughters receive $X^h$ from the father; affected if the mother passes $X^h: \\frac{1}{2}$."
+      },
+      {
+        "type_tag": "BIO_GENETICS_MOLECULAR_BIOLOGY_M10_Q12",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "In a population in Hardy–Weinberg equilibrium for the MN blood group (codominant alleles), the frequency of M is 0.6. The frequency of MN individuals is",
+        "options": [
+          "$0.48$",
+          "$0.36$",
+          "$0.24$",
+          "$0.16$",
+          "$0.60$"
+        ],
+        "answer": 0,
+        "explanation": "$2pq = 2 \\times 0.6 \\times 0.4 = 0.48.$"
+      },
+      {
+        "type_tag": "BIO_GENETICS_MOLECULAR_BIOLOGY_M10_Q13",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "$Sickle-cell$ anaemia results from GAG $\\to$ GTG in the gene for $\\beta -globin$, changing glutamic acid to valine. This is an example of",
+        "options": [
+          "a silent mutation",
+          "a nonsense mutation",
+          "a frameshift mutation",
+          "a missense mutation",
+          "a deletion"
+        ],
+        "answer": 3,
+        "explanation": "A single base substitution changes one amino acid: missense."
+      },
+      {
+        "type_tag": "BIO_GENETICS_MOLECULAR_BIOLOGY_M10_Q14",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "In dominant epistasis $(A_$ masks the effect of B), the $F_2$ phenotypic ratio from AaBb $\\times$ AaBb is",
+        "options": [
+          "$9 : 3 : 3 : 1$",
+          "$12 : 3 : 1$",
+          "$9 : 3 : 4$",
+          "$9 : 7$",
+          "$15 : 1$"
+        ],
+        "answer": 1,
+        "explanation": "$A_ (\\frac{12}{16})$ one phenotype, $aaB_ (\\frac{3}{16})$ another, aabb (1/16) a third: 12 : 3 : 1."
+      },
+      {
+        "type_tag": "BIO_GENETICS_MOLECULAR_BIOLOGY_M10_Q15",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "In agarose gel electrophoresis of DNA fragments",
+        "options": [
+          "fragments move towards the cathode; the longest travel furthest",
+          "fragments move towards the anode; the longest travel furthest",
+          "fragments move towards the cathode; the shortest travel furthest",
+          "fragments stay in the wells",
+          "fragments move towards the anode; the shortest travel furthest"
+        ],
+        "answer": 4,
+        "explanation": "DNA is negative (phosphate groups), so it moves to the anode; shorter fragments move through the gel faster."
+      },
+      {
+        "type_tag": "BIO_GENETICS_MOLECULAR_BIOLOGY_M10_Q16",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "A DNA template strand reads 3′-TACGGATC-5′. The mRNA transcribed from it is",
+        "options": [
+          "5′-UACGGAUC-3′",
+          "5′-ATGCCTAG-3′",
+          "5′-AUGCCUAG-3′",
+          "5′-GAUCCGUA-3′",
+          "5′-UAGGCUAC-3′"
+        ],
+        "answer": 2,
+        "explanation": "Complementary base pairing $T \\to$ A, A $\\to$ U, $C \\to$ G, $G \\to$ C gives 5′-AUGCCUAG-3′."
+      },
+      {
+        "type_tag": "BIO_GENETICS_MOLECULAR_BIOLOGY_M10_Q17",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "Which statement about epigenetic regulation is correct?",
+        "options": [
+          "Methylation of cytosine bases in a promoter region can reduce transcription of the gene",
+          "Histone acetylation makes chromatin more tightly packed and represses transcription",
+          "DNA methylation changes the base sequence of the gene",
+          "Epigenetic changes are never inherited through cell division",
+          "Methylation of the promoter increases the binding of RNA polymerase"
+        ],
+        "answer": 0,
+        "explanation": "Methylation of cytosines in promoters usually silences genes. Acetylation loosens chromatin. The DNA sequence itself does not change."
+      },
+      {
+        "type_tag": "BIO_GENETICS_MOLECULAR_BIOLOGY_M10_Q18",
+        "module": "Biology",
+        "topic": "Genetics & Molecular Biology",
+        "difficulty": "Hard",
+        "question": "In a population of 500 individuals, the genotypes are AA $= 245$, Aa $= 210$ and aa $= 45$. The frequency of allele a is",
+        "options": [
+          "$0.15$",
+          "$0.35$",
+          "$0.45$",
+          "$0.30$",
+          "$0.60$"
+        ],
+        "answer": 3,
+        "explanation": "$(210 + 2 \\times 45)/1000 = 0.30.$"
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_ECOLOGY_M10_Q19",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "A gas exchange surface changes so that its surface area doubles and the diffusion distance halves. According to Fick's law, the rate of diffusion changes by a factor of",
+        "options": [
+          "$2$",
+          "$4$",
+          "$8$",
+          "$1$",
+          "$6$"
+        ],
+        "answer": 1,
+        "explanation": "Rate $\\propto area/distance =$ 2/(1/2) $= 4$."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_ECOLOGY_M10_Q20",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "ADH (antidiuretic hormone) acts on the collecting duct to",
+        "options": [
+          "decrease the permeability to water, giving large volumes of dilute urine",
+          "increase sodium secretion into the filtrate",
+          "cause glucose to be reabsorbed",
+          "stop filtration at the glomerulus",
+          "increase the number of aquaporins, so more water is reabsorbed and a small volume of concentrated urine is produced"
+        ],
+        "answer": 4,
+        "explanation": "ADH raises collecting duct water permeability by inserting aquaporins."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_ECOLOGY_M10_Q21",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "An action potential travels 0.90 m along a myelinated axon in 7.5 ms. Its conduction velocity is",
+        "options": [
+          "$12 m s^{-1}$",
+          "$1.2 m s^{-1}$",
+          "$120 m s^{-1}$",
+          "$12 000 m s^{-1}$",
+          "$0.12 m s^{-1}$"
+        ],
+        "answer": 2,
+        "explanation": "$v = 0.\\frac{90}{0}.0075 = 120 m s^{-1}.$"
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_ECOLOGY_M10_Q22",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "A screening test is used on 300 people. There are 80 true positives, 20 false negatives, 150 true negatives and 50 false positives. The specificity of the test is",
+        "options": [
+          "$75%$",
+          "$80%$",
+          "$62.5%$",
+          "$66.7%$",
+          "$90%$"
+        ],
+        "answer": 0,
+        "explanation": "Specificity $= TN/(TN +$ FP) $= \\frac{150}{200} =$ 75%."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_ECOLOGY_M10_Q23",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "Gross primary productivity in an ecosystem is 12 000 kJ $m^{-2} year^{-1}$ and producer respiration is 4800 kJ $m^{-2} year^{-1}$. Primary consumers obtain 8% of the net primary productivity. The energy that passes to the primary consumers is",
+        "options": [
+          "960 kJ $m^{-2} year^{-1}$",
+          "360 kJ $m^{-2} year^{-1}$",
+          "720 kJ $m^{-2} year^{-1}$",
+          "576 kJ $m^{-2} year^{-1}$",
+          "288 kJ $m^{-2} year^{-1}$"
+        ],
+        "answer": 3,
+        "explanation": "NPP $= 12 000 - 4800 = 7200$. 8% $= 576$ kJ $m^{-2} year^{-1}$."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_ECOLOGY_M10_Q24",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "A population of 500 grows by 4% each year. The population after 3 years is about",
+        "options": [
+          "$520$",
+          "$562$",
+          "$600$",
+          "$540$",
+          "$580$"
+        ],
+        "answer": 1,
+        "explanation": "$500 \\times 1.04^3 = 562.$"
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_ECOLOGY_M10_Q25",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "A leaf has area 25 $cm^2$ and a stomatal density of 80 per $mm^2$. The total number of stomata on one surface is",
+        "options": [
+          "$2.0 \\times 10^3$",
+          "$2.0 \\times 10^4$",
+          "$8.0 \\times 10^4$",
+          "$8.0 \\times 10^5$",
+          "$2.0 \\times 10^5$"
+        ],
+        "answer": 4,
+        "explanation": "$25 cm^2 = 2500 mm^2; 2500 \\times 80 = 2.0 \\times 10^5.$"
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_ECOLOGY_M10_Q26",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "Glucagon is",
+        "options": [
+          "secreted by $\\beta$ cells and stimulates glycogen synthesis",
+          "secreted by the adrenal cortex and lowers blood glucose",
+          "secreted by $\\alpha$ cells of the islets of Langerhans and stimulates glycogenolysis and gluconeogenesis in the liver",
+          "secreted by the pituitary and stimulates glucose uptake in muscle",
+          "an enzyme that converts glycogen to glucose in the small intestine"
+        ],
+        "answer": 2,
+        "explanation": "Glucagon from $\\alpha$ cells raises blood glucose by glycogenolysis and gluconeogenesis."
+      },
+      {
+        "type_tag": "BIO_PHYSIOLOGY_ECOLOGY_M10_Q27",
+        "module": "Biology",
+        "topic": "Physiology & Ecology",
+        "difficulty": "Hard",
+        "question": "Which is a response to a rise in core body temperature?",
+        "options": [
+          "vasodilation of skin arterioles",
+          "shivering",
+          "contraction of hair erector muscles",
+          "increased secretion of thyroxine",
+          "decreased sweat production"
+        ],
+        "answer": 0,
+        "explanation": "Vasodilation increases heat loss. The others are responses to cooling or are the opposite."
+      }
+    ]
   }
 };
 
