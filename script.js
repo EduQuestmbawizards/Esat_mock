@@ -77,6 +77,7 @@ function getTestId() {
   if (path.includes('full_mock_08') || path.includes('mock8')) return 'full_mock_8';
   if (path.includes('full_mock_09') || path.includes('mock9')) return 'full_mock_9';
   if (path.includes('full_mock_10') || path.includes('mock10')) return 'full_mock_10';
+  if (path.includes('full_mock_11') || path.includes('mock11')) return 'full_mock_11';
   if (path.includes('full_mock')) return 'full_mock_1';
   if (path.includes('diag_02') || path.includes('diag2')) return 'diagnostic_2';
   if (path.includes('diag_03') || path.includes('diag3')) return 'diagnostic_3';
